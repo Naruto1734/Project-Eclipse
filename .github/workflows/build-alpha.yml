@@ -56,6 +56,12 @@ jobs:
           "$SDKMANAGER" --install "platform-tools" "platforms;android-35" "build-tools;35.0.0"
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
 
+      - name: Install Android build template
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot --headless --path . --install-android-build-template
+
       - name: Generate test signing keystore and configure preset
         shell: bash
         env:
@@ -120,7 +126,8 @@ jobs:
           curl -fL --retry 3 -o godot_macos.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_macos.universal.zip"
           unzip -q godot_macos.zip
           chmod +x "Godot.app/Contents/MacOS/Godot"
-          echo "GODOT=$(pwd)/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+          GODOT="$(pwd)/Godot.app/Contents/MacOS/Godot"
+          echo "GODOT=$GODOT" >> "$GITHUB_ENV"
           curl -fL --retry 3 -o godot_templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_export_templates.tpz"
           mkdir -p /tmp/godot_templates "$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}"
           unzip -q godot_templates.tpz -d /tmp/godot_templates
