@@ -66,6 +66,12 @@ jobs:
           "$SDKMANAGER" --install "platform-tools" "platforms;android-35" "build-tools;35.0.0"
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
 
+      - name: Import project and build class cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot --headless --path . --import
+
       - name: Install Android build template
         shell: bash
         run: |
