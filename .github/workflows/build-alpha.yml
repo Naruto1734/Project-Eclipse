@@ -129,9 +129,10 @@ jobs:
           GODOT="$(pwd)/Godot.app/Contents/MacOS/Godot"
           echo "GODOT=$GODOT" >> "$GITHUB_ENV"
           curl -fL --retry 3 -o godot_templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_export_templates.tpz"
-          mkdir -p /tmp/godot_templates "$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}"
+          IOS_TEMPLATES="$HOME/Library/Application Support/Godot/export_templates/${TEMPLATES_VERSION}"
+          mkdir -p /tmp/godot_templates "$IOS_TEMPLATES"
           unzip -q godot_templates.tpz -d /tmp/godot_templates
-          cp -r /tmp/godot_templates/templates/. "$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}/"
+          cp -r /tmp/godot_templates/templates/. "$IOS_TEMPLATES/"
           "$GODOT" --version
 
       - name: Export unsigned IPA
@@ -149,19 +150,13 @@ jobs:
           path: builds/ios/ProjectEclipseAlpha1.ipa
           if-no-files-found: error
 
-  release:
-    name: Publish alpha-1.0 release
-    needs: [android, ios]
+  release-ios:
+    name: Publish IPA-first release
+    needs: [ios]
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-
-      - name: Download APK artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: android-apk
-          path: dist
 
       - name: Download IPA artifact
         uses: actions/download-artifact@v4
@@ -169,7 +164,7 @@ jobs:
           name: ios-ipa
           path: dist
 
-      - name: Publish release
+      - name: Publish IPA-only release first
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -177,9 +172,29 @@ jobs:
           set -euo pipefail
           ls -lh dist
           if gh release view alpha-1.0 >/dev/null 2>&1; then
-            gh release upload alpha-1.0 dist/* --clobber
+            gh release upload alpha-1.0 dist/ProjectEclipseAlpha1.ipa --clobber
           else
-            gh release create alpha-1.0 dist/* \
+            gh release create alpha-1.0 dist/ProjectEclipseAlpha1.ipa \
               --title "Alpha 1.0" \
               --notes-file docs/RELEASE_NOTES_ALPHA1.md
           fi
+
+  release-android:
+    name: Add APK to release
+    needs: [android, release-ios]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: android-apk
+          path: dist
+
+      - name: Upload APK to existing release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          ls -lh dist
+          gh release upload alpha-1.0 dist/project_eclipse_alpha1.apk --clobber
