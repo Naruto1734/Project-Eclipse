@@ -2,6 +2,15 @@ name: Build Alpha 1.0 binaries
 
 on:
   workflow_dispatch:
+    inputs:
+      only_ios:
+        description: "Build and publish only the unsigned IPA"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
   push:
     tags:
       - "alpha-*"
@@ -16,6 +25,7 @@ env:
 jobs:
   android:
     name: Export Android APK
+    if: ${{ inputs.only_ios != 'true' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -181,6 +191,7 @@ jobs:
 
   release-android:
     name: Add APK to release
+    if: ${{ inputs.only_ios != 'true' }}
     needs: [android, release-ios]
     runs-on: ubuntu-latest
     steps:
