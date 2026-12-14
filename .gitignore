@@ -1,0 +1,13 @@
+# Godot 4 generated import cache and local editor state
+.godot/
+*.import
+
+# Exported binaries are attached to GitHub Releases, not committed
+builds/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
+*.bak
