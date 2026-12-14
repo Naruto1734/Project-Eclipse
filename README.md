@@ -1,0 +1,66 @@
+# Project Eclipse / The Ashfall Breach — Alpha 1.0
+
+Godot 4.x mobile-first 3D action-survival RPG scaffold. Alpha 1.0 runs with procedural geometry and synthesized audio, so it is playable before any external `.glb`, `.ogg` or `.wav` assets are imported.
+
+## Scope
+
+- Four discrete maps: `Subway_SafeHouse`, `Ashfall_Outskirts`, `District_1_Ruins`, `Lab_Checkpoint_Arena`.
+- Touch HUD plus PC keyboard/mouse through one named InputMap action set.
+- Health, stats, inventory, weapons, Aberrant AI, pet commands and modular boss phases.
+- Low/Medium/High graphics presets for the Godot Mobile renderer.
+- JSON save/load, skills, player/pet gear, weapon upgrades and an ad-free Custom Store with simulated purchase hooks.
+- Full `AudioManager`/`AudioDatabase` bus architecture with procedural fallbacks for every documented cue.
+
+## Run
+
+1. Install Godot 4.3 or newer.
+2. Open `project.godot` in Godot.
+3. Press **Play**. The title screen offers New Game, Continue and Settings.
+4. For touch testing, enable mobile-style controls from HUD → Settings → Touch Controls, or run on a device.
+
+No external assets are required for the first run. See `docs/MANUAL_GODOT_STEPS.md` for import and export instructions.
+
+## Map flow
+
+| Map | Purpose |
+| --- | --- |
+| `Subway_SafeHouse` | Safe prologue, movement/door/locker tutorial, starter pistol, bandage, energy drink. No enemies. |
+| `Ashfall_Outskirts` | Ruined street, cover, loot, two aggressive Ash-Pups and one weakened pup for the first Neural Collar tame. |
+| `District_1_Ruins` | Semi-open hub with enterable buildings, rooftop/alley loot, roaming Aberrants, workbench, kiosks and Custom Store. |
+| `Lab_Checkpoint_Arena` | Sealed boss arena. Vorgath first; Director Aris Thorne → The Husk → Sovereign of Ash after progression. |
+
+## Input summary
+
+| Action | PC | Touch |
+| --- | --- | --- |
+| Move | `WASD` | Left virtual stick |
+| Sprint | `Shift` | Push stick past outer ring |
+| Dodge | `Space` | Dodge button |
+| Aim | Right mouse | Aim stick |
+| Fire | Left mouse | Fire button |
+| Reload | `R` | Reload button |
+| Weapon slots | `1`–`5` | Cycle button |
+| Interact | `E` | Context button |
+| Medkit / drink | `Q` / `F` | Quick-tap icons |
+| Tame / command | `T` / `G` | Tame / Command buttons |
+| Menu | `Tab` or `I` | Top menu button |
+
+Full details live in `docs/CONTROLS.md`.
+
+## Important files
+
+- `project.godot` — renderer, autoloads and all named InputMap actions.
+- `CLAUDE.md` — build rules and canonical story/system requirements.
+- `docs/API_CONTRACT.md` — exact interfaces used across subsystems.
+- `docs/MANUAL_GODOT_STEPS.md` — editor-only asset/import/export work.
+- `docs/FILE_MANIFEST.md` — file-by-file explanation.
+- `docs/AUDIO_CUE_MAP.md` — audio cue slots and fallback policy.
+- `export_presets.cfg` — Android 12+ and iOS 15.8.8+ presets.
+
+## Monetization
+
+No ads of any kind. `StoreManager` sells cosmetic skins, pet bundles, starter packs and future expansion unlocks through a sandbox purchase adapter. Replace only the adapter hooks with a real store SDK when ready.
+
+## Save data
+
+`user://eclipse_alpha1_save.json` stores player state, progression, inventory, graphics preset and owned store products. Use Settings → Delete Save to reset Alpha progress.
