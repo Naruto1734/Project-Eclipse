@@ -12,8 +12,8 @@ First playable alpha of the Godot 4 Mobile-renderer 3D action-survival RPG.
 
 ### Build notes
 
-- `project_eclipse_alpha1.apk` — Android 12+ (API 31+), arm64-v8a, **unsigned release/test build**. Install with `adb install -r` after enabling unknown sources, or sign it with your own keystore for distribution.
-- `ProjectEclipseAlpha1.ipa` — **unsigned iOS export**. It cannot be installed on a device as-is; on a Mac, sign it with your Apple Developer certificate and provisioning profile, or re-export from Godot with signing configured.
+- `project_eclipse_alpha1.apk` — Android 12+ (API 31+), arm64-v8a, **signed with an auto-generated CI test key** so it is installable and playable via `adb install -r` or an APK installer. It is not for Play Store distribution; re-sign with your own keystore for release.
+- `ProjectEclipseAlpha1.ipa` — **unsigned iOS export**, ready to sign and sideload with Sideloadly. It cannot be installed directly from the App Store; Sideloadly will apply your Apple ID signing before installation.
 
 ### Known limitations
 
