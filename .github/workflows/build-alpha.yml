@@ -56,6 +56,41 @@ jobs:
           "$SDKMANAGER" --install "platform-tools" "platforms;android-35" "build-tools;35.0.0"
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
 
+      - name: Generate test signing keystore and configure preset
+        shell: bash
+        env:
+          KEYSTORE_PATH: ${{ runner.temp }}/eclipse-alpha1-test.jks
+        run: |
+          set -euo pipefail
+          keytool -genkeypair -v \
+            -keystore "$KEYSTORE_PATH" \
+            -alias eclipse_alpha1 \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass eclipse123 -keypass eclipse123 \
+            -dname "CN=Project Eclipse Alpha, OU=Alpha, O=Project Eclipse, L=New Veridia, ST=NA, C=US" >/dev/null
+          KEYSTORE_PATH="$KEYSTORE_PATH" python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          preset = Path("export_presets.cfg")
+          text = preset.read_text()
+          if "package/signed=false" not in text:
+              raise SystemExit("package/signed=false not found")
+          text = text.replace("package/signed=false", "package/signed=true", 1)
+
+          marker = "\n[preset.1]\n"
+          if marker not in text:
+              raise SystemExit("iOS preset marker not found")
+          keystore = os.environ["KEYSTORE_PATH"].replace("\\", "/")
+          signing = (
+              '\nkeystore/release="%s"\n' % keystore
+              + 'keystore/release_user="eclipse_alpha1"\n'
+              + 'keystore/release_password="eclipse123"\n'
+          )
+          text = text.replace(marker, signing + marker, 1)
+          preset.write_text(text)
+          PY
+
       - name: Export APK
         shell: bash
         run: |
