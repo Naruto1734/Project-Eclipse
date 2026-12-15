@@ -144,11 +144,13 @@ jobs:
           print('installed android template from', source_root)
           print('android/build exists:', (dest / 'build').is_dir())
           print('android top:', sorted([p.name for p in dest.iterdir()])[:30])
-          if not (dest / 'build').is_dir():
-              # Some templates may not include a build dir named build/; show what we got.
+          # Godot 4.3 Android template may not include a prebuilt build/ dir; the source template is enough.
+          required = ['build.gradle', 'AndroidManifest.xml']
+          missing = [r for r in required if not (dest / r).exists()]
+          if missing:
               for p in sorted(dest.rglob('*'))[:120]:
                   print('ANDROID:', p.relative_to(dest))
-              raise SystemExit('android/build missing after install')
+              raise SystemExit('android template missing required files: ' + ','.join(missing))
           PY
 
       - name: Generate test signing keystore and configure preset
