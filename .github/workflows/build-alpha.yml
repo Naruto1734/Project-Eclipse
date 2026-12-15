@@ -11,6 +11,14 @@ on:
         options:
           - "false"
           - "true"
+      only_android:
+        description: "Build and publish only the Android APK"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
   push:
     tags:
       - "alpha-*"
@@ -130,6 +138,7 @@ jobs:
 
   ios:
     name: Export unsigned iOS IPA
+    if: ${{ inputs.only_android != 'true' }}
     runs-on: macos-15-intel
     steps:
       - name: Checkout
@@ -256,20 +265,29 @@ jobs:
   release-android:
     name: Add APK to release
     if: ${{ inputs.only_ios != 'true' }}
-    needs: [android, release-ios]
+    needs: [android]
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
       - name: Download APK artifact
         uses: actions/download-artifact@v4
         with:
           name: android-apk
           path: dist
 
-      - name: Upload APK to existing release
+      - name: Publish APK to release
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           ls -lh dist
-          gh release upload alpha-1.0 dist/project_eclipse_alpha1.apk --clobber
+          if gh release view alpha-1.0 >/dev/null 2>&1; then
+            gh release upload alpha-1.0 dist/project_eclipse_alpha1.apk --clobber
+          else
+            gh release create alpha-1.0 dist/project_eclipse_alpha1.apk \
+              --title "Alpha 1.0" \
+              --notes-file docs/RELEASE_NOTES_ALPHA1.md
+          fi
