@@ -91,16 +91,45 @@ jobs:
             exit 1
           fi
           python3 - <<'PY'
-          import os, pathlib, zipfile
+          import os, pathlib, shutil, zipfile
           tpl = pathlib.Path(os.environ['HOME']) / '.local/share/godot/export_templates' / os.environ['TEMPLATES_VERSION'] / 'android_source.zip'
-          dest = pathlib.Path('.').resolve()
+          project = pathlib.Path('.').resolve()
+          dest = project / 'android'
+          tmp = pathlib.Path('/tmp/android_source_extract')
+          if tmp.exists():
+              shutil.rmtree(tmp)
+          tmp.mkdir(parents=True)
           with zipfile.ZipFile(tpl) as z:
-              z.extractall(dest)
-          build = dest / 'android' / 'build'
-          print('android/build exists:', build.exists())
-          if not build.exists():
-              raise SystemExit('android/build was not created by android_source.zip')
-          (dest / 'android' / '.build_version').write_text(os.environ['TEMPLATES_VERSION'] + '\n')
+              names = z.namelist()
+              print('zip entries:', len(names))
+              print('sample:', names[:10])
+              z.extractall(tmp)
+          # Find the extracted android/build dir.
+          candidates = [
+              tmp / 'android' / 'build',
+              tmp / 'build',
+          ]
+          source_root = None
+          for c in candidates:
+              if c.is_dir():
+                  source_root = c.parent
+                  break
+          if source_root is None:
+              # Fallback: search for a directory containing build/ and AndroidManifest/config.
+              for p in tmp.rglob('build'):
+                  if p.is_dir() and (p.parent / 'gradle').exists() or (p.parent / 'build.gradle').exists():
+                      source_root = p.parent
+                      break
+          if source_root is None:
+              raise SystemExit('Could not locate android source root in template zip')
+          if dest.exists():
+              shutil.rmtree(dest)
+          shutil.copytree(source_root, dest)
+          (dest / '.build_version').write_text(os.environ['TEMPLATES_VERSION'] + '\n')
+          print('installed android template from', source_root)
+          print('android/build exists:', (dest / 'build').is_dir())
+          if not (dest / 'build').is_dir():
+              raise SystemExit('android/build missing after install')
           PY
 
       - name: Generate test signing keystore and configure preset
