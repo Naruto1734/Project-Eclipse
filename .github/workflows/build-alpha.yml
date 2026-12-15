@@ -92,9 +92,11 @@ jobs:
           fi
           python3 - <<'PY'
           import os, pathlib, shutil, zipfile
-          tpl = pathlib.Path(os.environ['HOME']) / '.local/share/godot/export_templates' / os.environ['TEMPLATES_VERSION'] / 'android_source.zip'
+          version = os.environ['TEMPLATES_VERSION']
+          tpl = pathlib.Path(os.environ['HOME']) / '.local/share/godot/export_templates' / version / 'android_source.zip'
           project = pathlib.Path('.').resolve()
-          dest = project / 'android'
+          android_dir = project / 'android'
+          build_dir = android_dir / 'build'
           tmp = pathlib.Path('/tmp/android_source_extract')
           if tmp.exists():
               shutil.rmtree(tmp)
@@ -102,55 +104,44 @@ jobs:
           with zipfile.ZipFile(tpl) as z:
               names = z.namelist()
               print('zip entries:', len(names))
-              print('has build/ entry:', any(n.startswith('build/') or '/build/' in n for n in names))
-              print('sample build entries:', [n for n in names if 'build' in n.lower()][:20])
+              print('sample:', names[:12])
               z.extractall(tmp)
 
-          # Common layouts:
-          # - zip root contains build.gradle + build/ (install as android/)
-          # - zip contains android/build/...
-          source_root = None
-          if (tmp / 'android' / 'build').is_dir():
-              source_root = tmp / 'android'
-          elif (tmp / 'build').is_dir():
-              source_root = tmp
-          else:
-              # Look for a dir that has build/ as child and looks like android project.
-              for p in tmp.rglob('build'):
-                  if p.is_dir():
-                      parent = p.parent
-                      if (parent / 'build.gradle').exists() or (parent / 'settings.gradle').exists() or (parent / 'gradle').exists() or (parent / 'AndroidManifest.xml').exists():
-                          source_root = parent
-                          break
-          if source_root is None:
-              # Last resort: if extracted root looks like android project, use it.
-              root_items = list(tmp.iterdir())
-              if len(root_items) == 1 and root_items[0].is_dir():
-                  candidate = root_items[0]
-              else:
-                  candidate = tmp
+          # Godot 4.3 expects:
+          #   res://android/.build_version
+          #   res://android/build/  (gradle project: build.gradle, src/, libs/, etc.)
+          # The android_source.zip root is the gradle project itself.
+          source_root = tmp
+          # If zip wrapped in a single top-level dir, unwrap it.
+          root_items = [p for p in tmp.iterdir() if p.name != '__MACOSX']
+          if len(root_items) == 1 and root_items[0].is_dir():
+              candidate = root_items[0]
               if (candidate / 'build.gradle').exists() or (candidate / 'AndroidManifest.xml').exists():
                   source_root = candidate
-          if source_root is None:
-              # Debug
+
+          if not ((source_root / 'build.gradle').exists() or (source_root / 'AndroidManifest.xml').exists()):
               for p in sorted(tmp.rglob('*'))[:120]:
                   print('EXTRACTED:', p.relative_to(tmp))
-              raise SystemExit('Could not locate android source root in template zip')
+              raise SystemExit('Could not locate android gradle template root in zip')
 
-          if dest.exists():
-              shutil.rmtree(dest)
-          shutil.copytree(source_root, dest)
-          (dest / '.build_version').write_text(os.environ['TEMPLATES_VERSION'] + '\n')
-          # Godot 4.3 expects res://android/build to exist for gradle builds.
-          (dest / 'build').mkdir(parents=True, exist_ok=True)
-          print('installed android template from', source_root)
-          print('android/build exists:', (dest / 'build').is_dir())
-          print('android top:', sorted([p.name for p in dest.iterdir()])[:30])
-          required = ['build.gradle', 'AndroidManifest.xml', 'build']
-          missing = [r for r in required if not (dest / r).exists()]
+          if android_dir.exists():
+              shutil.rmtree(android_dir)
+          build_dir.mkdir(parents=True, exist_ok=True)
+          # Copy template contents into android/build (the gradle project).
+          for item in source_root.iterdir():
+              target = build_dir / item.name
+              if item.is_dir():
+                  shutil.copytree(item, target)
+              else:
+                  shutil.copy2(item, target)
+
+          (android_dir / '.build_version').write_text(version + '\n')
+          print('installed android template into', build_dir)
+          print('android top:', sorted([p.name for p in android_dir.iterdir()]))
+          print('android/build top:', sorted([p.name for p in build_dir.iterdir()])[:30])
+          required = [android_dir / '.build_version', build_dir / 'build.gradle', build_dir / 'AndroidManifest.xml']
+          missing = [str(p.relative_to(project)) for p in required if not p.exists()]
           if missing:
-              for p in sorted(dest.rglob('*'))[:120]:
-                  print('ANDROID:', p.relative_to(dest))
               raise SystemExit('android template missing required files: ' + ','.join(missing))
           PY
 
