@@ -141,11 +141,12 @@ jobs:
               shutil.rmtree(dest)
           shutil.copytree(source_root, dest)
           (dest / '.build_version').write_text(os.environ['TEMPLATES_VERSION'] + '\n')
+          # Godot 4.3 expects res://android/build to exist for gradle builds.
+          (dest / 'build').mkdir(parents=True, exist_ok=True)
           print('installed android template from', source_root)
           print('android/build exists:', (dest / 'build').is_dir())
           print('android top:', sorted([p.name for p in dest.iterdir()])[:30])
-          # Godot 4.3 Android template may not include a prebuilt build/ dir; the source template is enough.
-          required = ['build.gradle', 'AndroidManifest.xml']
+          required = ['build.gradle', 'AndroidManifest.xml', 'build']
           missing = [r for r in required if not (dest / r).exists()]
           if missing:
               for p in sorted(dest.rglob('*'))[:120]:
