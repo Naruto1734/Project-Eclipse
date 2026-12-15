@@ -102,33 +102,52 @@ jobs:
           with zipfile.ZipFile(tpl) as z:
               names = z.namelist()
               print('zip entries:', len(names))
-              print('sample:', names[:10])
+              print('has build/ entry:', any(n.startswith('build/') or '/build/' in n for n in names))
+              print('sample build entries:', [n for n in names if 'build' in n.lower()][:20])
               z.extractall(tmp)
-          # Find the extracted android/build dir.
-          candidates = [
-              tmp / 'android' / 'build',
-              tmp / 'build',
-          ]
+
+          # Common layouts:
+          # - zip root contains build.gradle + build/ (install as android/)
+          # - zip contains android/build/...
           source_root = None
-          for c in candidates:
-              if c.is_dir():
-                  source_root = c.parent
-                  break
-          if source_root is None:
-              # Fallback: search for a directory containing build/ and AndroidManifest/config.
+          if (tmp / 'android' / 'build').is_dir():
+              source_root = tmp / 'android'
+          elif (tmp / 'build').is_dir():
+              source_root = tmp
+          else:
+              # Look for a dir that has build/ as child and looks like android project.
               for p in tmp.rglob('build'):
-                  if p.is_dir() and (p.parent / 'gradle').exists() or (p.parent / 'build.gradle').exists():
-                      source_root = p.parent
-                      break
+                  if p.is_dir():
+                      parent = p.parent
+                      if (parent / 'build.gradle').exists() or (parent / 'settings.gradle').exists() or (parent / 'gradle').exists() or (parent / 'AndroidManifest.xml').exists():
+                          source_root = parent
+                          break
           if source_root is None:
+              # Last resort: if extracted root looks like android project, use it.
+              root_items = list(tmp.iterdir())
+              if len(root_items) == 1 and root_items[0].is_dir():
+                  candidate = root_items[0]
+              else:
+                  candidate = tmp
+              if (candidate / 'build.gradle').exists() or (candidate / 'AndroidManifest.xml').exists():
+                  source_root = candidate
+          if source_root is None:
+              # Debug
+              for p in sorted(tmp.rglob('*'))[:120]:
+                  print('EXTRACTED:', p.relative_to(tmp))
               raise SystemExit('Could not locate android source root in template zip')
+
           if dest.exists():
               shutil.rmtree(dest)
           shutil.copytree(source_root, dest)
           (dest / '.build_version').write_text(os.environ['TEMPLATES_VERSION'] + '\n')
           print('installed android template from', source_root)
           print('android/build exists:', (dest / 'build').is_dir())
+          print('android top:', sorted([p.name for p in dest.iterdir()])[:30])
           if not (dest / 'build').is_dir():
+              # Some templates may not include a build dir named build/; show what we got.
+              for p in sorted(dest.rglob('*'))[:120]:
+                  print('ANDROID:', p.relative_to(dest))
               raise SystemExit('android/build missing after install')
           PY
 
