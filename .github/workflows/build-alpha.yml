@@ -84,7 +84,24 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          godot --headless --path . --install-android-build-template
+          TEMPLATE_ZIP="$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}/android_source.zip"
+          if [ ! -f "$TEMPLATE_ZIP" ]; then
+            echo "android_source.zip not found at $TEMPLATE_ZIP" >&2
+            find "$HOME/.local/share/godot/export_templates" -maxdepth 3 -type f | sort >&2 || true
+            exit 1
+          fi
+          python3 - <<'PY'
+          import os, pathlib, zipfile
+          tpl = pathlib.Path(os.environ['HOME']) / '.local/share/godot/export_templates' / os.environ['TEMPLATES_VERSION'] / 'android_source.zip'
+          dest = pathlib.Path('.').resolve()
+          with zipfile.ZipFile(tpl) as z:
+              z.extractall(dest)
+          build = dest / 'android' / 'build'
+          print('android/build exists:', build.exists())
+          if not build.exists():
+              raise SystemExit('android/build was not created by android_source.zip')
+          (dest / 'android' / '.build_version').write_text(os.environ['TEMPLATES_VERSION'] + '\n')
+          PY
 
       - name: Generate test signing keystore and configure preset
         shell: bash
