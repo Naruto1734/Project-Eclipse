@@ -16,9 +16,9 @@ First playable alpha of the Godot 4 Mobile-renderer 3D action-survival RPG.
 | Asset | Size | Verification |
 | --- | --- | --- |
 | `project_eclipse_alpha1.apk` | 693,544,207 bytes (661.4 MiB) | APK v2/v3 signing block present; `classes.dex` and `AndroidManifest.xml` present; all 8 `.bank` files under `assets/assets/packs/`. |
-| `ProjectEclipseAlpha1.ipa` | 641,751,504 bytes (612.0 MiB) | Valid `Payload/ProjectEclipseAlpha1.app`; bundle ID `com.eclipse.ashfall.breach`, `MinimumOSVersion` 15.0 (iOS 15 through latest, no upper bound); no provisioning profile or code signature; all 8 banks inside `ProjectEclipseAlpha1.pck`. |
+| `ProjectEclipseAlpha1.ipa` | 641,751,515 bytes (612.0 MiB) | Valid `Payload/ProjectEclipseAlpha1.app`; bundle ID `com.eclipse.ashfall.breach`, `MinimumOSVersion` 15.0 (iOS 15 through latest, no upper bound); no provisioning profile or code signature; all 8 banks inside `ProjectEclipseAlpha1.pck`. |
 
-Both assets pass the CI 500 MB gate (> 524,288,000 bytes) and were taken from the successful build run `50104202742`.
+Both assets pass the CI 500 MB gate (> 524,288,000 bytes). The APK came from build run `50104202742`; the iOS 15+ IPA came from build run `50108709141`.
 
 ### Build notes
 
