@@ -11,6 +11,15 @@ First playable alpha of the Godot 4 Mobile-renderer 3D action-survival RPG.
 - Procedural geometry and synthesized audio fallbacks, plus wired texture/model/audio asset banks generated for the export.
 - Low/Medium/High material tiers swap albedo/normal/AO textures and post-FX cleanly on the Mobile renderer.
 
+### Published binaries (alpha-1.0)
+
+| Asset | Size | Verification |
+| --- | --- | --- |
+| `project_eclipse_alpha1.apk` | 693,544,207 bytes (661.4 MiB) | APK v2/v3 signing block present; `classes.dex` and `AndroidManifest.xml` present; all 8 `.bank` files under `assets/assets/packs/`. |
+| `ProjectEclipseAlpha1.ipa` | 641,751,504 bytes (612.0 MiB) | Valid `Payload/ProjectEclipseAlpha1.app`; bundle ID `com.eclipse.ashfall.breach`, `MinimumOSVersion` 15.8.8; no provisioning profile or code signature; all 8 banks inside `ProjectEclipseAlpha1.pck`. |
+
+Both assets pass the CI 500 MB gate (> 524,288,000 bytes) and were taken from the successful build run `50104202742`.
+
 ### Build notes
 
 - `project_eclipse_alpha1.apk` — Android 12+ (API 31+), arm64-v8a, **signed with an auto-generated CI test key** so it is installable and playable via `adb install -r` or an APK installer. It is not for Play Store distribution; re-sign with your own keystore for release.
