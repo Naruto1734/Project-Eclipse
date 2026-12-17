@@ -299,6 +299,7 @@ jobs:
             CODE_SIGN_ENTITLEMENTS="" \
             PROVISIONING_PROFILE_SPECIFIER="" \
             DEVELOPMENT_TEAM="" \
+            IPHONEOS_DEPLOYMENT_TARGET=15.0 \
             build
           APP_PATH=$(find "$PROJ_DIR/DerivedData/Build/Products/Release-iphoneos" -maxdepth 2 -name '*.app' | head -n 1)
           if [ -z "$APP_PATH" ]; then
@@ -321,6 +322,23 @@ jobs:
           SIZE=$(stat -f%z "$IPA")
           echo "IPA size: $SIZE bytes"
           test "$SIZE" -gt 524288000
+
+      - name: Verify iOS 15 deployment target
+        shell: bash
+        run: |
+          set -euo pipefail
+          IPA="builds/ios/ProjectEclipseAlpha1.ipa"
+          rm -rf /tmp/eclipse_ipa_plist
+          mkdir -p /tmp/eclipse_ipa_plist
+          unzip -q -o "$IPA" 'Payload/*.app/Info.plist' -d /tmp/eclipse_ipa_plist
+          PLIST=$(find /tmp/eclipse_ipa_plist -name 'Info.plist' | head -n 1)
+          if [ -z "$PLIST" ]; then
+            echo "Info.plist not found in IPA" >&2
+            exit 1
+          fi
+          MIN_OS=$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$PLIST")
+          echo "MinimumOSVersion: $MIN_OS"
+          test "$MIN_OS" = "15.0"
 
       - name: Upload IPA
         uses: actions/upload-artifact@v4

@@ -119,7 +119,7 @@ On Windows, use `python` instead of `python3`. If your local Python environment 
 9. Verify the APK is larger than 524,288,000 bytes.
 10. Keep `permissions/internet=false` for the sandbox build. Enable it only when a real custom-purchase SDK requires network access.
 
-## 5. iOS 15.8.8 through iOS 26 export
+## 5. iOS 15 through latest iOS export
 
 iOS export requires macOS, Xcode, command-line tools and Godot iOS export templates.
 
@@ -127,10 +127,10 @@ iOS export requires macOS, Xcode, command-line tools and Godot iOS export templa
 2. Open **Project → Export → iOS - Alpha 1.0**.
 3. Confirm the same `include_filter="assets/*,assets/**/*"` so banks are exported.
 4. Set your Apple developer team, bundle ID and signing identity/provisioning profile.
-5. Confirm `application/min_ios_version="15.8.8"`. If Xcode rejects the patch-level value, use `15.8` in the preset and add `MinimumOSVersion=15.8.8` through `application/additional_plist_content`.
+5. Confirm `application/min_ios_version="15.0"`. This sets `MinimumOSVersion=15.0` with no maximum version, so every iOS 15.x device and all later iOS releases are supported.
 6. For an unsigned Sideloadly IPA, export the Xcode project only, build with `CODE_SIGNING_ALLOWED=NO`, and zip `Payload/` into `ProjectEclipseAlpha1.ipa`. CI performs these steps automatically.
 7. Export to `builds/ios/`.
-8. Test on at least one iOS 15.8.8 device and one current iOS device. The target range extends through iOS 26.
+8. Test on at least one iOS 15.0 device and one device on the latest iOS release. The deployment target has no upper bound.
 9. Verify the IPA is larger than 524,288,000 bytes.
 10. Use instrumentation to verify texture memory stays predictable during repeated zone transitions; banks are file-backed and are not fully loaded into RAM.
 
@@ -155,7 +155,7 @@ For each transition — SafeHouse → Outskirts → District → Arena → Distr
 
 ## 8. Performance smoke test
 
-- Low preset on an older Android 12 device and an iOS 15.8.8 device: target stable frame time, minimal shadows, shorter draw distance.
+- Low preset on an older Android 12 device and an iOS 15 device: target stable frame time, minimal shadows, shorter draw distance.
 - Medium preset on mid-tier devices.
 - High preset on flagship devices with PBR imports and baked AO.
 - Watch for audio voice clipping during shotgun fire, multiple Aberrant growls and boss phase transitions; adjust `max_voices`/`cooldown` in `AudioDatabase` if needed.

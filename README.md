@@ -56,7 +56,7 @@ Full details live in `docs/CONTROLS.md`.
 - `docs/MANUAL_GODOT_STEPS.md` — editor-only asset/import/export work.
 - `docs/FILE_MANIFEST.md` — file-by-file explanation.
 - `docs/AUDIO_CUE_MAP.md` — audio cue slots and fallback policy.
-- `export_presets.cfg` — Android 12+ and iOS 15.8.8+ presets.
+- `export_presets.cfg` — Android 12+ and iOS 15+ (through current iOS) presets.
 
 ## Monetization
 

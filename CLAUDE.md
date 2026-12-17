@@ -3,10 +3,10 @@
 ## Product identity
 
 - Genre: 3D semi-open / hub-and-spoke story action-survival RPG.
-- Platforms: Android 12+ (API 31+) and iOS 15.8.8 through iOS 26, plus PC keyboard/mouse test support.
+- Platforms: Android 12+ (API 31+) and iOS 15 through the latest iOS release (no upper bound), plus PC keyboard/mouse test support.
 - Engine/renderer: Godot 4.x with the **Mobile** renderer.
 - Monetization: **zero ads**. No forced, rewarded, banner, interstitial, or reward-callback ad SDK. Purchases are custom and use the `StoreManager` purchase hooks only.
-- Art direction: gritty urban realism. Target High preset quality near GTA IV; Medium near GTA San Andreas; Low remains readable on older iOS 15.8.8 and Android 12 devices.
+- Art direction: gritty urban realism. Target High preset quality near GTA IV; Medium near GTA San Andreas; Low remains readable on older iOS 15 devices and Android 12 devices.
 - Asset target: design import slots and asset folders for a **500 MB+** final bundle. Alpha runs immediately with procedural geometry and synthesized audio fallbacks.
 
 ## Story canon
