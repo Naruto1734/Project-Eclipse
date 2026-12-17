@@ -1,1 +1,13 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgPHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9InJnYig5Miw5NiwxMDIpIiAvPgogIDxnPgogICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iODUiIGhlaWdodD0iOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEwKSIgLz4KICAgICAgPHJlY3QgeD0iMzIiIHk9IjIzIiB3aWR0aD0iODUiIGhlaWdodD0iOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEwKSIgLz4KICAgICAgPHJlY3QgeD0iNjQiIHk9IjQ3IiB3aWR0aD0iODUiIGhlaWdodD0iOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEwKSIgLz4KICAgICAgPHJlY3QgeD0iOTYiIHk9IjcwIiB3aWR0aD0iODUiIGhlaWdodD0iOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEwKSIgLz4KICAgICAgPHJlY3QgeD0iMTI4IiB5PSI5MyIgd2lkdGg9Ijg1IiBoZWlnaHQ9IjgiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xMCkiIC8+CiAgICAgIDxyZWN0IHg9IjE2MCIgeT0iMTE2IiB3aWR0aD0iODUiIGhlaWdodD0iOCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEwKSIgLz4KICAgICAgPHJlY3QgeD0iMTkyIiB5PSIxNDAiIHdpZHRoPSI4NSIgaGVpZ2h0PSI4IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTApIiAvPgogICAgICA8cmVjdCB4PSIyMjQiIHk9IjE2MyIgd2lkdGg9Ijg1IiBoZWlnaHQ9IjgiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xMCkiIC8+CiAgPC9nPgo8L3N2Zz4K
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="rgb(92,96,102)" />
+  <g>
+      <rect x="0" y="0" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="32" y="23" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="64" y="47" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="96" y="70" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="128" y="93" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="160" y="116" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="192" y="140" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+      <rect x="224" y="163" width="85" height="8" fill="rgba(255,255,255,0.10)" />
+  </g>
+</svg>

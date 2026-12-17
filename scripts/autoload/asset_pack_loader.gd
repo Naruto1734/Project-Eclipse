@@ -1,1 +1,143 @@
-ZXh0ZW5kcyBOb2RlCgojIyBDb25maWd1cmFibGUgYXNzZXQvYXVkaW8gcGFjayBsb2FkZXIuCiMjCiMjIFJlYWRzIGFzc2V0cy9wYWNrcy9wYWNrX2NvbmZpZy5qc29uIGJ5IGRlZmF1bHQuIEEgZGV2aWNlIG9yIHN0b3JlIGJ1aWxkIGNhbgojIyBvdmVycmlkZSB0aGUgbGlzdCBieSB3cml0aW5nIHVzZXI6Ly9lY2xpcHNlX2Fzc2V0X3BhY2tzLmpzb24gd2l0aCB0aGUgc2FtZQojIyBzY2hlbWEuIEdlbmVyYXRlZCBiYW5rcyB1c2UgdGhlIFBFQUIxIGNvbnRhaW5lcjoKIyMgICBieXRlcyAwLi40ICAgIlBFQUIxIgojIyAgIGJ5dGVzIDUuLjggICBsaXR0bGUtZW5kaWFuIGhlYWRlciBsZW5ndGgKIyMgICBieXRlcyA4Li5OICAgVVRGLTggSlNPTiBoZWFkZXIKIyMgICBieXRlcyBOLi4gICAgcGF5bG9hZCAocGNtMTZsZSBmb3IgYXVkaW8sIHJnYmE4IGZvciB0ZXh0dXJlIG1hc3RlcnMpCiMjCiMjIFRoZSBsb2FkZXIgb25seSBpbnNwZWN0cyBoZWFkZXJzIGFuZCBzaXplczsgaXQgbmV2ZXIgcmVhZHMgYSBmdWxsIDEwMCBNQgojIyBiYW5rIGludG8gbWVtb3J5IGR1cmluZyBub3JtYWwgcGxheS4KCmNvbnN0IENPTkZJR19QQVRIOiBTdHJpbmcgPSAicmVzOi8vYXNzZXRzL3BhY2tzL3BhY2tfY29uZmlnLmpzb24iCmNvbnN0IFVTRVJfQ09ORklHX1BBVEg6IFN0cmluZyA9ICJ1c2VyOi8vZWNsaXBzZV9hc3NldF9wYWNrcy5qc29uIgpjb25zdCBNQUdJQzogU3RyaW5nID0gIlBFQUIxIgoKdmFyIF9jb25maWc6IERpY3Rpb25hcnkgPSB7fQp2YXIgX2luZm9fY2FjaGU6IERpY3Rpb25hcnkgPSB7fQoKZnVuYyBfcmVhZHkoKSAtPiB2b2lkOgoJbG9hZF9jb25maWcoKQoKZnVuYyBsb2FkX2NvbmZpZygpIC0+IERpY3Rpb25hcnk6Cgl2YXIgcGF0aDogU3RyaW5nID0gVVNFUl9DT05GSUdfUEFUSCBpZiBGaWxlQWNjZXNzLmZpbGVfZXhpc3RzKFVTRVJfQ09ORklHX1BBVEgpIGVsc2UgQ09ORklHX1BBVEgKCXZhciBmaWxlOiBGaWxlQWNjZXNzID0gRmlsZUFjY2Vzcy5vcGVuKHBhdGgsIEZpbGVBY2Nlc3MuUkVBRCkKCWlmIGZpbGUgPT0gbnVsbDoKCQlwdXNoX3dhcm5pbmcoIkFzc2V0UGFja0xvYWRlcjogY2Fubm90IHJlYWQgJXM7IGJhbmtzIHdpbGwgdXNlIG1hbmlmZXN0IGZhbGxiYWNrcyIgJSBwYXRoKQoJCV9jb25maWcgPSB7InBhY2tzIjogW10sICJtaW5pbXVtX3RvdGFsX2J5dGVzIjogMH0KCQlyZXR1cm4gX2NvbmZpZwoJdmFyIHBhcnNlZDogVmFyaWFudCA9IEpTT04ucGFyc2Vfc3RyaW5nKGZpbGUuZ2V0X2FzX3RleHQoKSkKCWZpbGUuY2xvc2UoKQoJaWYgcGFyc2VkIGlzIERpY3Rpb25hcnk6CgkJX2NvbmZpZyA9IHBhcnNlZCBhcyBEaWN0aW9uYXJ5CgllbHNlOgoJCXB1c2hfd2FybmluZygiQXNzZXRQYWNrTG9hZGVyOiBpbnZhbGlkIEpTT04gaW4gJXMiICUgcGF0aCkKCQlfY29uZmlnID0geyJwYWNrcyI6IFtdLCAibWluaW11bV90b3RhbF9ieXRlcyI6IDB9CglfaW5mb19jYWNoZS5jbGVhcigpCglyZXR1cm4gX2NvbmZpZwoKCmZ1bmMgZ2V0X3BhY2tzKHRpZXI6IFN0cmluZyA9ICIiLCBraW5kOiBTdHJpbmcgPSAiIikgLT4gQXJyYXk6Cgl2YXIgcGFja3M6IFZhcmlhbnQgPSBfY29uZmlnLmdldCgicGFja3MiLCBbXSkKCWlmIG5vdCAocGFja3MgaXMgQXJyYXkpOgoJCXJldHVybiBbXQoJdmFyIHJlc3VsdDogQXJyYXkgPSBbXQoJZm9yIGVudHJ5IGluIChwYWNrcyBhcyBBcnJheSk6CgkJaWYgbm90IChlbnRyeSBpcyBEaWN0aW9uYXJ5KToKCQkJY29udGludWUKCQl2YXIgZGF0YTogRGljdGlvbmFyeSA9IGVudHJ5IGFzIERpY3Rpb25hcnkKCQl2YXIgcGFja190aWVyOiBTdHJpbmcgPSBTdHJpbmcoZGF0YS5nZXQoInRpZXIiLCAiYWxsIikpCgkJaWYgdGllciAhPSAiIiBhbmQgcGFja190aWVyICE9ICJhbGwiIGFuZCBwYWNrX3RpZXIgIT0gdGllcjoKCQkJY29udGludWUKCQlpZiBraW5kICE9ICIiIGFuZCBTdHJpbmcoZGF0YS5nZXQoImtpbmQiLCAiIikpICE9IGtpbmQ6CgkJCWNvbnRpbnVlCgkJcmVzdWx0LmFwcGVuZChkYXRhLmR1cGxpY2F0ZSh0cnVlKSkKCXJldHVybiByZXN1bHQKCgpmdW5jIGlzX3BhY2tfYXZhaWxhYmxlKHBhdGg6IFN0cmluZykgLT4gYm9vbDoKCXZhciBpbmZvOiBEaWN0aW9uYXJ5ID0gZ2V0X3BhY2tfaW5mbyhwYXRoKQoJcmV0dXJuIGJvb2woaW5mby5nZXQoImV4aXN0cyIsIGZhbHNlKSkgYW5kIGJvb2woaW5mby5nZXQoInZhbGlkIiwgZmFsc2UpKQoKCmZ1bmMgZ2V0X3BhY2tfaW5mbyhwYXRoOiBTdHJpbmcpIC0+IERpY3Rpb25hcnk6CglpZiBwYXRoID09ICIiOgoJCXJldHVybiB7fQoJaWYgX2luZm9fY2FjaGUuaGFzKHBhdGgpOgoJCXJldHVybiBfaW5mb19jYWNoZVtwYXRoXQoJdmFyIGluZm86IERpY3Rpb25hcnkgPSB7InBhdGgiOiBwYXRoLCAiZXhpc3RzIjogZmFsc2UsICJ2YWxpZCI6IGZhbHNlLCAic2l6ZSI6IDB9CglpZiBub3QgRmlsZUFjY2Vzcy5maWxlX2V4aXN0cyhwYXRoKToKCQlfaW5mb19jYWNoZVtwYXRoXSA9IGluZm8KCQlyZXR1cm4gaW5mbwoJdmFyIGZpbGU6IEZpbGVBY2Nlc3MgPSBGaWxlQWNjZXNzLm9wZW4ocGF0aCwgRmlsZUFjY2Vzcy5SRUFEKQoJaWYgZmlsZSA9PSBudWxsOgoJCV9pbmZvX2NhY2hlW3BhdGhdID0gaW5mbwoJCXJldHVybiBpbmZvCglpbmZvWyJleGlzdHMiXSA9IHRydWUKCWluZm9bInNpemUiXSA9IGludChmaWxlLmdldF9sZW5ndGgoKSkKCWlmIGluZm9bInNpemUiXSA+PSA5OgoJCXZhciBtYWdpYzogU3RyaW5nID0gZmlsZS5nZXRfYnVmZmVyKDUpLmdldF9zdHJpbmdfZnJvbV9hc2NpaSgpCgkJaW5mb1sidmFsaWQiXSA9IG1hZ2ljID09IE1BR0lDCgkJdmFyIGhlYWRlcl9zaXplOiBpbnQgPSBmaWxlLmdldF8zMigpCgkJaWYgbWFnaWMgPT0gTUFHSUMgYW5kIGhlYWRlcl9zaXplID4gMCBhbmQgaGVhZGVyX3NpemUgPCAoMTAyNCAqIDEwMjQpOgoJCQl2YXIgcGFyc2VkOiBWYXJpYW50ID0gSlNPTi5wYXJzZV9zdHJpbmcoZmlsZS5nZXRfYnVmZmVyKGhlYWRlcl9zaXplKS5nZXRfc3RyaW5nX2Zyb21fdXRmOCgpKQoJCQlpZiBwYXJzZWQgaXMgRGljdGlvbmFyeToKCQkJCXZhciBoZWFkZXI6IERpY3Rpb25hcnkgPSBwYXJzZWQgYXMgRGljdGlvbmFyeQoJCQkJaW5mb1sibmFtZSJdID0gU3RyaW5nKGhlYWRlci5nZXQoIm5hbWUiLCAiIikpCgkJCQlpbmZvWyJ0aWVyIl0gPSBTdHJpbmcoaGVhZGVyLmdldCgidGllciIsICIiKSkKCQkJCWluZm9bImtpbmQiXSA9IFN0cmluZyhoZWFkZXIuZ2V0KCJraW5kIiwgIiIpKQoJCQkJaW5mb1sic2xvdCJdID0gU3RyaW5nKGhlYWRlci5nZXQoInNsb3QiLCAiIikpCgkJCQlpbmZvWyJjb250ZW50Il0gPSBTdHJpbmcoaGVhZGVyLmdldCgiY29udGVudCIsICIiKSkKCQkJCWluZm9bInBheWxvYWRfYnl0ZXMiXSA9IGludChoZWFkZXIuZ2V0KCJwYXlsb2FkX2J5dGVzIiwgMCkpCglmaWxlLmNsb3NlKCkKCV9pbmZvX2NhY2hlW3BhdGhdID0gaW5mbwoJcmV0dXJuIGluZm8KCgpmdW5jIGdldF9hdWRpb19wYWNrX3BhdGhzKHpvbmVfaWQ6IFN0cmluZyA9ICIiKSAtPiBBcnJheToKCXZhciBwYXRoczogQXJyYXkgPSBbXQoJZm9yIGVudHJ5IGluIGdldF9wYWNrcygiYWxsIiwgImF1ZGlvIik6CgkJaWYgZW50cnkgaXMgRGljdGlvbmFyeToKCQkJdmFyIGRhdGE6IERpY3Rpb25hcnkgPSBlbnRyeSBhcyBEaWN0aW9uYXJ5CgkJCWlmIHpvbmVfaWQgPT0gIiIgb3IgU3RyaW5nKGRhdGEuZ2V0KCJzbG90IiwgIiIpKSA9PSB6b25lX2lkOgoJCQkJcGF0aHMuYXBwZW5kKFN0cmluZyhkYXRhLmdldCgicGF0aCIsICIiKSkpCglyZXR1cm4gcGF0aHMKCgpmdW5jIHJlcG9ydCgpIC0+IERpY3Rpb25hcnk6Cgl2YXIgdG90YWw6IGludCA9IDAKCXZhciBhdmFpbGFibGU6IGludCA9IDAKCXZhciB2YWxpZDogaW50ID0gMAoJdmFyIGRldGFpbHM6IEFycmF5ID0gW10KCWZvciBlbnRyeSBpbiBnZXRfcGFja3MoKToKCQlpZiBlbnRyeSBpcyBEaWN0aW9uYXJ5OgoJCQl2YXIgZGF0YTogRGljdGlvbmFyeSA9IGVudHJ5IGFzIERpY3Rpb25hcnkKCQkJdmFyIHBhdGg6IFN0cmluZyA9IFN0cmluZyhkYXRhLmdldCgicGF0aCIsICIiKSkKCQkJdmFyIGluZm86IERpY3Rpb25hcnkgPSBnZXRfcGFja19pbmZvKHBhdGgpCgkJCXZhciBzaXplOiBpbnQgPSBpbnQoaW5mby5nZXQoInNpemUiLCAwKSkKCQkJdG90YWwgKz0gc2l6ZQoJCQlpZiBib29sKGluZm8uZ2V0KCJleGlzdHMiLCBmYWxzZSkpOgoJCQkJYXZhaWxhYmxlICs9IDEKCQkJaWYgYm9vbChpbmZvLmdldCgidmFsaWQiLCBmYWxzZSkpOgoJCQkJdmFsaWQgKz0gMQoJCQlkZXRhaWxzLmFwcGVuZCh7CgkJCQkicGF0aCI6IHBhdGgsCgkJCQkidGllciI6IFN0cmluZyhkYXRhLmdldCgidGllciIsICIiKSksCgkJCQkia2luZCI6IFN0cmluZyhkYXRhLmdldCgia2luZCIsICIiKSksCgkJCQkiYnl0ZXMiOiBzaXplLAoJCQkJInZhbGlkIjogYm9vbChpbmZvLmdldCgidmFsaWQiLCBmYWxzZSkpLAoJCQl9KQoJdmFyIG1pbmltdW06IGludCA9IGludChfY29uZmlnLmdldCgibWluaW11bV90b3RhbF9ieXRlcyIsIDApKQoJcmV0dXJuIHsKCQkiY291bnQiOiBkZXRhaWxzLnNpemUoKSwKCQkiYXZhaWxhYmxlIjogYXZhaWxhYmxlLAoJCSJ2YWxpZCI6IHZhbGlkLAoJCSJ0b3RhbF9ieXRlcyI6IHRvdGFsLAoJCSJtaW5pbXVtX3RvdGFsX2J5dGVzIjogbWluaW11bSwKCQkibWluaW11bV9tZXQiOiBtaW5pbXVtIDw9IDAgb3IgdG90YWwgPj0gbWluaW11bSwKCQkicGFja3MiOiBkZXRhaWxzLAoJfQo=
+extends Node
+
+## Configurable asset/audio pack loader.
+##
+## Reads assets/packs/pack_config.json by default. A device or store build can
+## override the list by writing user://eclipse_asset_packs.json with the same
+## schema. Generated banks use the PEAB1 container:
+##   bytes 0..4   "PEAB1"
+##   bytes 5..8   little-endian header length
+##   bytes 8..N   UTF-8 JSON header
+##   bytes N..    payload (pcm16le for audio, rgba8 for texture masters)
+##
+## The loader only inspects headers and sizes; it never reads a full 100 MB
+## bank into memory during normal play.
+
+const CONFIG_PATH: String = "res://assets/packs/pack_config.json"
+const USER_CONFIG_PATH: String = "user://eclipse_asset_packs.json"
+const MAGIC: String = "PEAB1"
+
+var _config: Dictionary = {}
+var _info_cache: Dictionary = {}
+
+func _ready() -> void:
+	load_config()
+
+func load_config() -> Dictionary:
+	var path: String = USER_CONFIG_PATH if FileAccess.file_exists(USER_CONFIG_PATH) else CONFIG_PATH
+	var file: FileAccess = FileAccess.open(path, FileAccess.READ)
+	if file == null:
+		push_warning("AssetPackLoader: cannot read %s; banks will use manifest fallbacks" % path)
+		_config = {"packs": [], "minimum_total_bytes": 0}
+		return _config
+	var parsed: Variant = JSON.parse_string(file.get_as_text())
+	file.close()
+	if parsed is Dictionary:
+		_config = parsed as Dictionary
+	else:
+		push_warning("AssetPackLoader: invalid JSON in %s" % path)
+		_config = {"packs": [], "minimum_total_bytes": 0}
+	_info_cache.clear()
+	return _config
+
+
+func get_packs(tier: String = "", kind: String = "") -> Array:
+	var packs: Variant = _config.get("packs", [])
+	if not (packs is Array):
+		return []
+	var result: Array = []
+	for entry in (packs as Array):
+		if not (entry is Dictionary):
+			continue
+		var data: Dictionary = entry as Dictionary
+		var pack_tier: String = String(data.get("tier", "all"))
+		if tier != "" and pack_tier != "all" and pack_tier != tier:
+			continue
+		if kind != "" and String(data.get("kind", "")) != kind:
+			continue
+		result.append(data.duplicate(true))
+	return result
+
+
+func is_pack_available(path: String) -> bool:
+	var info: Dictionary = get_pack_info(path)
+	return bool(info.get("exists", false)) and bool(info.get("valid", false))
+
+
+func get_pack_info(path: String) -> Dictionary:
+	if path == "":
+		return {}
+	if _info_cache.has(path):
+		return _info_cache[path]
+	var info: Dictionary = {"path": path, "exists": false, "valid": false, "size": 0}
+	if not FileAccess.file_exists(path):
+		_info_cache[path] = info
+		return info
+	var file: FileAccess = FileAccess.open(path, FileAccess.READ)
+	if file == null:
+		_info_cache[path] = info
+		return info
+	info["exists"] = true
+	info["size"] = int(file.get_length())
+	if info["size"] >= 9:
+		var magic: String = file.get_buffer(5).get_string_from_ascii()
+		info["valid"] = magic == MAGIC
+		var header_size: int = file.get_32()
+		if magic == MAGIC and header_size > 0 and header_size < (1024 * 1024):
+			var parsed: Variant = JSON.parse_string(file.get_buffer(header_size).get_string_from_utf8())
+			if parsed is Dictionary:
+				var header: Dictionary = parsed as Dictionary
+				info["name"] = String(header.get("name", ""))
+				info["tier"] = String(header.get("tier", ""))
+				info["kind"] = String(header.get("kind", ""))
+				info["slot"] = String(header.get("slot", ""))
+				info["content"] = String(header.get("content", ""))
+				info["payload_bytes"] = int(header.get("payload_bytes", 0))
+	file.close()
+	_info_cache[path] = info
+	return info
+
+
+func get_audio_pack_paths(zone_id: String = "") -> Array:
+	var paths: Array = []
+	for entry in get_packs("all", "audio"):
+		if entry is Dictionary:
+			var data: Dictionary = entry as Dictionary
+			if zone_id == "" or String(data.get("slot", "")) == zone_id:
+				paths.append(String(data.get("path", "")))
+	return paths
+
+
+func report() -> Dictionary:
+	var total: int = 0
+	var available: int = 0
+	var valid: int = 0
+	var details: Array = []
+	for entry in get_packs():
+		if entry is Dictionary:
+			var data: Dictionary = entry as Dictionary
+			var path: String = String(data.get("path", ""))
+			var info: Dictionary = get_pack_info(path)
+			var size: int = int(info.get("size", 0))
+			total += size
+			if bool(info.get("exists", false)):
+				available += 1
+			if bool(info.get("valid", false)):
+				valid += 1
+			details.append({
+				"path": path,
+				"tier": String(data.get("tier", "")),
+				"kind": String(data.get("kind", "")),
+				"bytes": size,
+				"valid": bool(info.get("valid", false)),
+			})
+	var minimum: int = int(_config.get("minimum_total_bytes", 0))
+	return {
+		"count": details.size(),
+		"available": available,
+		"valid": valid,
+		"total_bytes": total,
+		"minimum_total_bytes": minimum,
+		"minimum_met": minimum <= 0 or total >= minimum,
+		"packs": details,
+	}

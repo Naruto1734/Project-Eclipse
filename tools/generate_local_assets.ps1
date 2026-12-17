@@ -1,1 +1,116 @@
-JEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICdTdG9wJwokcm9vdCA9IFNwbGl0LVBhdGggLVBhcmVudCAkUFNTY3JpcHRSb290CiR1dGY4ID0gTmV3LU9iamVjdCBTeXN0ZW0uVGV4dC5VVEY4RW5jb2RpbmcoJGZhbHNlKQoKJHN1cmZhY2VDb2xvcnMgPSBAewogICAgY29uY3JldGUgPSBAKDkyLCA5NiwgMTAyKQogICAgd2V0X2FzcGhhbHQgPSBAKDQ2LCA1MiwgNjIpCiAgICBtZXRhbF9ncmF0ZSA9IEAoMTA4LCAxMTYsIDEyNCkKICAgIHdvb2RfZmxvb3IgPSBAKDExMCwgNzgsIDUyKQogICAgZGlydF9ydWJibGUgPSBAKDEwNCwgOTIsIDc4KQogICAgd2F0ZXJfcHVkZGxlID0gQCg0OCwgNzYsIDEwNCkKfQoKZm9yZWFjaCAoJHRpZXIgaW4gQChAKCdsb3cnLCAyNTYpLCBAKCdtZWRpdW0nLCA1MTIpLCBAKCdoaWdoJywgMTAyNCkpKSB7CiAgICAkdGllck5hbWUgPSBbc3RyaW5nXSR0aWVyWzBdCiAgICAkc2l6ZSA9IFtpbnRdJHRpZXJbMV0KICAgIGZvcmVhY2ggKCRzdXJmYWNlIGluICRzdXJmYWNlQ29sb3JzLktleXMpIHsKICAgICAgICAkcmdiID0gJHN1cmZhY2VDb2xvcnNbJHN1cmZhY2VdCiAgICAgICAgJGtpbmRzID0gQCgnYWxiZWRvJykKICAgICAgICBpZiAoJHRpZXJOYW1lIC1uZSAnbG93JykgeyAka2luZHMgKz0gJ25vcm1hbCcgfQogICAgICAgIGlmICgkdGllck5hbWUgLWVxICdoaWdoJykgeyAka2luZHMgKz0gJ2FvJyB9CiAgICAgICAgZm9yZWFjaCAoJGtpbmQgaW4gJGtpbmRzKSB7CiAgICAgICAgICAgICRiYXNlID0gaWYgKCRraW5kIC1lcSAnYWxiZWRvJykgeyAicmdiKCQoJHJnYlswXSksJCgkcmdiWzFdKSwkKCRyZ2JbMl0pKSIgfSBlbHNlaWYgKCRraW5kIC1lcSAnbm9ybWFsJykgeyAncmdiKDEyOCwxMjgsMjU1KScgfSBlbHNlIHsgJ3JnYigxOTAsMTkwLDE5MCknIH0KICAgICAgICAgICAgJGRldGFpbCA9IGlmICgka2luZCAtZXEgJ2FsYmVkbycpIHsgJ3JnYmEoMjU1LDI1NSwyNTUsMC4xMCknIH0gZWxzZWlmICgka2luZCAtZXEgJ25vcm1hbCcpIHsgJ3JnYmEoMjU1LDEyOCwxMjgsMC4zNSknIH0gZWxzZSB7ICdyZ2JhKDQwLDQwLDQwLDAuMjgpJyB9CiAgICAgICAgICAgICRsaW5lcyA9IE5ldy1PYmplY3QgU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdFtzdHJpbmddCiAgICAgICAgICAgIGZvciAoJGkgPSAwOyAkaSAtbHQgODsgJGkrKykgewogICAgICAgICAgICAgICAgaWYgKCRraW5kIC1lcSAnYW8nKSB7CiAgICAgICAgICAgICAgICAgICAgJGN4ID0gW2ludF0oJGkgKiAkc2l6ZSAvIDcpCiAgICAgICAgICAgICAgICAgICAgJGN5ID0gW2ludF0oJGkgKiAkc2l6ZSAvIDUpCiAgICAgICAgICAgICAgICAgICAgJHIgPSBbaW50XSgkc2l6ZSAvIDgpCiAgICAgICAgICAgICAgICAgICAgJGxpbmVzLkFkZCgiICAgICAgPGNpcmNsZSBjeD1gIiRjeGAiIGN5PWAiJGN5YCIgcj1gIiRyYCIgZmlsbD1gIiRkZXRhaWxgIiAvPiIpCiAgICAgICAgICAgICAgICB9IGVsc2VpZiAoJGtpbmQgLWVxICdub3JtYWwnKSB7CiAgICAgICAgICAgICAgICAgICAgJHggPSBbaW50XSgkaSAqICRzaXplIC8gOSkKICAgICAgICAgICAgICAgICAgICAkdyA9IFtNYXRoXTo6TWF4KDIsIFtpbnRdKCRzaXplIC8gMjQpKQogICAgICAgICAgICAgICAgICAgICRsaW5lcy5BZGQoIiAgICAgIDxyZWN0IHg9YCIkeGAiIHk9YCIwYCIgd2lkdGg9YCIkd2AiIGhlaWdodD1gIiRzaXplYCIgZmlsbD1gIiRkZXRhaWxgIiAvPiIpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICR4ID0gW2ludF0oJGkgKiAkc2l6ZSAvIDgpCiAgICAgICAgICAgICAgICAgICAgJHkgPSBbaW50XSgkaSAqICRzaXplIC8gMTEpCiAgICAgICAgICAgICAgICAgICAgJHcgPSBbaW50XSgkc2l6ZSAvIDMpCiAgICAgICAgICAgICAgICAgICAgJGggPSBbTWF0aF06Ok1heCgyLCBbaW50XSgkc2l6ZSAvIDMyKSkKICAgICAgICAgICAgICAgICAgICAkbGluZXMuQWRkKCIgICAgICA8cmVjdCB4PWAiJHhgIiB5PWAiJHlgIiB3aWR0aD1gIiR3YCIgaGVpZ2h0PWAiJGhgIiBmaWxsPWAiJGRldGFpbGAiIC8+IikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAkcmVsID0gImFzc2V0cy90ZXh0dXJlcy8kdGllck5hbWUvJHtzdXJmYWNlfV8ke2tpbmR9LnN2ZyIKICAgICAgICAgICAgJHBhdGggPSBKb2luLVBhdGggJHJvb3QgKCRyZWwgLXJlcGxhY2UgJy8nLCBbSU8uUGF0aF06OkRpcmVjdG9yeVNlcGFyYXRvckNoYXIpCiAgICAgICAgICAgICRkaXIgPSBTcGxpdC1QYXRoIC1QYXJlbnQgJHBhdGgKICAgICAgICAgICAgaWYgKC1ub3QgKFRlc3QtUGF0aCAkZGlyKSkgeyBOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1Gb3JjZSAtUGF0aCAkZGlyIHwgT3V0LU51bGwgfQogICAgICAgICAgICAkc3ZnID0gIjxzdmcgeG1sbnM9YCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z2AiIHdpZHRoPWAiJHNpemVgIiBoZWlnaHQ9YCIkc2l6ZWAiIHZpZXdCb3g9YCIwIDAgJHNpemUgJHNpemVgIj5gbiAgPHJlY3Qgd2lkdGg9YCIkc2l6ZWAiIGhlaWdodD1gIiRzaXplYCIgZmlsbD1gIiRiYXNlYCIgLz5gbiAgPGc+YG4kKCRsaW5lcyAtam9pbiAiYG4iKWBuICA8L2c+YG48L3N2Zz5gbiIKICAgICAgICAgICAgW0lPLkZpbGVdOjpXcml0ZUFsbFRleHQoJHBhdGgsICRzdmcsICR1dGY4KQogICAgICAgIH0KICAgIH0KfQoKZnVuY3Rpb24gV3JpdGUtV2F2ZShbc3RyaW5nXSRyZWwsIFtzdHJpbmddJGN1ZSwgW2RvdWJsZV0kc2Vjb25kcywgW2ludF0kc2VlZE9mZnNldCA9IDApIHsKICAgICRwYXRoID0gSm9pbi1QYXRoICRyb290ICgkcmVsIC1yZXBsYWNlICcvJywgW0lPLlBhdGhdOjpEaXJlY3RvcnlTZXBhcmF0b3JDaGFyKQogICAgaWYgKFRlc3QtUGF0aCAkcGF0aCkgeyByZXR1cm4gfQogICAgJGRpciA9IFNwbGl0LVBhdGggLVBhcmVudCAkcGF0aAogICAgaWYgKC1ub3QgKFRlc3QtUGF0aCAkZGlyKSkgeyBOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1Gb3JjZSAtUGF0aCAkZGlyIHwgT3V0LU51bGwgfQogICAgJHJhdGUgPSAyMjA1MAogICAgJGZyYW1lcyA9IFtpbnRdKCRzZWNvbmRzICogJHJhdGUpCiAgICAkYmFzZSA9IDkwLjAKICAgIGZvcmVhY2ggKCRjaCBpbiAkY3VlLlRvQ2hhckFycmF5KCkpIHsgJGJhc2UgKz0gW2ludF1bY2hhcl0kY2ggfQogICAgJGJhc2UgPSA5MC4wICsgKCRiYXNlICUgMjQwKQogICAgJGZzID0gW0lPLkZpbGVdOjpPcGVuKCRwYXRoLCBbSU8uRmlsZU1vZGVdOjpDcmVhdGUpCiAgICAkd3JpdGVyID0gTmV3LU9iamVjdCBTeXN0ZW0uSU8uQmluYXJ5V3JpdGVyKCRmcykKICAgICRkYXRhQnl0ZXMgPSAkZnJhbWVzICogMgogICAgJHdyaXRlci5Xcml0ZShbY2hhcltdXSdSSUZGJykKICAgICR3cml0ZXIuV3JpdGUoW2ludF0oMzYgKyAkZGF0YUJ5dGVzKSkKICAgICR3cml0ZXIuV3JpdGUoW2NoYXJbXV0nV0FWRWZtdCAnKQogICAgJHdyaXRlci5Xcml0ZShbaW50XTE2KQogICAgJHdyaXRlci5Xcml0ZShbaW50MTZdMSkKICAgICR3cml0ZXIuV3JpdGUoW2ludDE2XTEpCiAgICAkd3JpdGVyLldyaXRlKFtpbnRdJHJhdGUpCiAgICAkd3JpdGVyLldyaXRlKFtpbnRdKCRyYXRlICogMikpCiAgICAkd3JpdGVyLldyaXRlKFtpbnQxNl0yKQogICAgJHdyaXRlci5Xcml0ZShbaW50MTZdMTYpCiAgICAkd3JpdGVyLldyaXRlKFtjaGFyW11dJ2RhdGEnKQogICAgJHdyaXRlci5Xcml0ZShbaW50XSRkYXRhQnl0ZXMpCiAgICAkbWQ1ID0gW1N5c3RlbS5TZWN1cml0eS5DcnlwdG9ncmFwaHkuTUQ1XTo6Q3JlYXRlKCkKICAgICRoYXNoID0gJG1kNS5Db21wdXRlSGFzaChbVGV4dC5FbmNvZGluZ106OlVURjguR2V0Qnl0ZXMoIiRjdWV8JHNlZWRPZmZzZXQiKSkKICAgIGZvciAoJGkgPSAwOyAkaSAtbHQgJGZyYW1lczsgJGkrKykgewogICAgICAgICRwaGFzZSA9IDIgKiBbTWF0aF06OlBJICogJGJhc2UgKiAoJGkgLyBbZG91YmxlXSRyYXRlKQogICAgICAgICRlbnZlbG9wZSA9IDAuNjUgKyAwLjM1ICogW01hdGhdOjpTaW4oMiAqIFtNYXRoXTo6UEkgKiAoJGkgLyBbZG91YmxlXSRmcmFtZXMpKQogICAgICAgICRub2lzZSA9ICgoJGhhc2hbJGkgJSAkaGFzaC5MZW5ndGhdIC0gMTI3LjUpIC8gMTI3LjUpICogMC4yMgogICAgICAgICRzYW1wbGUgPSBbTWF0aF06Ok1heCgtMS4wLCBbTWF0aF06Ok1pbigxLjAsIChbTWF0aF06OlNpbigkcGhhc2UpICogMC41NSArICRub2lzZSkgKiAkZW52ZWxvcGUpKQogICAgICAgICR3cml0ZXIuV3JpdGUoW2ludDE2XSgkc2FtcGxlICogMzI3NjcpKQogICAgfQogICAgJHdyaXRlci5EaXNwb3NlKCkKfQoKZm9yZWFjaCAoJGN1ZSBpbiBAKCdhbWJfc3Vid2F5JywgJ2FtYl9vdXRza2lydHMnLCAnYW1iX2Rpc3RyaWN0JywgJ2FtYl9hcmVuYScpKSB7CiAgICBXcml0ZS1XYXZlICJhc3NldHMvYXVkaW8vYW1iaWVuY2UvJGN1ZS53YXYiICRjdWUgMi4wCn0KJHZhcmlhdGlvbkN1ZXMgPSBAKAogICAgJ2d1bl9waXN0b2xfZmlyZScsICdndW5fc21nX2ZpcmUnLCAnZ3VuX3Nob3RndW5fZmlyZScsICdndW5fYXJfZmlyZScsICdndW5fc25pcGVyX2ZpcmUnLAogICAgJ3JlbG9hZF9tYWdfcmVsZWFzZScsICdyZWxvYWRfc2xpZGVfcmFjaycsICdtZWRraXRfemlwJywgJ2RyaW5rX2NyYWNrJywKICAgICdhc2hwdXBfZ3Jvd2wnLCAnYWJlcnJhbnRfZ3Jvd2wnLCAncGV0X2hhcHB5X2NoaXJwJywgJ2Jvc3NfZm9ybTJfbXV0YXRlJywgJ2Jvc3NfZm9ybTNfYXdha2VuJywKICAgICd2b2ljZV9vcGVuaW5nJywgJ3ZvaWNlX2thZWxlbl93YWtlJwopCmZvcmVhY2ggKCRjdWUgaW4gJHZhcmlhdGlvbkN1ZXMpIHsKICAgICRmYW1pbHkgPSAnbW92ZW1lbnQnCiAgICBpZiAoJGN1ZS5TdGFydHNXaXRoKCdndW5fJykgLW9yICRjdWUuU3RhcnRzV2l0aCgncmVsb2FkXycpKSB7ICRmYW1pbHkgPSAnY29tYmF0JyB9CiAgICBlbHNlaWYgKCRjdWUgLWluIEAoJ21lZGtpdF96aXAnLCAnZHJpbmtfY3JhY2snKSkgeyAkZmFtaWx5ID0gJ3N0YXR1cycgfQogICAgZWxzZWlmICgkY3VlLlN0YXJ0c1dpdGgoJ2FzaHB1cCcpIC1vciAkY3VlLlN0YXJ0c1dpdGgoJ2FiZXJyYW50JykgLW9yICRjdWUuU3RhcnRzV2l0aCgncGV0XycpKSB7ICRmYW1pbHkgPSAnbW9uc3RlcnMnIH0KICAgIGVsc2VpZiAoJGN1ZS5TdGFydHNXaXRoKCdib3NzXycpKSB7ICRmYW1pbHkgPSAnYm9zc2VzJyB9CiAgICBlbHNlaWYgKCRjdWUuU3RhcnRzV2l0aCgndm9pY2VfJykpIHsgJGZhbWlseSA9ICd2b2ljZScgfQogICAgZm9yICgkaSA9IDI7ICRpIC1sZSA2OyAkaSsrKSB7CiAgICAgICAgJHN1ZmZpeCA9ICRpLlRvU3RyaW5nKCcwMCcpCiAgICAgICAgV3JpdGUtV2F2ZSAiYXNzZXRzL2F1ZGlvLyRmYW1pbHkvJHtjdWV9XyR7c3VmZml4fS53YXYiICRjdWUgMC40ICRpCiAgICB9Cn0KZm9yZWFjaCAoJGN1ZSBpbiBAKCd2b2ljZV9vcGVuaW5nJywgJ3ZvaWNlX21hbGFrb3InLCAndm9pY2Vfc2VydW0nKSkgewogICAgV3JpdGUtV2F2ZSAiYXNzZXRzL2F1ZGlvL3ZvaWNlLyRjdWUud2F2IiAkY3VlIDEuMgp9CgpXcml0ZS1Ib3N0ICdHZW5lcmF0ZWQgbG9jYWwgc291cmNlIGFzc2V0cyAoYmFua3Mgc2tpcHBlZCkuJwo=
+$ErrorActionPreference = 'Stop'
+$root = Split-Path -Parent $PSScriptRoot
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+
+$surfaceColors = @{
+    concrete = @(92, 96, 102)
+    wet_asphalt = @(46, 52, 62)
+    metal_grate = @(108, 116, 124)
+    wood_floor = @(110, 78, 52)
+    dirt_rubble = @(104, 92, 78)
+    water_puddle = @(48, 76, 104)
+}
+
+foreach ($tier in @(@('low', 256), @('medium', 512), @('high', 1024))) {
+    $tierName = [string]$tier[0]
+    $size = [int]$tier[1]
+    foreach ($surface in $surfaceColors.Keys) {
+        $rgb = $surfaceColors[$surface]
+        $kinds = @('albedo')
+        if ($tierName -ne 'low') { $kinds += 'normal' }
+        if ($tierName -eq 'high') { $kinds += 'ao' }
+        foreach ($kind in $kinds) {
+            $base = if ($kind -eq 'albedo') { "rgb($($rgb[0]),$($rgb[1]),$($rgb[2]))" } elseif ($kind -eq 'normal') { 'rgb(128,128,255)' } else { 'rgb(190,190,190)' }
+            $detail = if ($kind -eq 'albedo') { 'rgba(255,255,255,0.10)' } elseif ($kind -eq 'normal') { 'rgba(255,128,128,0.35)' } else { 'rgba(40,40,40,0.28)' }
+            $lines = New-Object System.Collections.Generic.List[string]
+            for ($i = 0; $i -lt 8; $i++) {
+                if ($kind -eq 'ao') {
+                    $cx = [int]($i * $size / 7)
+                    $cy = [int]($i * $size / 5)
+                    $r = [int]($size / 8)
+                    $lines.Add("      <circle cx=`"$cx`" cy=`"$cy`" r=`"$r`" fill=`"$detail`" />")
+                } elseif ($kind -eq 'normal') {
+                    $x = [int]($i * $size / 9)
+                    $w = [Math]::Max(2, [int]($size / 24))
+                    $lines.Add("      <rect x=`"$x`" y=`"0`" width=`"$w`" height=`"$size`" fill=`"$detail`" />")
+                } else {
+                    $x = [int]($i * $size / 8)
+                    $y = [int]($i * $size / 11)
+                    $w = [int]($size / 3)
+                    $h = [Math]::Max(2, [int]($size / 32))
+                    $lines.Add("      <rect x=`"$x`" y=`"$y`" width=`"$w`" height=`"$h`" fill=`"$detail`" />")
+                }
+            }
+            $rel = "assets/textures/$tierName/${surface}_${kind}.svg"
+            $path = Join-Path $root ($rel -replace '/', [IO.Path]::DirectorySeparatorChar)
+            $dir = Split-Path -Parent $path
+            if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Force -Path $dir | Out-Null }
+            $svg = "<svg xmlns=`"http://www.w3.org/2000/svg`" width=`"$size`" height=`"$size`" viewBox=`"0 0 $size $size`">`n  <rect width=`"$size`" height=`"$size`" fill=`"$base`" />`n  <g>`n$($lines -join "`n")`n  </g>`n</svg>`n"
+            [IO.File]::WriteAllText($path, $svg, $utf8)
+        }
+    }
+}
+
+function Write-Wave([string]$rel, [string]$cue, [double]$seconds, [int]$seedOffset = 0) {
+    $path = Join-Path $root ($rel -replace '/', [IO.Path]::DirectorySeparatorChar)
+    if (Test-Path $path) { return }
+    $dir = Split-Path -Parent $path
+    if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Force -Path $dir | Out-Null }
+    $rate = 22050
+    $frames = [int]($seconds * $rate)
+    $base = 90.0
+    foreach ($ch in $cue.ToCharArray()) { $base += [int][char]$ch }
+    $base = 90.0 + ($base % 240)
+    $fs = [IO.File]::Open($path, [IO.FileMode]::Create)
+    $writer = New-Object System.IO.BinaryWriter($fs)
+    $dataBytes = $frames * 2
+    $writer.Write([char[]]'RIFF')
+    $writer.Write([int](36 + $dataBytes))
+    $writer.Write([char[]]'WAVEfmt ')
+    $writer.Write([int]16)
+    $writer.Write([int16]1)
+    $writer.Write([int16]1)
+    $writer.Write([int]$rate)
+    $writer.Write([int]($rate * 2))
+    $writer.Write([int16]2)
+    $writer.Write([int16]16)
+    $writer.Write([char[]]'data')
+    $writer.Write([int]$dataBytes)
+    $md5 = [System.Security.Cryptography.MD5]::Create()
+    $hash = $md5.ComputeHash([Text.Encoding]::UTF8.GetBytes("$cue|$seedOffset"))
+    for ($i = 0; $i -lt $frames; $i++) {
+        $phase = 2 * [Math]::PI * $base * ($i / [double]$rate)
+        $envelope = 0.65 + 0.35 * [Math]::Sin(2 * [Math]::PI * ($i / [double]$frames))
+        $noise = (($hash[$i % $hash.Length] - 127.5) / 127.5) * 0.22
+        $sample = [Math]::Max(-1.0, [Math]::Min(1.0, ([Math]::Sin($phase) * 0.55 + $noise) * $envelope))
+        $writer.Write([int16]($sample * 32767))
+    }
+    $writer.Dispose()
+}
+
+foreach ($cue in @('amb_subway', 'amb_outskirts', 'amb_district', 'amb_arena')) {
+    Write-Wave "assets/audio/ambience/$cue.wav" $cue 2.0
+}
+$variationCues = @(
+    'gun_pistol_fire', 'gun_smg_fire', 'gun_shotgun_fire', 'gun_ar_fire', 'gun_sniper_fire',
+    'reload_mag_release', 'reload_slide_rack', 'medkit_zip', 'drink_crack',
+    'ashpup_growl', 'aberrant_growl', 'pet_happy_chirp', 'boss_form2_mutate', 'boss_form3_awaken',
+    'voice_opening', 'voice_kaelen_wake'
+)
+foreach ($cue in $variationCues) {
+    $family = 'movement'
+    if ($cue.StartsWith('gun_') -or $cue.StartsWith('reload_')) { $family = 'combat' }
+    elseif ($cue -in @('medkit_zip', 'drink_crack')) { $family = 'status' }
+    elseif ($cue.StartsWith('ashpup') -or $cue.StartsWith('aberrant') -or $cue.StartsWith('pet_')) { $family = 'monsters' }
+    elseif ($cue.StartsWith('boss_')) { $family = 'bosses' }
+    elseif ($cue.StartsWith('voice_')) { $family = 'voice' }
+    for ($i = 2; $i -le 6; $i++) {
+        $suffix = $i.ToString('00')
+        Write-Wave "assets/audio/$family/${cue}_${suffix}.wav" $cue 0.4 $i
+    }
+}
+foreach ($cue in @('voice_opening', 'voice_malakor', 'voice_serum')) {
+    Write-Wave "assets/audio/voice/$cue.wav" $cue 1.2
+}
+
+Write-Host 'Generated local source assets (banks skipped).'

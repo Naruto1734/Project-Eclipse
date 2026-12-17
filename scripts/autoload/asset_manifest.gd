@@ -1,1 +1,267 @@
-ZXh0ZW5kcyBOb2RlCgojIyBCdWlsZCBhc3NldCBtYW5pZmVzdCBmb3IgUHJvamVjdCBFY2xpcHNlIEFscGhhIDEuMC4KIyMKIyMgVGhpcyBhdXRvbG9hZCBpcyB0aGUgc2luZ2xlIHNvdXJjZSBvZiB0cnV0aCBmb3Igd2lyZWQgYXNzZXQgc2xvdHMuIEV2ZXJ5CiMjIHRleHR1cmUsIG1vZGVsIHNjZW5lLCBhdWRpbyBjdWUgYW5kIGdlbmVyYXRlZCBiYW5rIHBhdGggYmVsb3cgaXMgZWl0aGVyCiMjIHN0YXRpY2FsbHkgcHJlbG9hZGVkIChzbyBHb2RvdCdzIGV4cG9ydGVyIGtlZXBzIGl0KSBvciBleHBsaWNpdGx5IGluY2x1ZGVkCiMjIGJ5IGV4cG9ydF9wcmVzZXRzLmNmZyBhbmQgcmVhZCB0aHJvdWdoIEFzc2V0UGFja0xvYWRlciBhdCBydW50aW1lLgojIwojIyBNYXBzIGNhbGwgaW5zdGFudGlhdGVfem9uZV9hc3NldHMoKS9zdXJmYWNlc19mb3Jfem9uZSgpIGZyb20gTWFwQmFzZSBzbyBhbGwKIyMgZm91ciB6b25lcyBhY3RpdmVseSBjb25zdW1lIHRoZSBtYW5pZmVzdC4gTWlzc2luZyBmaWxlcyBhcmUgbmV2ZXIgYXNzdW1lZDoKIyMgY2FsbGVycyBmYWxsIGJhY2sgdG8gcHJvY2VkdXJhbCBtYXRlcmlhbHMgYW5kIHN5bnRoZXNpemVkIGF1ZGlvLgoKY29uc3QgVElFUlM6IEFycmF5W1N0cmluZ10gPSBbImxvdyIsICJtZWRpdW0iLCAiaGlnaCJdCmNvbnN0IFpPTkVTOiBBcnJheVtTdHJpbmddID0gWwoJIlN1YndheV9TYWZlSG91c2UiLAoJIkFzaGZhbGxfT3V0c2tpcnRzIiwKCSJEaXN0cmljdF8xX1J1aW5zIiwKCSJMYWJfQ2hlY2twb2ludF9BcmVuYSIsCl0KY29uc3QgU1VSRkFDRVM6IEFycmF5W1N0cmluZ10gPSBbCgkiY29uY3JldGUiLCAid2V0X2FzcGhhbHQiLCAibWV0YWxfZ3JhdGUiLAoJIndvb2RfZmxvb3IiLCAiZGlydF9ydWJibGUiLCAid2F0ZXJfcHVkZGxlIiwKXQoKIyAtLS0gU3RhdGljYWxseSByZWZlcmVuY2VkIGFsYmVkbyB0ZXh0dXJlcyAoZXhwb3J0ZWQgYnkgcHJlbG9hZCkgLS0tLS0tLS0tLS0tLQpjb25zdCBURVhUVVJFX1NMT1RTOiBEaWN0aW9uYXJ5ID0gewoJImxvdyI6IHsKCQkiY29uY3JldGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbG93L2NvbmNyZXRlX2FsYmVkby5zdmciKSwKCQkid2V0X2FzcGhhbHQiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbG93L3dldF9hc3BoYWx0X2FsYmVkby5zdmciKSwKCQkibWV0YWxfZ3JhdGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbG93L21ldGFsX2dyYXRlX2FsYmVkby5zdmciKSwKCQkid29vZF9mbG9vciI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9sb3cvd29vZF9mbG9vcl9hbGJlZG8uc3ZnIiksCgkJImRpcnRfcnViYmxlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2xvdy9kaXJ0X3J1YmJsZV9hbGJlZG8uc3ZnIiksCgkJIndhdGVyX3B1ZGRsZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9sb3cvd2F0ZXJfcHVkZGxlX2FsYmVkby5zdmciKSwKCX0sCgkibWVkaXVtIjogewoJCSJjb25jcmV0ZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9tZWRpdW0vY29uY3JldGVfYWxiZWRvLnN2ZyIpLAoJCSJ3ZXRfYXNwaGFsdCI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9tZWRpdW0vd2V0X2FzcGhhbHRfYWxiZWRvLnN2ZyIpLAoJCSJtZXRhbF9ncmF0ZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9tZWRpdW0vbWV0YWxfZ3JhdGVfYWxiZWRvLnN2ZyIpLAoJCSJ3b29kX2Zsb29yIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL21lZGl1bS93b29kX2Zsb29yX2FsYmVkby5zdmciKSwKCQkiZGlydF9ydWJibGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbWVkaXVtL2RpcnRfcnViYmxlX2FsYmVkby5zdmciKSwKCQkid2F0ZXJfcHVkZGxlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL21lZGl1bS93YXRlcl9wdWRkbGVfYWxiZWRvLnN2ZyIpLAoJfSwKCSJoaWdoIjogewoJCSJjb25jcmV0ZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9oaWdoL2NvbmNyZXRlX2FsYmVkby5zdmciKSwKCQkid2V0X2FzcGhhbHQiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvaGlnaC93ZXRfYXNwaGFsdF9hbGJlZG8uc3ZnIiksCgkJIm1ldGFsX2dyYXRlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvbWV0YWxfZ3JhdGVfYWxiZWRvLnN2ZyIpLAoJCSJ3b29kX2Zsb29yIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvd29vZF9mbG9vcl9hbGJlZG8uc3ZnIiksCgkJImRpcnRfcnViYmxlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvZGlydF9ydWJibGVfYWxiZWRvLnN2ZyIpLAoJCSJ3YXRlcl9wdWRkbGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvaGlnaC93YXRlcl9wdWRkbGVfYWxiZWRvLnN2ZyIpLAoJfSwKfQoKY29uc3QgTk9STUFMX1NMT1RTOiBEaWN0aW9uYXJ5ID0gewoJIm1lZGl1bSI6IHsKCQkiY29uY3JldGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbWVkaXVtL2NvbmNyZXRlX25vcm1hbC5zdmciKSwKCQkid2V0X2FzcGhhbHQiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbWVkaXVtL3dldF9hc3BoYWx0X25vcm1hbC5zdmciKSwKCQkibWV0YWxfZ3JhdGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvbWVkaXVtL21ldGFsX2dyYXRlX25vcm1hbC5zdmciKSwKCQkid29vZF9mbG9vciI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9tZWRpdW0vd29vZF9mbG9vcl9ub3JtYWwuc3ZnIiksCgkJImRpcnRfcnViYmxlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL21lZGl1bS9kaXJ0X3J1YmJsZV9ub3JtYWwuc3ZnIiksCgkJIndhdGVyX3B1ZGRsZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9tZWRpdW0vd2F0ZXJfcHVkZGxlX25vcm1hbC5zdmciKSwKCX0sCgkiaGlnaCI6IHsKCQkiY29uY3JldGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvaGlnaC9jb25jcmV0ZV9ub3JtYWwuc3ZnIiksCgkJIndldF9hc3BoYWx0IjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvd2V0X2FzcGhhbHRfbm9ybWFsLnN2ZyIpLAoJCSJtZXRhbF9ncmF0ZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9oaWdoL21ldGFsX2dyYXRlX25vcm1hbC5zdmciKSwKCQkid29vZF9mbG9vciI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9oaWdoL3dvb2RfZmxvb3Jfbm9ybWFsLnN2ZyIpLAoJCSJkaXJ0X3J1YmJsZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9oaWdoL2RpcnRfcnViYmxlX25vcm1hbC5zdmciKSwKCQkid2F0ZXJfcHVkZGxlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvd2F0ZXJfcHVkZGxlX25vcm1hbC5zdmciKSwKCX0sCn0KCmNvbnN0IEFPX1NMT1RTOiBEaWN0aW9uYXJ5ID0gewoJImhpZ2giOiB7CgkJImNvbmNyZXRlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvY29uY3JldGVfYW8uc3ZnIiksCgkJIndldF9hc3BoYWx0IjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvd2V0X2FzcGhhbHRfYW8uc3ZnIiksCgkJIm1ldGFsX2dyYXRlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL3RleHR1cmVzL2hpZ2gvbWV0YWxfZ3JhdGVfYW8uc3ZnIiksCgkJIndvb2RfZmxvb3IiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvaGlnaC93b29kX2Zsb29yX2FvLnN2ZyIpLAoJCSJkaXJ0X3J1YmJsZSI6IHByZWxvYWQoInJlczovL2Fzc2V0cy90ZXh0dXJlcy9oaWdoL2RpcnRfcnViYmxlX2FvLnN2ZyIpLAoJCSJ3YXRlcl9wdWRkbGUiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvdGV4dHVyZXMvaGlnaC93YXRlcl9wdWRkbGVfYW8uc3ZnIiksCgl9LAp9CgojIC0tLSBTdGF0aWNhbGx5IHJlZmVyZW5jZWQgbW9kZWwgc2NlbmVzIChvbmUgd2lyZWQgM0Qgc2xvdCBwZXIgem9uZSkgLS0tLS0tLS0KY29uc3QgWk9ORV9TQ0VORV9TTE9UUzogRGljdGlvbmFyeSA9IHsKCSJTdWJ3YXlfU2FmZUhvdXNlIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL21vZGVscy9lbnZpcm9ubWVudC9zdWJ3YXlfcHJvYmUudHNjbiIpLAoJIkFzaGZhbGxfT3V0c2tpcnRzIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL21vZGVscy9lbnZpcm9ubWVudC9hc2hmYWxsX3Byb2JlLnRzY24iKSwKCSJEaXN0cmljdF8xX1J1aW5zIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL21vZGVscy9lbnZpcm9ubWVudC9kaXN0cmljdF9wcm9iZS50c2NuIiksCgkiTGFiX0NoZWNrcG9pbnRfQXJlbmEiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvbW9kZWxzL2Vudmlyb25tZW50L2FyZW5hX3Byb2JlLnRzY24iKSwKfQoKIyAtLS0gU3RhdGljYWxseSByZWZlcmVuY2VkIGF1ZGlvIChhbWJpZW5jZS92b2ljZSBzbG90cykgLS0tLS0tLS0tLS0tLS0tLS0tLS0KY29uc3QgQVVESU9fU1RSRUFNX1NMT1RTOiBEaWN0aW9uYXJ5ID0gewoJImFtYl9zdWJ3YXkiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvYXVkaW8vYW1iaWVuY2UvYW1iX3N1YndheS53YXYiKSwKCSJhbWJfb3V0c2tpcnRzIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL2F1ZGlvL2FtYmllbmNlL2FtYl9vdXRza2lydHMud2F2IiksCgkiYW1iX2Rpc3RyaWN0IjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL2F1ZGlvL2FtYmllbmNlL2FtYl9kaXN0cmljdC53YXYiKSwKCSJhbWJfYXJlbmEiOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvYXVkaW8vYW1iaWVuY2UvYW1iX2FyZW5hLndhdiIpLAoJInZvaWNlX29wZW5pbmciOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvYXVkaW8vdm9pY2Uvdm9pY2Vfb3BlbmluZy53YXYiKSwKCSJ2b2ljZV9tYWxha29yIjogcHJlbG9hZCgicmVzOi8vYXNzZXRzL2F1ZGlvL3ZvaWNlL3ZvaWNlX21hbGFrb3Iud2F2IiksCgkidm9pY2Vfc2VydW0iOiBwcmVsb2FkKCJyZXM6Ly9hc3NldHMvYXVkaW8vdm9pY2Uvdm9pY2Vfc2VydW0ud2F2IiksCn0KCiMgLS0tIEdlbmVyYXRlZCBiYW5rcyAocmF3IGJ5dGVzOyBpbmNsdWRlZCBieSBleHBvcnQgZmlsdGVycykgLS0tLS0tLS0tLS0tLS0tCmNvbnN0IEJBTktfUEFUSFM6IEFycmF5W1N0cmluZ10gPSBbCgkicmVzOi8vYXNzZXRzL3BhY2tzL3RleHR1cmVzX2xvdy5iYW5rIiwKCSJyZXM6Ly9hc3NldHMvcGFja3MvdGV4dHVyZXNfbWVkaXVtLmJhbmsiLAoJInJlczovL2Fzc2V0cy9wYWNrcy90ZXh0dXJlc19oaWdoLmJhbmsiLAoJInJlczovL2Fzc2V0cy9wYWNrcy9hdWRpb19zdWJ3YXkuYmFuayIsCgkicmVzOi8vYXNzZXRzL3BhY2tzL2F1ZGlvX291dHNraXJ0cy5iYW5rIiwKCSJyZXM6Ly9hc3NldHMvcGFja3MvYXVkaW9fZGlzdHJpY3QuYmFuayIsCgkicmVzOi8vYXNzZXRzL3BhY2tzL2F1ZGlvX2FyZW5hLmJhbmsiLAoJInJlczovL2Fzc2V0cy9wYWNrcy92b2ljZV9hbmRfdWkuYmFuayIsCl0KCmNvbnN0IFpPTkVfU1VSRkFDRVM6IERpY3Rpb25hcnkgPSB7CgkiU3Vid2F5X1NhZmVIb3VzZSI6IFsiY29uY3JldGUiLCAibWV0YWxfZ3JhdGUiLCAid29vZF9mbG9vciIsICJ3YXRlcl9wdWRkbGUiXSwKCSJBc2hmYWxsX091dHNraXJ0cyI6IFsid2V0X2FzcGhhbHQiLCAiY29uY3JldGUiLCAiZGlydF9ydWJibGUiLCAid2F0ZXJfcHVkZGxlIiwgIm1ldGFsX2dyYXRlIl0sCgkiRGlzdHJpY3RfMV9SdWlucyI6IFsiY29uY3JldGUiLCAid2V0X2FzcGhhbHQiLCAiZGlydF9ydWJibGUiLCAibWV0YWxfZ3JhdGUiXSwKCSJMYWJfQ2hlY2twb2ludF9BcmVuYSI6IFsibWV0YWxfZ3JhdGUiLCAiY29uY3JldGUiLCAid2F0ZXJfcHVkZGxlIl0sCn0KCmNvbnN0IFpPTkVfREVUQUlMX1BPU0lUSU9OUzogRGljdGlvbmFyeSA9IHsKCSJTdWJ3YXlfU2FmZUhvdXNlIjogVmVjdG9yMyg1LjIsIDAuMywgMTguMCksCgkiQXNoZmFsbF9PdXRza2lydHMiOiBWZWN0b3IzKC0xNC41LCAwLjMsIDEyLjApLAoJIkRpc3RyaWN0XzFfUnVpbnMiOiBWZWN0b3IzKDIyLjAsIDAuMywgMTIuMCksCgkiTGFiX0NoZWNrcG9pbnRfQXJlbmEiOiBWZWN0b3IzKC0yNC4wLCAwLjMsIC0xOC4wKSwKfQoKY29uc3QgQVVESU9fUEFDS19CWV9aT05FOiBEaWN0aW9uYXJ5ID0gewoJIlN1YndheV9TYWZlSG91c2UiOiAicmVzOi8vYXNzZXRzL3BhY2tzL2F1ZGlvX3N1YndheS5iYW5rIiwKCSJBc2hmYWxsX091dHNraXJ0cyI6ICJyZXM6Ly9hc3NldHMvcGFja3MvYXVkaW9fb3V0c2tpcnRzLmJhbmsiLAoJIkRpc3RyaWN0XzFfUnVpbnMiOiAicmVzOi8vYXNzZXRzL3BhY2tzL2F1ZGlvX2Rpc3RyaWN0LmJhbmsiLAoJIkxhYl9DaGVja3BvaW50X0FyZW5hIjogInJlczovL2Fzc2V0cy9wYWNrcy9hdWRpb19hcmVuYS5iYW5rIiwKfQoKZnVuYyBfcmVhZHkoKSAtPiB2b2lkOgoJdmFyIGJ1czogTm9kZSA9IGdldF9ub2RlX29yX251bGwoIi9yb290L0V2ZW50QnVzIikKCWlmIGJ1cyAhPSBudWxsIGFuZCBidXMuaGFzX3NpZ25hbCgic2V0dGluZ3NfY2hhbmdlZCIpIGFuZCBub3QgYnVzLmlzX2Nvbm5lY3RlZCgic2V0dGluZ3NfY2hhbmdlZCIsIENhbGxhYmxlKHNlbGYsICJfb25fc2V0dGluZ3NfY2hhbmdlZCIpKToKCQlidXMuY29ubmVjdCgic2V0dGluZ3NfY2hhbmdlZCIsIENhbGxhYmxlKHNlbGYsICJfb25fc2V0dGluZ3NfY2hhbmdlZCIpKQoKCmZ1bmMgX29uX3NldHRpbmdzX2NoYW5nZWQoKSAtPiB2b2lkOgoJIyBUZXh0dXJlIHRpZXIgY2hhbmdlcyBhcmUgYXBwbGllZCBieSBNYXRlcmlhbFByZXNldEJhbms7IHRoaXMgaG9vayBrZWVwcwoJIyB0aGUgbWFuaWZlc3QncyBjYWNoZWQgc3RhdGUgaG9uZXN0IGFmdGVyIGdyYXBoaWNzIHNldHRpbmdzIGNoYW5nZXMuCglwYXNzCgoKZnVuYyB0aWVyX25hbWUoaW5kZXg6IGludCkgLT4gU3RyaW5nOgoJaWYgaW5kZXggPj0gMCBhbmQgaW5kZXggPCBUSUVSUy5zaXplKCk6CgkJcmV0dXJuIFN0cmluZyhUSUVSU1tpbmRleF0pCglyZXR1cm4gIm1lZGl1bSIKCgpmdW5jIGN1cnJlbnRfdGllcigpIC0+IFN0cmluZzoKCXZhciBtYW5hZ2VyOiBOb2RlID0gZ2V0X25vZGVfb3JfbnVsbCgiL3Jvb3QvR3JhcGhpY3NTZXR0aW5nc01hbmFnZXIiKQoJaWYgbWFuYWdlciAhPSBudWxsIGFuZCBtYW5hZ2VyLmdldCgiY3VycmVudF9wcmVzZXQiKSAhPSBudWxsOgoJCXJldHVybiB0aWVyX25hbWUoaW50KG1hbmFnZXIuZ2V0KCJjdXJyZW50X3ByZXNldCIpKSkKCXJldHVybiAibWVkaXVtIgoKCmZ1bmMgc3VyZmFjZXNfZm9yX3pvbmUoem9uZV9pZDogU3RyaW5nKSAtPiBBcnJheToKCXZhciB2YWx1ZTogVmFyaWFudCA9IFpPTkVfU1VSRkFDRVMuZ2V0KHpvbmVfaWQsIG51bGwpCglpZiB2YWx1ZSBpcyBBcnJheToKCQlyZXR1cm4gdmFsdWUgYXMgQXJyYXkKCXJldHVybiBTVVJGQUNFUy5kdXBsaWNhdGUoKQoKCmZ1bmMgZ2V0X3RleHR1cmUoc3VyZmFjZTogU3RyaW5nLCB0aWVyOiBTdHJpbmcgPSAiIiwgX3pvbmVfaWQ6IFN0cmluZyA9ICIiKSAtPiBUZXh0dXJlMkQ6Cgl2YXIgdGllcl9rZXk6IFN0cmluZyA9IHRpZXIgaWYgdGllciAhPSAiIiBlbHNlIGN1cnJlbnRfdGllcigpCgl2YXIgdGllcl9tYXA6IFZhcmlhbnQgPSBURVhUVVJFX1NMT1RTLmdldCh0aWVyX2tleSwgbnVsbCkKCWlmIHRpZXJfbWFwIGlzIERpY3Rpb25hcnk6CgkJdmFyIHJlc291cmNlOiBWYXJpYW50ID0gKHRpZXJfbWFwIGFzIERpY3Rpb25hcnkpLmdldChzdXJmYWNlLCBudWxsKQoJCWlmIHJlc291cmNlIGlzIFRleHR1cmUyRDoKCQkJcmV0dXJuIHJlc291cmNlIGFzIFRleHR1cmUyRAoJIyBMb3cgZmFsbGJhY2sga2VlcHMgcHJvY2VkdXJhbC1vbmx5IHByb2plY3RzIHZhbGlkLgoJdmFyIGxvd19tYXA6IERpY3Rpb25hcnkgPSBURVhUVVJFX1NMT1RTLmdldCgibG93Iiwge30pCgl2YXIgZmFsbGJhY2s6IFZhcmlhbnQgPSBsb3dfbWFwLmdldChzdXJmYWNlLCBudWxsKQoJaWYgZmFsbGJhY2sgaXMgVGV4dHVyZTJEOgoJCXJldHVybiBmYWxsYmFjayBhcyBUZXh0dXJlMkQKCXJldHVybiBudWxsCgoKZnVuYyBnZXRfbm9ybWFsX3RleHR1cmUoc3VyZmFjZTogU3RyaW5nLCB0aWVyOiBTdHJpbmcgPSAiIikgLT4gVGV4dHVyZTJEOgoJdmFyIHRpZXJfa2V5OiBTdHJpbmcgPSB0aWVyIGlmIHRpZXIgIT0gIiIgZWxzZSBjdXJyZW50X3RpZXIoKQoJdmFyIHRpZXJfbWFwOiBWYXJpYW50ID0gTk9STUFMX1NMT1RTLmdldCh0aWVyX2tleSwgbnVsbCkKCWlmIHRpZXJfbWFwIGlzIERpY3Rpb25hcnk6CgkJdmFyIHJlc291cmNlOiBWYXJpYW50ID0gKHRpZXJfbWFwIGFzIERpY3Rpb25hcnkpLmdldChzdXJmYWNlLCBudWxsKQoJCWlmIHJlc291cmNlIGlzIFRleHR1cmUyRDoKCQkJcmV0dXJuIHJlc291cmNlIGFzIFRleHR1cmUyRAoJcmV0dXJuIG51bGwKCgpmdW5jIGdldF9hb190ZXh0dXJlKHN1cmZhY2U6IFN0cmluZywgdGllcjogU3RyaW5nID0gIiIpIC0+IFRleHR1cmUyRDoKCXZhciB0aWVyX2tleTogU3RyaW5nID0gdGllciBpZiB0aWVyICE9ICIiIGVsc2UgY3VycmVudF90aWVyKCkKCXZhciB0aWVyX21hcDogVmFyaWFudCA9IEFPX1NMT1RTLmdldCh0aWVyX2tleSwgbnVsbCkKCWlmIHRpZXJfbWFwIGlzIERpY3Rpb25hcnk6CgkJdmFyIHJlc291cmNlOiBWYXJpYW50ID0gKHRpZXJfbWFwIGFzIERpY3Rpb25hcnkpLmdldChzdXJmYWNlLCBudWxsKQoJCWlmIHJlc291cmNlIGlzIFRleHR1cmUyRDoKCQkJcmV0dXJuIHJlc291cmNlIGFzIFRleHR1cmUyRAoJcmV0dXJuIG51bGwKCgpmdW5jIGdldF9hdWRpb19zdHJlYW0oY3VlX2lkOiBTdHJpbmcpIC0+IEF1ZGlvU3RyZWFtOgoJdmFyIHJlc291cmNlOiBWYXJpYW50ID0gQVVESU9fU1RSRUFNX1NMT1RTLmdldChjdWVfaWQsIG51bGwpCglpZiByZXNvdXJjZSBpcyBBdWRpb1N0cmVhbToKCQlyZXR1cm4gcmVzb3VyY2UgYXMgQXVkaW9TdHJlYW0KCXJldHVybiBudWxsCgoKZnVuYyBnZXRfem9uZV9zY2VuZSh6b25lX2lkOiBTdHJpbmcpIC0+IFBhY2tlZFNjZW5lOgoJdmFyIHJlc291cmNlOiBWYXJpYW50ID0gWk9ORV9TQ0VORV9TTE9UUy5nZXQoem9uZV9pZCwgbnVsbCkKCWlmIHJlc291cmNlIGlzIFBhY2tlZFNjZW5lOgoJCXJldHVybiByZXNvdXJjZSBhcyBQYWNrZWRTY2VuZQoJcmV0dXJuIG51bGwKCgpmdW5jIGdldF9hdWRpb19wYWNrX2Zvcl96b25lKHpvbmVfaWQ6IFN0cmluZykgLT4gU3RyaW5nOgoJcmV0dXJuIFN0cmluZyhBVURJT19QQUNLX0JZX1pPTkUuZ2V0KHpvbmVfaWQsICIiKSkKCgpmdW5jIGdldF9iYW5rX3BhdGhzKHRpZXI6IFN0cmluZyA9ICIiLCBraW5kOiBTdHJpbmcgPSAiIikgLT4gQXJyYXk6Cgl2YXIgbG9hZGVyOiBOb2RlID0gZ2V0X25vZGVfb3JfbnVsbCgiL3Jvb3QvQXNzZXRQYWNrTG9hZGVyIikKCWlmIGxvYWRlciAhPSBudWxsIGFuZCBsb2FkZXIuaGFzX21ldGhvZCgiZ2V0X3BhY2tzIik6CgkJdmFyIGNvbmZpZ3VyZWQ6IEFycmF5ID0gbG9hZGVyLmNhbGwoImdldF9wYWNrcyIsIHRpZXIsIGtpbmQpCgkJaWYgbm90IGNvbmZpZ3VyZWQuaXNfZW1wdHkoKToKCQkJdmFyIHBhdGhzOiBBcnJheSA9IFtdCgkJCWZvciBlbnRyeSBpbiBjb25maWd1cmVkOgoJCQkJaWYgZW50cnkgaXMgRGljdGlvbmFyeToKCQkJCQlwYXRocy5hcHBlbmQoU3RyaW5nKChlbnRyeSBhcyBEaWN0aW9uYXJ5KS5nZXQoInBhdGgiLCAiIikpKQoJCQlyZXR1cm4gcGF0aHMKCXZhciBwYXRoczogQXJyYXkgPSBbXQoJZm9yIHBhdGggaW4gQkFOS19QQVRIUzoKCQlwYXRocy5hcHBlbmQoU3RyaW5nKHBhdGgpKQoJcmV0dXJuIHBhdGhzCgoKZnVuYyBpbnN0YW50aWF0ZV96b25lX2Fzc2V0cyh6b25lX2lkOiBTdHJpbmcsIHBhcmVudDogTm9kZSkgLT4gTm9kZToKCXZhciBwYWNrZWQ6IFBhY2tlZFNjZW5lID0gZ2V0X3pvbmVfc2NlbmUoem9uZV9pZCkKCWlmIHBhY2tlZCA9PSBudWxsIG9yIHBhcmVudCA9PSBudWxsOgoJCXJldHVybiBudWxsCgl2YXIgaW5zdGFuY2U6IE5vZGUgPSBwYWNrZWQuaW5zdGFudGlhdGUoKQoJaWYgaW5zdGFuY2UgPT0gbnVsbDoKCQlyZXR1cm4gbnVsbAoJaW5zdGFuY2UubmFtZSA9ICJXaXJlZEFzc2V0U2xvdF8lcyIgJSB6b25lX2lkCgl2YXIgcG9zaXRpb246IFZhcmlhbnQgPSBaT05FX0RFVEFJTF9QT1NJVElPTlMuZ2V0KHpvbmVfaWQsIFZlY3RvcjMuWkVSTykKCWlmIGluc3RhbmNlIGlzIE5vZGUzRCBhbmQgcG9zaXRpb24gaXMgVmVjdG9yMzoKCQkoaW5zdGFuY2UgYXMgTm9kZTNEKS5wb3NpdGlvbiA9IHBvc2l0aW9uIGFzIFZlY3RvcjMKCWluc3RhbmNlLnNldF9tZXRhKCJhc3NldF9tYW5pZmVzdF96b25lIiwgem9uZV9pZCkKCWluc3RhbmNlLnNldF9tZXRhKCJhc3NldF9tYW5pZmVzdF90aWVyIiwgY3VycmVudF90aWVyKCkpCglwYXJlbnQuYWRkX2NoaWxkKGluc3RhbmNlKQoJcmV0dXJuIGluc3RhbmNlCgoKZnVuYyByZXBvcnQoKSAtPiBEaWN0aW9uYXJ5OgoJdmFyIGxvYWRlcjogTm9kZSA9IGdldF9ub2RlX29yX251bGwoIi9yb290L0Fzc2V0UGFja0xvYWRlciIpCgl2YXIgcGFja19yZXBvcnQ6IERpY3Rpb25hcnkgPSB7fQoJaWYgbG9hZGVyICE9IG51bGwgYW5kIGxvYWRlci5oYXNfbWV0aG9kKCJyZXBvcnQiKToKCQlwYWNrX3JlcG9ydCA9IGxvYWRlci5jYWxsKCJyZXBvcnQiKQoJcmV0dXJuIHsKCQkidGllciI6IGN1cnJlbnRfdGllcigpLAoJCSJ6b25lcyI6IFpPTkVTLmR1cGxpY2F0ZSgpLAoJCSJzdXJmYWNlcyI6IFNVUkZBQ0VTLmR1cGxpY2F0ZSgpLAoJCSJ0ZXh0dXJlX3ZhcmlhbnRzIjogVEVYVFVSRV9TTE9UUy5zaXplKCksCgkJIm1vZGVsX3Nsb3RzIjogWk9ORV9TQ0VORV9TTE9UUy5zaXplKCksCgkJImF1ZGlvX3N0cmVhbV9zbG90cyI6IEFVRElPX1NUUkVBTV9TTE9UUy5zaXplKCksCgkJInBhY2tzIjogcGFja19yZXBvcnQsCgl9Cg==
+extends Node
+
+## Build asset manifest for Project Eclipse Alpha 1.0.
+##
+## This autoload is the single source of truth for wired asset slots. Every
+## texture, model scene, audio cue and generated bank path below is either
+## statically preloaded (so Godot's exporter keeps it) or explicitly included
+## by export_presets.cfg and read through AssetPackLoader at runtime.
+##
+## Maps call instantiate_zone_assets()/surfaces_for_zone() from MapBase so all
+## four zones actively consume the manifest. Missing files are never assumed:
+## callers fall back to procedural materials and synthesized audio.
+
+const TIERS: Array[String] = ["low", "medium", "high"]
+const ZONES: Array[String] = [
+	"Subway_SafeHouse",
+	"Ashfall_Outskirts",
+	"District_1_Ruins",
+	"Lab_Checkpoint_Arena",
+]
+const SURFACES: Array[String] = [
+	"concrete", "wet_asphalt", "metal_grate",
+	"wood_floor", "dirt_rubble", "water_puddle",
+]
+
+# --- Statically referenced albedo textures (exported by preload) -------------
+const TEXTURE_SLOTS: Dictionary = {
+	"low": {
+		"concrete": preload("res://assets/textures/low/concrete_albedo.svg"),
+		"wet_asphalt": preload("res://assets/textures/low/wet_asphalt_albedo.svg"),
+		"metal_grate": preload("res://assets/textures/low/metal_grate_albedo.svg"),
+		"wood_floor": preload("res://assets/textures/low/wood_floor_albedo.svg"),
+		"dirt_rubble": preload("res://assets/textures/low/dirt_rubble_albedo.svg"),
+		"water_puddle": preload("res://assets/textures/low/water_puddle_albedo.svg"),
+	},
+	"medium": {
+		"concrete": preload("res://assets/textures/medium/concrete_albedo.svg"),
+		"wet_asphalt": preload("res://assets/textures/medium/wet_asphalt_albedo.svg"),
+		"metal_grate": preload("res://assets/textures/medium/metal_grate_albedo.svg"),
+		"wood_floor": preload("res://assets/textures/medium/wood_floor_albedo.svg"),
+		"dirt_rubble": preload("res://assets/textures/medium/dirt_rubble_albedo.svg"),
+		"water_puddle": preload("res://assets/textures/medium/water_puddle_albedo.svg"),
+	},
+	"high": {
+		"concrete": preload("res://assets/textures/high/concrete_albedo.svg"),
+		"wet_asphalt": preload("res://assets/textures/high/wet_asphalt_albedo.svg"),
+		"metal_grate": preload("res://assets/textures/high/metal_grate_albedo.svg"),
+		"wood_floor": preload("res://assets/textures/high/wood_floor_albedo.svg"),
+		"dirt_rubble": preload("res://assets/textures/high/dirt_rubble_albedo.svg"),
+		"water_puddle": preload("res://assets/textures/high/water_puddle_albedo.svg"),
+	},
+}
+
+const NORMAL_SLOTS: Dictionary = {
+	"medium": {
+		"concrete": preload("res://assets/textures/medium/concrete_normal.svg"),
+		"wet_asphalt": preload("res://assets/textures/medium/wet_asphalt_normal.svg"),
+		"metal_grate": preload("res://assets/textures/medium/metal_grate_normal.svg"),
+		"wood_floor": preload("res://assets/textures/medium/wood_floor_normal.svg"),
+		"dirt_rubble": preload("res://assets/textures/medium/dirt_rubble_normal.svg"),
+		"water_puddle": preload("res://assets/textures/medium/water_puddle_normal.svg"),
+	},
+	"high": {
+		"concrete": preload("res://assets/textures/high/concrete_normal.svg"),
+		"wet_asphalt": preload("res://assets/textures/high/wet_asphalt_normal.svg"),
+		"metal_grate": preload("res://assets/textures/high/metal_grate_normal.svg"),
+		"wood_floor": preload("res://assets/textures/high/wood_floor_normal.svg"),
+		"dirt_rubble": preload("res://assets/textures/high/dirt_rubble_normal.svg"),
+		"water_puddle": preload("res://assets/textures/high/water_puddle_normal.svg"),
+	},
+}
+
+const AO_SLOTS: Dictionary = {
+	"high": {
+		"concrete": preload("res://assets/textures/high/concrete_ao.svg"),
+		"wet_asphalt": preload("res://assets/textures/high/wet_asphalt_ao.svg"),
+		"metal_grate": preload("res://assets/textures/high/metal_grate_ao.svg"),
+		"wood_floor": preload("res://assets/textures/high/wood_floor_ao.svg"),
+		"dirt_rubble": preload("res://assets/textures/high/dirt_rubble_ao.svg"),
+		"water_puddle": preload("res://assets/textures/high/water_puddle_ao.svg"),
+	},
+}
+
+# --- Statically referenced model scenes (one wired 3D slot per zone) --------
+const ZONE_SCENE_SLOTS: Dictionary = {
+	"Subway_SafeHouse": preload("res://assets/models/environment/subway_probe.tscn"),
+	"Ashfall_Outskirts": preload("res://assets/models/environment/ashfall_probe.tscn"),
+	"District_1_Ruins": preload("res://assets/models/environment/district_probe.tscn"),
+	"Lab_Checkpoint_Arena": preload("res://assets/models/environment/arena_probe.tscn"),
+}
+
+# --- Statically referenced audio (ambience/voice slots) --------------------
+const AUDIO_STREAM_SLOTS: Dictionary = {
+	"amb_subway": preload("res://assets/audio/ambience/amb_subway.wav"),
+	"amb_outskirts": preload("res://assets/audio/ambience/amb_outskirts.wav"),
+	"amb_district": preload("res://assets/audio/ambience/amb_district.wav"),
+	"amb_arena": preload("res://assets/audio/ambience/amb_arena.wav"),
+	"voice_opening": preload("res://assets/audio/voice/voice_opening.wav"),
+	"voice_malakor": preload("res://assets/audio/voice/voice_malakor.wav"),
+	"voice_serum": preload("res://assets/audio/voice/voice_serum.wav"),
+}
+
+# --- Generated banks (raw bytes; included by export filters) ---------------
+const BANK_PATHS: Array[String] = [
+	"res://assets/packs/textures_low.bank",
+	"res://assets/packs/textures_medium.bank",
+	"res://assets/packs/textures_high.bank",
+	"res://assets/packs/audio_subway.bank",
+	"res://assets/packs/audio_outskirts.bank",
+	"res://assets/packs/audio_district.bank",
+	"res://assets/packs/audio_arena.bank",
+	"res://assets/packs/voice_and_ui.bank",
+]
+
+const ZONE_SURFACES: Dictionary = {
+	"Subway_SafeHouse": ["concrete", "metal_grate", "wood_floor", "water_puddle"],
+	"Ashfall_Outskirts": ["wet_asphalt", "concrete", "dirt_rubble", "water_puddle", "metal_grate"],
+	"District_1_Ruins": ["concrete", "wet_asphalt", "dirt_rubble", "metal_grate"],
+	"Lab_Checkpoint_Arena": ["metal_grate", "concrete", "water_puddle"],
+}
+
+const ZONE_DETAIL_POSITIONS: Dictionary = {
+	"Subway_SafeHouse": Vector3(5.2, 0.3, 18.0),
+	"Ashfall_Outskirts": Vector3(-14.5, 0.3, 12.0),
+	"District_1_Ruins": Vector3(22.0, 0.3, 12.0),
+	"Lab_Checkpoint_Arena": Vector3(-24.0, 0.3, -18.0),
+}
+
+const AUDIO_PACK_BY_ZONE: Dictionary = {
+	"Subway_SafeHouse": "res://assets/packs/audio_subway.bank",
+	"Ashfall_Outskirts": "res://assets/packs/audio_outskirts.bank",
+	"District_1_Ruins": "res://assets/packs/audio_district.bank",
+	"Lab_Checkpoint_Arena": "res://assets/packs/audio_arena.bank",
+}
+
+func _ready() -> void:
+	var bus: Node = get_node_or_null("/root/EventBus")
+	if bus != null and bus.has_signal("settings_changed") and not bus.is_connected("settings_changed", Callable(self, "_on_settings_changed")):
+		bus.connect("settings_changed", Callable(self, "_on_settings_changed"))
+
+
+func _on_settings_changed() -> void:
+	# Texture tier changes are applied by MaterialPresetBank; this hook keeps
+	# the manifest's cached state honest after graphics settings changes.
+	pass
+
+
+func tier_name(index: int) -> String:
+	if index >= 0 and index < TIERS.size():
+		return String(TIERS[index])
+	return "medium"
+
+
+func current_tier() -> String:
+	var manager: Node = get_node_or_null("/root/GraphicsSettingsManager")
+	if manager != null and manager.get("current_preset") != null:
+		return tier_name(int(manager.get("current_preset")))
+	return "medium"
+
+
+func surfaces_for_zone(zone_id: String) -> Array:
+	var value: Variant = ZONE_SURFACES.get(zone_id, null)
+	if value is Array:
+		return value as Array
+	return SURFACES.duplicate()
+
+
+func get_texture(surface: String, tier: String = "", _zone_id: String = "") -> Texture2D:
+	var tier_key: String = tier if tier != "" else current_tier()
+	var tier_map: Variant = TEXTURE_SLOTS.get(tier_key, null)
+	if tier_map is Dictionary:
+		var resource: Variant = (tier_map as Dictionary).get(surface, null)
+		if resource is Texture2D:
+			return resource as Texture2D
+	# Low fallback keeps procedural-only projects valid.
+	var low_map: Dictionary = TEXTURE_SLOTS.get("low", {})
+	var fallback: Variant = low_map.get(surface, null)
+	if fallback is Texture2D:
+		return fallback as Texture2D
+	return null
+
+
+func get_normal_texture(surface: String, tier: String = "") -> Texture2D:
+	var tier_key: String = tier if tier != "" else current_tier()
+	var tier_map: Variant = NORMAL_SLOTS.get(tier_key, null)
+	if tier_map is Dictionary:
+		var resource: Variant = (tier_map as Dictionary).get(surface, null)
+		if resource is Texture2D:
+			return resource as Texture2D
+	return null
+
+
+func get_ao_texture(surface: String, tier: String = "") -> Texture2D:
+	var tier_key: String = tier if tier != "" else current_tier()
+	var tier_map: Variant = AO_SLOTS.get(tier_key, null)
+	if tier_map is Dictionary:
+		var resource: Variant = (tier_map as Dictionary).get(surface, null)
+		if resource is Texture2D:
+			return resource as Texture2D
+	return null
+
+
+func get_audio_stream(cue_id: String) -> AudioStream:
+	var resource: Variant = AUDIO_STREAM_SLOTS.get(cue_id, null)
+	if resource is AudioStream:
+		return resource as AudioStream
+	return null
+
+
+func get_zone_scene(zone_id: String) -> PackedScene:
+	var resource: Variant = ZONE_SCENE_SLOTS.get(zone_id, null)
+	if resource is PackedScene:
+		return resource as PackedScene
+	return null
+
+
+func get_audio_pack_for_zone(zone_id: String) -> String:
+	return String(AUDIO_PACK_BY_ZONE.get(zone_id, ""))
+
+
+func get_bank_paths(tier: String = "", kind: String = "") -> Array:
+	var loader: Node = get_node_or_null("/root/AssetPackLoader")
+	if loader != null and loader.has_method("get_packs"):
+		var configured: Array = loader.call("get_packs", tier, kind)
+		if not configured.is_empty():
+			var paths: Array = []
+			for entry in configured:
+				if entry is Dictionary:
+					paths.append(String((entry as Dictionary).get("path", "")))
+			return paths
+	var paths: Array = []
+	for path in BANK_PATHS:
+		paths.append(String(path))
+	return paths
+
+
+func instantiate_zone_assets(zone_id: String, parent: Node) -> Node:
+	var packed: PackedScene = get_zone_scene(zone_id)
+	if packed == null or parent == null:
+		return null
+	var instance: Node = packed.instantiate()
+	if instance == null:
+		return null
+	instance.name = "WiredAssetSlot_%s" % zone_id
+	var position: Variant = ZONE_DETAIL_POSITIONS.get(zone_id, Vector3.ZERO)
+	if instance is Node3D and position is Vector3:
+		(instance as Node3D).position = position as Vector3
+	instance.set_meta("asset_manifest_zone", zone_id)
+	instance.set_meta("asset_manifest_tier", current_tier())
+	parent.add_child(instance)
+	return instance
+
+
+func report() -> Dictionary:
+	var loader: Node = get_node_or_null("/root/AssetPackLoader")
+	var pack_report: Dictionary = {}
+	if loader != null and loader.has_method("report"):
+		pack_report = loader.call("report")
+	return {
+		"tier": current_tier(),
+		"zones": ZONES.duplicate(),
+		"surfaces": SURFACES.duplicate(),
+		"texture_variants": TEXTURE_SLOTS.size(),
+		"model_slots": ZONE_SCENE_SLOTS.size(),
+		"audio_stream_slots": AUDIO_STREAM_SLOTS.size(),
+		"packs": pack_report,
+	}

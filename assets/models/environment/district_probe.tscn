@@ -1,1 +1,9 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9MiBmb3JtYXQ9M10KCltzdWJfcmVzb3VyY2UgdHlwZT0iQm94TWVzaCIgaWQ9IkJveE1lc2hfZGlzdHJpY3QiXQpzaXplID0gVmVjdG9yMygwLjYsIDEuMCwgMC42KQoKW25vZGUgbmFtZT0iRGlzdHJpY3RXaXJlZFByb3AiIHR5cGU9Ik5vZGUzRCJdCgpbbm9kZSBuYW1lPSJNZXNoIiB0eXBlPSJNZXNoSW5zdGFuY2UzRCIgcGFyZW50PSIuIl0KbWVzaCA9IFN1YlJlc291cmNlKCJCb3hNZXNoX2Rpc3RyaWN0IikK
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxMesh" id="BoxMesh_district"]
+size = Vector3(0.6, 1.0, 0.6)
+
+[node name="DistrictWiredProp" type="Node3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_district")

@@ -1,1 +1,200 @@
-ZXh0ZW5kcyBOb2RlCgojIyBMb3cvTWVkaXVtL0hpZ2ggbWF0ZXJpYWwgYW5kIHRleHR1cmUgdGllciBiYW5rLgojIwojIyBXb3JsZEJ1aWxkZXIga2VlcHMgY29sbGlzaW9uLCBzdXJmYWNlIG1ldGFkYXRhIGFuZCBwcm9jZWR1cmFsIG1lc2hlczsgdGhpcwojIyBiYW5rIHN3YXBzIHRoZSB2aXN1YWwgbWF0ZXJpYWwgb24gZXZlcnkgTWVzaEluc3RhbmNlM0QgdGhhdCBjYXJyaWVzIGEKIyMgc3VyZmFjZV90eXBlIChvciBiZWxvbmdzIHRvIGEgd2lyZWQgbW9kZWwgc2xvdCkuIEdyYXBoaWNzU2V0dGluZ3NNYW5hZ2VyCiMjIG93bnMgc2hhZG93cy9wb3N0LUZYIGFuZCBlbWl0cyBzZXR0aW5nc19jaGFuZ2VkOyB0aGlzIGJhbmsgcmVhY3RzIHRvIHRoZQojIyBzYW1lIHNpZ25hbCBzbyB0aWVyIGNoYW5nZXMgc3RheSBjbGVhbiBvbiB0aGUgTW9iaWxlIHJlbmRlcmVyLgoKY29uc3QgU1VSRkFDRV9DT0xPUlM6IERpY3Rpb25hcnkgPSB7CgkiY29uY3JldGUiOiBDb2xvcigwLjM2LCAwLjM4LCAwLjQwKSwKCSJ3ZXRfYXNwaGFsdCI6IENvbG9yKDAuMTgsIDAuMjAsIDAuMjQpLAoJIm1ldGFsX2dyYXRlIjogQ29sb3IoMC40MiwgMC40NSwgMC40OSksCgkid29vZF9mbG9vciI6IENvbG9yKDAuNDMsIDAuMzAsIDAuMjApLAoJImRpcnRfcnViYmxlIjogQ29sb3IoMC40MSwgMC4zNiwgMC4zMCksCgkid2F0ZXJfcHVkZGxlIjogQ29sb3IoMC4xOSwgMC4zMCwgMC40MSksCn0KCnZhciBfbWF0ZXJpYWxzOiBEaWN0aW9uYXJ5ID0ge30KdmFyIF9rbm93bl9yb290czogQXJyYXkgPSBbXQoKZnVuYyBfcmVhZHkoKSAtPiB2b2lkOgoJdmFyIGJ1czogTm9kZSA9IGdldF9ub2RlX29yX251bGwoIi9yb290L0V2ZW50QnVzIikKCWlmIGJ1cyAhPSBudWxsOgoJCV9jb25uZWN0KGJ1cywgInNldHRpbmdzX2NoYW5nZWQiLCAiX29uX3NldHRpbmdzX2NoYW5nZWQiKQoJCV9jb25uZWN0KGJ1cywgInpvbmVfbG9hZGVkIiwgIl9vbl96b25lX2xvYWRlZCIpCgoKZnVuYyBfY29ubmVjdChidXM6IE5vZGUsIHNpZ25hbF9uYW1lOiBTdHJpbmcsIG1ldGhvZF9uYW1lOiBTdHJpbmcpIC0+IHZvaWQ6Cgl2YXIgY2FsbGJhY2s6IENhbGxhYmxlID0gQ2FsbGFibGUoc2VsZiwgbWV0aG9kX25hbWUpCglpZiBidXMuaGFzX3NpZ25hbChzaWduYWxfbmFtZSkgYW5kIG5vdCBidXMuaXNfY29ubmVjdGVkKHNpZ25hbF9uYW1lLCBjYWxsYmFjayk6CgkJYnVzLmNvbm5lY3Qoc2lnbmFsX25hbWUsIGNhbGxiYWNrKQoKCmZ1bmMgX29uX3NldHRpbmdzX2NoYW5nZWQoKSAtPiB2b2lkOgoJX3JlYXBwbHlfYWxsKCkKCgpmdW5jIF9vbl96b25lX2xvYWRlZChfem9uZV9pZDogU3RyaW5nKSAtPiB2b2lkOgoJX3JlYXBwbHlfYWxsKCkKCgpmdW5jIGFwcGx5X3RvX3NjZW5lKHJvb3Q6IE5vZGUsIHpvbmVfaWQ6IFN0cmluZyA9ICIiLCBmb3JjZTogYm9vbCA9IGZhbHNlKSAtPiB2b2lkOgoJaWYgcm9vdCA9PSBudWxsOgoJCXJldHVybgoJdmFyIHRpZXI6IFN0cmluZyA9IF9jdXJyZW50X3RpZXIoKQoJdmFyIHpvbmU6IFN0cmluZyA9IHpvbmVfaWQgaWYgem9uZV9pZCAhPSAiIiBlbHNlIF9jdXJyZW50X3pvbmUoKQoJX2FwcGx5X3JlY3Vyc2l2ZShyb290LCB0aWVyLCB6b25lKQoJaWYgbm90IGZvcmNlOgoJCV9yZW1lbWJlcihyb290KQoKCmZ1bmMgZ2V0X21hdGVyaWFsKHN1cmZhY2U6IFN0cmluZywgdGllcjogU3RyaW5nID0gIiIsIHpvbmVfaWQ6IFN0cmluZyA9ICIiKSAtPiBTdGFuZGFyZE1hdGVyaWFsM0Q6Cgl2YXIgdGllcl9rZXk6IFN0cmluZyA9IHRpZXIgaWYgdGllciAhPSAiIiBlbHNlIF9jdXJyZW50X3RpZXIoKQoJdmFyIHpvbmVfa2V5OiBTdHJpbmcgPSB6b25lX2lkIGlmIHpvbmVfaWQgIT0gIiIgZWxzZSBfY3VycmVudF96b25lKCkKCXZhciBjYWNoZV9rZXk6IFN0cmluZyA9ICIlc3wlc3wlcyIgJSBbdGllcl9rZXksIHpvbmVfa2V5LCBzdXJmYWNlXQoJaWYgX21hdGVyaWFscy5oYXMoY2FjaGVfa2V5KToKCQl2YXIgY2FjaGVkOiBWYXJpYW50ID0gX21hdGVyaWFsc1tjYWNoZV9rZXldCgkJaWYgY2FjaGVkIGlzIFN0YW5kYXJkTWF0ZXJpYWwzRDoKCQkJcmV0dXJuIGNhY2hlZCBhcyBTdGFuZGFyZE1hdGVyaWFsM0QKCgl2YXIgbWFuaWZlc3Q6IE5vZGUgPSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9Bc3NldE1hbmlmZXN0IikKCXZhciBtYXRlcmlhbCA6PSBTdGFuZGFyZE1hdGVyaWFsM0QubmV3KCkKCW1hdGVyaWFsLmFsYmVkb19jb2xvciA9IFNVUkZBQ0VfQ09MT1JTLmdldChzdXJmYWNlLCBDb2xvcigwLjM1LCAwLjM1LCAwLjM2KSkKCW1hdGVyaWFsLnJvdWdobmVzcyA9IF9yb3VnaG5lc3NfZm9yKHN1cmZhY2UpCgltYXRlcmlhbC5tZXRhbGxpYyA9IDAuNjUgaWYgc3VyZmFjZSA9PSAibWV0YWxfZ3JhdGUiIGVsc2UgMC4wOAoKCWlmIG1hbmlmZXN0ICE9IG51bGwgYW5kIG1hbmlmZXN0Lmhhc19tZXRob2QoImdldF90ZXh0dXJlIik6CgkJdmFyIGFsYmVkbzogVmFyaWFudCA9IG1hbmlmZXN0LmNhbGwoImdldF90ZXh0dXJlIiwgc3VyZmFjZSwgdGllcl9rZXksIHpvbmVfa2V5KQoJCWlmIGFsYmVkbyBpcyBUZXh0dXJlMkQ6CgkJCW1hdGVyaWFsLmFsYmVkb190ZXh0dXJlID0gYWxiZWRvIGFzIFRleHR1cmUyRAoJCWlmIHRpZXJfa2V5ICE9ICJsb3ciIGFuZCBtYW5pZmVzdC5oYXNfbWV0aG9kKCJnZXRfbm9ybWFsX3RleHR1cmUiKToKCQkJdmFyIG5vcm1hbDogVmFyaWFudCA9IG1hbmlmZXN0LmNhbGwoImdldF9ub3JtYWxfdGV4dHVyZSIsIHN1cmZhY2UsIHRpZXJfa2V5KQoJCQlpZiBub3JtYWwgaXMgVGV4dHVyZTJEOgoJCQkJbWF0ZXJpYWwubm9ybWFsX2VuYWJsZWQgPSB0cnVlCgkJCQltYXRlcmlhbC5ub3JtYWxfdGV4dHVyZSA9IG5vcm1hbCBhcyBUZXh0dXJlMkQKCQkJCW1hdGVyaWFsLm5vcm1hbF9zY2FsZSA9IDAuNTUgaWYgdGllcl9rZXkgPT0gIm1lZGl1bSIgZWxzZSAxLjAKCQlpZiB0aWVyX2tleSA9PSAiaGlnaCIgYW5kIG1hbmlmZXN0Lmhhc19tZXRob2QoImdldF9hb190ZXh0dXJlIik6CgkJCXZhciBhbzogVmFyaWFudCA9IG1hbmlmZXN0LmNhbGwoImdldF9hb190ZXh0dXJlIiwgc3VyZmFjZSwgdGllcl9rZXkpCgkJCWlmIGFvIGlzIFRleHR1cmUyRDoKCQkJCW1hdGVyaWFsLmFvX2VuYWJsZWQgPSB0cnVlCgkJCQltYXRlcmlhbC5hb190ZXh0dXJlID0gYW8gYXMgVGV4dHVyZTJECgkJCQltYXRlcmlhbC5hb19saWdodF9hZmZlY3QgPSAwLjcKCQkJbWF0ZXJpYWwubWV0YWxsaWMgPSAwLjc1IGlmIHN1cmZhY2UgPT0gIm1ldGFsX2dyYXRlIiBlbHNlIDAuMTIKCQkJbWF0ZXJpYWwucm91Z2huZXNzID0gY2xhbXBmKG1hdGVyaWFsLnJvdWdobmVzcyAtIDAuMSwgMC4wNSwgMS4wKQoKCV9tYXRlcmlhbHNbY2FjaGVfa2V5XSA9IG1hdGVyaWFsCglyZXR1cm4gbWF0ZXJpYWwKCgpmdW5jIHJlcG9ydCgpIC0+IERpY3Rpb25hcnk6Cgl2YXIgcm9vdDogTm9kZSA9IF9jdXJyZW50X21hcF9yb290KCkKCXZhciB0aWVyOiBTdHJpbmcgPSBfY3VycmVudF90aWVyKCkKCXZhciBhcHBsaWVkOiBpbnQgPSAwCglpZiByb290ICE9IG51bGw6CgkJYXBwbGllZCA9IF9jb3VudF9tYXRlcmlhbF9zbG90cyhyb290KQoJcmV0dXJuIHsKCQkidGllciI6IHRpZXIsCgkJImNhY2hlZF9tYXRlcmlhbHMiOiBfbWF0ZXJpYWxzLnNpemUoKSwKCQkidHJhY2tlZF9yb290cyI6IF9rbm93bl9yb290cy5zaXplKCksCgkJInNsb3RzX2luX3NjZW5lIjogYXBwbGllZCwKCX0KCgojIC0tLSBpbnRlcm5hbCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmZ1bmMgX2N1cnJlbnRfdGllcigpIC0+IFN0cmluZzoKCXZhciBtYW5pZmVzdDogTm9kZSA9IGdldF9ub2RlX29yX251bGwoIi9yb290L0Fzc2V0TWFuaWZlc3QiKQoJaWYgbWFuaWZlc3QgIT0gbnVsbCBhbmQgbWFuaWZlc3QuaGFzX21ldGhvZCgiY3VycmVudF90aWVyIik6CgkJcmV0dXJuIFN0cmluZyhtYW5pZmVzdC5jYWxsKCJjdXJyZW50X3RpZXIiKSkKCXJldHVybiAibWVkaXVtIgoKCmZ1bmMgX2N1cnJlbnRfem9uZSgpIC0+IFN0cmluZzoKCXZhciByb3V0ZXI6IE5vZGUgPSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9ab25lUm91dGVyIikKCWlmIHJvdXRlciAhPSBudWxsIGFuZCByb3V0ZXIuZ2V0KCJjdXJyZW50X3pvbmVfaWQiKSAhPSBudWxsOgoJCXJldHVybiBTdHJpbmcocm91dGVyLmdldCgiY3VycmVudF96b25lX2lkIikpCglyZXR1cm4gIiIKCgpmdW5jIF9jdXJyZW50X21hcF9yb290KCkgLT4gTm9kZToKCXZhciByb3V0ZXI6IE5vZGUgPSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9ab25lUm91dGVyIikKCWlmIHJvdXRlciAhPSBudWxsIGFuZCByb3V0ZXIuZ2V0KCJjdXJyZW50X3pvbmVfbm9kZSIpIGlzIE5vZGU6CgkJcmV0dXJuIHJvdXRlci5nZXQoImN1cnJlbnRfem9uZV9ub2RlIikgYXMgTm9kZQoJdmFyIHRyZWU6IFNjZW5lVHJlZSA9IGdldF90cmVlKCkKCXJldHVybiB0cmVlLmN1cnJlbnRfc2NlbmUgaWYgdHJlZSAhPSBudWxsIGVsc2UgbnVsbAoKCmZ1bmMgX2FwcGx5X3JlY3Vyc2l2ZShub2RlOiBOb2RlLCB0aWVyOiBTdHJpbmcsIHpvbmU6IFN0cmluZykgLT4gdm9pZDoKCWlmIG5vZGUgaXMgTWVzaEluc3RhbmNlM0Q6CgkJdmFyIG1lc2g6IE1lc2hJbnN0YW5jZTNEID0gbm9kZSBhcyBNZXNoSW5zdGFuY2UzRAoJCXZhciBzdXJmYWNlOiBTdHJpbmcgPSBfc3VyZmFjZV9mb3IobWVzaCkKCQlpZiBzdXJmYWNlICE9ICIiOgoJCQltZXNoLm1hdGVyaWFsX292ZXJyaWRlID0gZ2V0X21hdGVyaWFsKHN1cmZhY2UsIHRpZXIsIHpvbmUpCgkJCW1lc2guc2V0X21ldGEoIm1hdGVyaWFsX3RpZXIiLCB0aWVyKQoJZm9yIGNoaWxkIGluIG5vZGUuZ2V0X2NoaWxkcmVuKCk6CgkJX2FwcGx5X3JlY3Vyc2l2ZShjaGlsZCwgdGllciwgem9uZSkKCgpmdW5jIF9zdXJmYWNlX2Zvcihub2RlOiBOb2RlKSAtPiBTdHJpbmc6CglpZiBub2RlLmhhc19tZXRhKCJzdXJmYWNlX3R5cGUiKToKCQlyZXR1cm4gU3RyaW5nKG5vZGUuZ2V0X21ldGEoInN1cmZhY2VfdHlwZSIpKQoJdmFyIGN1cnNvcjogTm9kZSA9IG5vZGUuZ2V0X3BhcmVudCgpCgl3aGlsZSBjdXJzb3IgIT0gbnVsbDoKCQlpZiBjdXJzb3IuaGFzX21ldGEoImFzc2V0X21hbmlmZXN0X3pvbmUiKToKCQkJcmV0dXJuICJtZXRhbF9ncmF0ZSIKCQljdXJzb3IgPSBjdXJzb3IuZ2V0X3BhcmVudCgpCglyZXR1cm4gIiIKCgpmdW5jIF9jb3VudF9tYXRlcmlhbF9zbG90cyhub2RlOiBOb2RlKSAtPiBpbnQ6Cgl2YXIgdG90YWw6IGludCA9IDAKCWlmIG5vZGUgaXMgTWVzaEluc3RhbmNlM0QgYW5kIF9zdXJmYWNlX2Zvcihub2RlIGFzIE1lc2hJbnN0YW5jZTNEKSAhPSAiIjoKCQl0b3RhbCArPSAxCglmb3IgY2hpbGQgaW4gbm9kZS5nZXRfY2hpbGRyZW4oKToKCQl0b3RhbCArPSBfY291bnRfbWF0ZXJpYWxfc2xvdHMoY2hpbGQpCglyZXR1cm4gdG90YWwKCgpmdW5jIF9yZW1lbWJlcihyb290OiBOb2RlKSAtPiB2b2lkOgoJZm9yIHJlZiBpbiBfa25vd25fcm9vdHM6CgkJaWYgcmVmIGlzIFdlYWtSZWYgYW5kIChyZWYgYXMgV2Vha1JlZikuZ2V0X3JlZigpID09IHJvb3Q6CgkJCXJldHVybgoJX2tub3duX3Jvb3RzLmFwcGVuZCh3ZWFrcmVmKHJvb3QpKQoKCmZ1bmMgX3JlYXBwbHlfYWxsKCkgLT4gdm9pZDoKCXZhciB0aWVyOiBTdHJpbmcgPSBfY3VycmVudF90aWVyKCkKCXZhciB6b25lOiBTdHJpbmcgPSBfY3VycmVudF96b25lKCkKCXZhciByb290OiBOb2RlID0gX2N1cnJlbnRfbWFwX3Jvb3QoKQoJaWYgcm9vdCAhPSBudWxsOgoJCV9hcHBseV9yZWN1cnNpdmUocm9vdCwgdGllciwgem9uZSkKCXZhciBhbGl2ZTogQXJyYXkgPSBbXQoJZm9yIHJlZiBpbiBfa25vd25fcm9vdHM6CgkJaWYgbm90IChyZWYgaXMgV2Vha1JlZik6CgkJCWNvbnRpbnVlCgkJdmFyIGNhbmRpZGF0ZTogVmFyaWFudCA9IChyZWYgYXMgV2Vha1JlZikuZ2V0X3JlZigpCgkJaWYgY2FuZGlkYXRlIGlzIE5vZGUgYW5kIGlzX2luc3RhbmNlX3ZhbGlkKGNhbmRpZGF0ZSBhcyBOb2RlKToKCQkJYWxpdmUuYXBwZW5kKHJlZikKCQkJaWYgY2FuZGlkYXRlICE9IHJvb3Q6CgkJCQl2YXIgbm9kZTogTm9kZSA9IGNhbmRpZGF0ZSBhcyBOb2RlCgkJCQlfYXBwbHlfcmVjdXJzaXZlKG5vZGUsIHRpZXIsIHpvbmUpCglfa25vd25fcm9vdHMgPSBhbGl2ZQoKCmZ1bmMgX3JvdWdobmVzc19mb3Ioc3VyZmFjZTogU3RyaW5nKSAtPiBmbG9hdDoKCW1hdGNoIHN1cmZhY2U6CgkJIm1ldGFsX2dyYXRlIjoKCQkJcmV0dXJuIDAuNDUKCQkid2V0X2FzcGhhbHQiOgoJCQlyZXR1cm4gMC41NQoJCSJ3b29kX2Zsb29yIjoKCQkJcmV0dXJuIDAuNwoJCSJ3YXRlcl9wdWRkbGUiOgoJCQlyZXR1cm4gMC4yCgkJImRpcnRfcnViYmxlIjoKCQkJcmV0dXJuIDAuOTUKCQlfOgoJCQlyZXR1cm4gMC44NQo=
+extends Node
+
+## Low/Medium/High material and texture tier bank.
+##
+## WorldBuilder keeps collision, surface metadata and procedural meshes; this
+## bank swaps the visual material on every MeshInstance3D that carries a
+## surface_type (or belongs to a wired model slot). GraphicsSettingsManager
+## owns shadows/post-FX and emits settings_changed; this bank reacts to the
+## same signal so tier changes stay clean on the Mobile renderer.
+
+const SURFACE_COLORS: Dictionary = {
+	"concrete": Color(0.36, 0.38, 0.40),
+	"wet_asphalt": Color(0.18, 0.20, 0.24),
+	"metal_grate": Color(0.42, 0.45, 0.49),
+	"wood_floor": Color(0.43, 0.30, 0.20),
+	"dirt_rubble": Color(0.41, 0.36, 0.30),
+	"water_puddle": Color(0.19, 0.30, 0.41),
+}
+
+var _materials: Dictionary = {}
+var _known_roots: Array = []
+
+func _ready() -> void:
+	var bus: Node = get_node_or_null("/root/EventBus")
+	if bus != null:
+		_connect(bus, "settings_changed", "_on_settings_changed")
+		_connect(bus, "zone_loaded", "_on_zone_loaded")
+
+
+func _connect(bus: Node, signal_name: String, method_name: String) -> void:
+	var callback: Callable = Callable(self, method_name)
+	if bus.has_signal(signal_name) and not bus.is_connected(signal_name, callback):
+		bus.connect(signal_name, callback)
+
+
+func _on_settings_changed() -> void:
+	_reapply_all()
+
+
+func _on_zone_loaded(_zone_id: String) -> void:
+	_reapply_all()
+
+
+func apply_to_scene(root: Node, zone_id: String = "", force: bool = false) -> void:
+	if root == null:
+		return
+	var tier: String = _current_tier()
+	var zone: String = zone_id if zone_id != "" else _current_zone()
+	_apply_recursive(root, tier, zone)
+	if not force:
+		_remember(root)
+
+
+func get_material(surface: String, tier: String = "", zone_id: String = "") -> StandardMaterial3D:
+	var tier_key: String = tier if tier != "" else _current_tier()
+	var zone_key: String = zone_id if zone_id != "" else _current_zone()
+	var cache_key: String = "%s|%s|%s" % [tier_key, zone_key, surface]
+	if _materials.has(cache_key):
+		var cached: Variant = _materials[cache_key]
+		if cached is StandardMaterial3D:
+			return cached as StandardMaterial3D
+
+	var manifest: Node = get_node_or_null("/root/AssetManifest")
+	var material := StandardMaterial3D.new()
+	material.albedo_color = SURFACE_COLORS.get(surface, Color(0.35, 0.35, 0.36))
+	material.roughness = _roughness_for(surface)
+	material.metallic = 0.65 if surface == "metal_grate" else 0.08
+
+	if manifest != null and manifest.has_method("get_texture"):
+		var albedo: Variant = manifest.call("get_texture", surface, tier_key, zone_key)
+		if albedo is Texture2D:
+			material.albedo_texture = albedo as Texture2D
+		if tier_key != "low" and manifest.has_method("get_normal_texture"):
+			var normal: Variant = manifest.call("get_normal_texture", surface, tier_key)
+			if normal is Texture2D:
+				material.normal_enabled = true
+				material.normal_texture = normal as Texture2D
+				material.normal_scale = 0.55 if tier_key == "medium" else 1.0
+		if tier_key == "high" and manifest.has_method("get_ao_texture"):
+			var ao: Variant = manifest.call("get_ao_texture", surface, tier_key)
+			if ao is Texture2D:
+				material.ao_enabled = true
+				material.ao_texture = ao as Texture2D
+				material.ao_light_affect = 0.7
+			material.metallic = 0.75 if surface == "metal_grate" else 0.12
+			material.roughness = clampf(material.roughness - 0.1, 0.05, 1.0)
+
+	_materials[cache_key] = material
+	return material
+
+
+func report() -> Dictionary:
+	var root: Node = _current_map_root()
+	var tier: String = _current_tier()
+	var applied: int = 0
+	if root != null:
+		applied = _count_material_slots(root)
+	return {
+		"tier": tier,
+		"cached_materials": _materials.size(),
+		"tracked_roots": _known_roots.size(),
+		"slots_in_scene": applied,
+	}
+
+
+# --- internal ---------------------------------------------------------------
+
+func _current_tier() -> String:
+	var manifest: Node = get_node_or_null("/root/AssetManifest")
+	if manifest != null and manifest.has_method("current_tier"):
+		return String(manifest.call("current_tier"))
+	return "medium"
+
+
+func _current_zone() -> String:
+	var router: Node = get_node_or_null("/root/ZoneRouter")
+	if router != null and router.get("current_zone_id") != null:
+		return String(router.get("current_zone_id"))
+	return ""
+
+
+func _current_map_root() -> Node:
+	var router: Node = get_node_or_null("/root/ZoneRouter")
+	if router != null and router.get("current_zone_node") is Node:
+		return router.get("current_zone_node") as Node
+	var tree: SceneTree = get_tree()
+	return tree.current_scene if tree != null else null
+
+
+func _apply_recursive(node: Node, tier: String, zone: String) -> void:
+	if node is MeshInstance3D:
+		var mesh: MeshInstance3D = node as MeshInstance3D
+		var surface: String = _surface_for(mesh)
+		if surface != "":
+			mesh.material_override = get_material(surface, tier, zone)
+			mesh.set_meta("material_tier", tier)
+	for child in node.get_children():
+		_apply_recursive(child, tier, zone)
+
+
+func _surface_for(node: Node) -> String:
+	if node.has_meta("surface_type"):
+		return String(node.get_meta("surface_type"))
+	var cursor: Node = node.get_parent()
+	while cursor != null:
+		if cursor.has_meta("asset_manifest_zone"):
+			return "metal_grate"
+		cursor = cursor.get_parent()
+	return ""
+
+
+func _count_material_slots(node: Node) -> int:
+	var total: int = 0
+	if node is MeshInstance3D and _surface_for(node as MeshInstance3D) != "":
+		total += 1
+	for child in node.get_children():
+		total += _count_material_slots(child)
+	return total
+
+
+func _remember(root: Node) -> void:
+	for ref in _known_roots:
+		if ref is WeakRef and (ref as WeakRef).get_ref() == root:
+			return
+	_known_roots.append(weakref(root))
+
+
+func _reapply_all() -> void:
+	var tier: String = _current_tier()
+	var zone: String = _current_zone()
+	var root: Node = _current_map_root()
+	if root != null:
+		_apply_recursive(root, tier, zone)
+	var alive: Array = []
+	for ref in _known_roots:
+		if not (ref is WeakRef):
+			continue
+		var candidate: Variant = (ref as WeakRef).get_ref()
+		if candidate is Node and is_instance_valid(candidate as Node):
+			alive.append(ref)
+			if candidate != root:
+				var node: Node = candidate as Node
+				_apply_recursive(node, tier, zone)
+	_known_roots = alive
+
+
+func _roughness_for(surface: String) -> float:
+	match surface:
+		"metal_grate":
+			return 0.45
+		"wet_asphalt":
+			return 0.55
+		"wood_floor":
+			return 0.7
+		"water_puddle":
+			return 0.2
+		"dirt_rubble":
+			return 0.95
+		_:
+			return 0.85

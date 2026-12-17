@@ -1,1 +1,389 @@
-bmFtZTogQnVpbGQgQWxwaGEgMS4wIGJpbmFyaWVzCgpvbjoKICB3b3JrZmxvd19kaXNwYXRjaDoKICAgIGlucHV0czoKICAgICAgb25seV9pb3M6CiAgICAgICAgZGVzY3JpcHRpb246ICJCdWlsZCBhbmQgcHVibGlzaCBvbmx5IHRoZSB1bnNpZ25lZCBJUEEiCiAgICAgICAgcmVxdWlyZWQ6IGZhbHNlCiAgICAgICAgZGVmYXVsdDogImZhbHNlIgogICAgICAgIHR5cGU6IGNob2ljZQogICAgICAgIG9wdGlvbnM6CiAgICAgICAgICAtICJmYWxzZSIKICAgICAgICAgIC0gInRydWUiCiAgICAgIG9ubHlfYW5kcm9pZDoKICAgICAgICBkZXNjcmlwdGlvbjogIkJ1aWxkIGFuZCBwdWJsaXNoIG9ubHkgdGhlIEFuZHJvaWQgQVBLIgogICAgICAgIHJlcXVpcmVkOiBmYWxzZQogICAgICAgIGRlZmF1bHQ6ICJmYWxzZSIKICAgICAgICB0eXBlOiBjaG9pY2UKICAgICAgICBvcHRpb25zOgogICAgICAgICAgLSAiZmFsc2UiCiAgICAgICAgICAtICJ0cnVlIgogIHB1c2g6CiAgICB0YWdzOgogICAgICAtICJhbHBoYS0qIgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHdyaXRlCgplbnY6CiAgR09ET1RfVkVSU0lPTjogIjQuMy1zdGFibGUiCiAgVEVNUExBVEVTX1ZFUlNJT046ICI0LjMuc3RhYmxlIgoKam9iczoKICBhbmRyb2lkOgogICAgbmFtZTogRXhwb3J0IEFuZHJvaWQgQVBLCiAgICBpZjogJHt7IGlucHV0cy5vbmx5X2lvcyAhPSAndHJ1ZScgfX0KICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NQoKICAgICAgLSBuYW1lOiBHZW5lcmF0ZSB3aXJlZCBhc3NldCBiYW5rcwogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgcHl0aG9uMyB0b29scy9nZW5lcmF0ZV9hc3NldF9iYW5rcy5weQogICAgICAgICAgcHl0aG9uMyB0b29scy9nZW5lcmF0ZV9hc3NldF9iYW5rcy5weSAtLXZlcmlmeQoKICAgICAgLSBuYW1lOiBTZXQgdXAgSkRLIDE3CiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1qYXZhQHY1CiAgICAgICAgd2l0aDoKICAgICAgICAgIGRpc3RyaWJ1dGlvbjogdGVtdXJpbgogICAgICAgICAgamF2YS12ZXJzaW9uOiAiMTciCgogICAgICAtIG5hbWU6IEluc3RhbGwgR29kb3QgNC4zCiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBjdXJsIC1mTCAtLXJldHJ5IDMgLW8gZ29kb3QuemlwICJodHRwczovL2dpdGh1Yi5jb20vZ29kb3RlbmdpbmUvZ29kb3QvcmVsZWFzZXMvZG93bmxvYWQvJHtHT0RPVF9WRVJTSU9OfS9Hb2RvdF92NC4zLXN0YWJsZV9saW51eC54ODZfNjQuemlwIgogICAgICAgICAgdW56aXAgLXEgZ29kb3QuemlwCiAgICAgICAgICBjaG1vZCAreCBHb2RvdF92NC4zLXN0YWJsZV9saW51eC54ODZfNjQKICAgICAgICAgIHN1ZG8gaW5zdGFsbCAtbSA3NTUgR29kb3RfdjQuMy1zdGFibGVfbGludXgueDg2XzY0IC91c3IvbG9jYWwvYmluL2dvZG90CiAgICAgICAgICBnb2RvdCAtLXZlcnNpb24KCiAgICAgIC0gbmFtZTogSW5zdGFsbCBleHBvcnQgdGVtcGxhdGVzCiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBjdXJsIC1mTCAtLXJldHJ5IDMgLW8gZ29kb3RfdGVtcGxhdGVzLnRweiAiaHR0cHM6Ly9naXRodWIuY29tL2dvZG90ZW5naW5lL2dvZG90L3JlbGVhc2VzL2Rvd25sb2FkLyR7R09ET1RfVkVSU0lPTn0vR29kb3RfdjQuMy1zdGFibGVfZXhwb3J0X3RlbXBsYXRlcy50cHoiCiAgICAgICAgICBta2RpciAtcCAvdG1wL2dvZG90X3RlbXBsYXRlcyAiJEhPTUUvLmxvY2FsL3NoYXJlL2dvZG90L2V4cG9ydF90ZW1wbGF0ZXMvJHtURU1QTEFURVNfVkVSU0lPTn0iCiAgICAgICAgICB1bnppcCAtcSBnb2RvdF90ZW1wbGF0ZXMudHB6IC1kIC90bXAvZ29kb3RfdGVtcGxhdGVzCiAgICAgICAgICBjcCAtciAvdG1wL2dvZG90X3RlbXBsYXRlcy90ZW1wbGF0ZXMvLiAiJEhPTUUvLmxvY2FsL3NoYXJlL2dvZG90L2V4cG9ydF90ZW1wbGF0ZXMvJHtURU1QTEFURVNfVkVSU0lPTn0vIgoKICAgICAgLSBuYW1lOiBJbnN0YWxsIEFuZHJvaWQgU0RLIHBhY2thZ2VzCiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBTREtNQU5BR0VSPSIkKGZpbmQgIiRBTkRST0lEX0hPTUUvY21kbGluZS10b29scyIgLXR5cGUgZiAtbmFtZSBzZGttYW5hZ2VyIHwgaGVhZCAtbiAxKSIKICAgICAgICAgIGVjaG8gInNka21hbmFnZXI9JFNES01BTkFHRVIiCiAgICAgICAgICB5ZXMgfCAiJFNES01BTkFHRVIiIC0tbGljZW5zZXMgPiAvZGV2L251bGwgMj4mMSB8fCB0cnVlCiAgICAgICAgICAiJFNES01BTkFHRVIiIC0taW5zdGFsbCAicGxhdGZvcm0tdG9vbHMiICJwbGF0Zm9ybXM7YW5kcm9pZC0zNSIgImJ1aWxkLXRvb2xzOzM1LjAuMCIKICAgICAgICAgIGVjaG8gIiRBTkRST0lEX0hPTUUvcGxhdGZvcm0tdG9vbHMiID4+ICIkR0lUSFVCX1BBVEgiCgogICAgICAtIG5hbWU6IEltcG9ydCBwcm9qZWN0IGFuZCBidWlsZCBjbGFzcyBjYWNoZQogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgZ29kb3QgLS1oZWFkbGVzcyAtLXBhdGggLiAtLWltcG9ydAoKICAgICAgLSBuYW1lOiBJbnN0YWxsIEFuZHJvaWQgYnVpbGQgdGVtcGxhdGUKICAgICAgICBzaGVsbDogYmFzaAogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIFRFTVBMQVRFX1pJUD0iJEhPTUUvLmxvY2FsL3NoYXJlL2dvZG90L2V4cG9ydF90ZW1wbGF0ZXMvJHtURU1QTEFURVNfVkVSU0lPTn0vYW5kcm9pZF9zb3VyY2UuemlwIgogICAgICAgICAgaWYgWyAhIC1mICIkVEVNUExBVEVfWklQIiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gImFuZHJvaWRfc291cmNlLnppcCBub3QgZm91bmQgYXQgJFRFTVBMQVRFX1pJUCIgPiYyCiAgICAgICAgICAgIGZpbmQgIiRIT01FLy5sb2NhbC9zaGFyZS9nb2RvdC9leHBvcnRfdGVtcGxhdGVzIiAtbWF4ZGVwdGggMyAtdHlwZSBmIHwgc29ydCA+JjIgfHwgdHJ1ZQogICAgICAgICAgICBleGl0IDEKICAgICAgICAgIGZpCiAgICAgICAgICBweXRob24zIC0gPDwnUFknCiAgICAgICAgICBpbXBvcnQgb3MsIHBhdGhsaWIsIHNodXRpbCwgemlwZmlsZQogICAgICAgICAgdmVyc2lvbiA9IG9zLmVudmlyb25bJ1RFTVBMQVRFU19WRVJTSU9OJ10KICAgICAgICAgIHRwbCA9IHBhdGhsaWIuUGF0aChvcy5lbnZpcm9uWydIT01FJ10pIC8gJy5sb2NhbC9zaGFyZS9nb2RvdC9leHBvcnRfdGVtcGxhdGVzJyAvIHZlcnNpb24gLyAnYW5kcm9pZF9zb3VyY2UuemlwJwogICAgICAgICAgcHJvamVjdCA9IHBhdGhsaWIuUGF0aCgnLicpLnJlc29sdmUoKQogICAgICAgICAgYW5kcm9pZF9kaXIgPSBwcm9qZWN0IC8gJ2FuZHJvaWQnCiAgICAgICAgICBidWlsZF9kaXIgPSBhbmRyb2lkX2RpciAvICdidWlsZCcKICAgICAgICAgIHRtcCA9IHBhdGhsaWIuUGF0aCgnL3RtcC9hbmRyb2lkX3NvdXJjZV9leHRyYWN0JykKICAgICAgICAgIGlmIHRtcC5leGlzdHMoKToKICAgICAgICAgICAgICBzaHV0aWwucm10cmVlKHRtcCkKICAgICAgICAgIHRtcC5ta2RpcihwYXJlbnRzPVRydWUpCiAgICAgICAgICB3aXRoIHppcGZpbGUuWmlwRmlsZSh0cGwpIGFzIHo6CiAgICAgICAgICAgICAgbmFtZXMgPSB6Lm5hbWVsaXN0KCkKICAgICAgICAgICAgICBwcmludCgnemlwIGVudHJpZXM6JywgbGVuKG5hbWVzKSkKICAgICAgICAgICAgICBwcmludCgnc2FtcGxlOicsIG5hbWVzWzoxMl0pCiAgICAgICAgICAgICAgei5leHRyYWN0YWxsKHRtcCkKCiAgICAgICAgICAjIEdvZG90IDQuMyBleHBlY3RzOgogICAgICAgICAgIyAgIHJlczovL2FuZHJvaWQvLmJ1aWxkX3ZlcnNpb24KICAgICAgICAgICMgICByZXM6Ly9hbmRyb2lkL2J1aWxkLyAgKGdyYWRsZSBwcm9qZWN0OiBidWlsZC5ncmFkbGUsIHNyYy8sIGxpYnMvLCBldGMuKQogICAgICAgICAgIyBUaGUgYW5kcm9pZF9zb3VyY2UuemlwIHJvb3QgaXMgdGhlIGdyYWRsZSBwcm9qZWN0IGl0c2VsZi4KICAgICAgICAgIHNvdXJjZV9yb290ID0gdG1wCiAgICAgICAgICAjIElmIHppcCB3cmFwcGVkIGluIGEgc2luZ2xlIHRvcC1sZXZlbCBkaXIsIHVud3JhcCBpdC4KICAgICAgICAgIHJvb3RfaXRlbXMgPSBbcCBmb3IgcCBpbiB0bXAuaXRlcmRpcigpIGlmIHAubmFtZSAhPSAnX19NQUNPU1gnXQogICAgICAgICAgaWYgbGVuKHJvb3RfaXRlbXMpID09IDEgYW5kIHJvb3RfaXRlbXNbMF0uaXNfZGlyKCk6CiAgICAgICAgICAgICAgY2FuZGlkYXRlID0gcm9vdF9pdGVtc1swXQogICAgICAgICAgICAgIGlmIChjYW5kaWRhdGUgLyAnYnVpbGQuZ3JhZGxlJykuZXhpc3RzKCkgb3IgKGNhbmRpZGF0ZSAvICdBbmRyb2lkTWFuaWZlc3QueG1sJykuZXhpc3RzKCk6CiAgICAgICAgICAgICAgICAgIHNvdXJjZV9yb290ID0gY2FuZGlkYXRlCgogICAgICAgICAgaWYgbm90ICgoc291cmNlX3Jvb3QgLyAnYnVpbGQuZ3JhZGxlJykuZXhpc3RzKCkgb3IgKHNvdXJjZV9yb290IC8gJ0FuZHJvaWRNYW5pZmVzdC54bWwnKS5leGlzdHMoKSk6CiAgICAgICAgICAgICAgZm9yIHAgaW4gc29ydGVkKHRtcC5yZ2xvYignKicpKVs6MTIwXToKICAgICAgICAgICAgICAgICAgcHJpbnQoJ0VYVFJBQ1RFRDonLCBwLnJlbGF0aXZlX3RvKHRtcCkpCiAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnQ291bGQgbm90IGxvY2F0ZSBhbmRyb2lkIGdyYWRsZSB0ZW1wbGF0ZSByb290IGluIHppcCcpCgogICAgICAgICAgaWYgYW5kcm9pZF9kaXIuZXhpc3RzKCk6CiAgICAgICAgICAgICAgc2h1dGlsLnJtdHJlZShhbmRyb2lkX2RpcikKICAgICAgICAgIGJ1aWxkX2Rpci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgICAjIENvcHkgdGVtcGxhdGUgY29udGVudHMgaW50byBhbmRyb2lkL2J1aWxkICh0aGUgZ3JhZGxlIHByb2plY3QpLgogICAgICAgICAgZm9yIGl0ZW0gaW4gc291cmNlX3Jvb3QuaXRlcmRpcigpOgogICAgICAgICAgICAgIHRhcmdldCA9IGJ1aWxkX2RpciAvIGl0ZW0ubmFtZQogICAgICAgICAgICAgIGlmIGl0ZW0uaXNfZGlyKCk6CiAgICAgICAgICAgICAgICAgIHNodXRpbC5jb3B5dHJlZShpdGVtLCB0YXJnZXQpCiAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgc2h1dGlsLmNvcHkyKGl0ZW0sIHRhcmdldCkKCiAgICAgICAgICAoYW5kcm9pZF9kaXIgLyAnLmJ1aWxkX3ZlcnNpb24nKS53cml0ZV90ZXh0KHZlcnNpb24gKyAnXG4nKQogICAgICAgICAgIyBFbnN1cmUgZ3JhZGxlIHdyYXBwZXIgaXMgZXhlY3V0YWJsZSBvbiBMaW51eCBydW5uZXJzLgogICAgICAgICAgZm9yIG5hbWUgaW4gKCdncmFkbGV3JywgJ2dyYWRsZXcuYmF0Jyk6CiAgICAgICAgICAgICAgcCA9IGJ1aWxkX2RpciAvIG5hbWUKICAgICAgICAgICAgICBpZiBwLmV4aXN0cygpOgogICAgICAgICAgICAgICAgICBwLmNobW9kKHAuc3RhdCgpLnN0X21vZGUgfCAwbzc1NSkKICAgICAgICAgIHByaW50KCdpbnN0YWxsZWQgYW5kcm9pZCB0ZW1wbGF0ZSBpbnRvJywgYnVpbGRfZGlyKQogICAgICAgICAgcHJpbnQoJ2FuZHJvaWQgdG9wOicsIHNvcnRlZChbcC5uYW1lIGZvciBwIGluIGFuZHJvaWRfZGlyLml0ZXJkaXIoKV0pKQogICAgICAgICAgcHJpbnQoJ2FuZHJvaWQvYnVpbGQgdG9wOicsIHNvcnRlZChbcC5uYW1lIGZvciBwIGluIGJ1aWxkX2Rpci5pdGVyZGlyKCldKVs6MzBdKQogICAgICAgICAgcmVxdWlyZWQgPSBbYW5kcm9pZF9kaXIgLyAnLmJ1aWxkX3ZlcnNpb24nLCBidWlsZF9kaXIgLyAnYnVpbGQuZ3JhZGxlJywgYnVpbGRfZGlyIC8gJ0FuZHJvaWRNYW5pZmVzdC54bWwnLCBidWlsZF9kaXIgLyAnZ3JhZGxldyddCiAgICAgICAgICBtaXNzaW5nID0gW3N0cihwLnJlbGF0aXZlX3RvKHByb2plY3QpKSBmb3IgcCBpbiByZXF1aXJlZCBpZiBub3QgcC5leGlzdHMoKV0KICAgICAgICAgIGlmIG1pc3Npbmc6CiAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnYW5kcm9pZCB0ZW1wbGF0ZSBtaXNzaW5nIHJlcXVpcmVkIGZpbGVzOiAnICsgJywnLmpvaW4obWlzc2luZykpCiAgICAgICAgICBQWQoKICAgICAgLSBuYW1lOiBHZW5lcmF0ZSB0ZXN0IHNpZ25pbmcga2V5c3RvcmUgYW5kIGNvbmZpZ3VyZSBwcmVzZXQKICAgICAgICBzaGVsbDogYmFzaAogICAgICAgIGVudjoKICAgICAgICAgIEtFWVNUT1JFX1BBVEg6ICR7eyBydW5uZXIudGVtcCB9fS9lY2xpcHNlLWFscGhhMS10ZXN0LmprcwogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIGtleXRvb2wgLWdlbmtleXBhaXIgLXYgXAogICAgICAgICAgICAta2V5c3RvcmUgIiRLRVlTVE9SRV9QQVRIIiBcCiAgICAgICAgICAgIC1hbGlhcyBlY2xpcHNlX2FscGhhMSBcCiAgICAgICAgICAgIC1rZXlhbGcgUlNBIC1rZXlzaXplIDIwNDggLXZhbGlkaXR5IDEwMDAwIFwKICAgICAgICAgICAgLXN0b3JlcGFzcyBlY2xpcHNlMTIzIC1rZXlwYXNzIGVjbGlwc2UxMjMgXAogICAgICAgICAgICAtZG5hbWUgIkNOPVByb2plY3QgRWNsaXBzZSBBbHBoYSwgT1U9QWxwaGEsIE89UHJvamVjdCBFY2xpcHNlLCBMPU5ldyBWZXJpZGlhLCBTVD1OQSwgQz1VUyIgPi9kZXYvbnVsbAogICAgICAgICAgS0VZU1RPUkVfUEFUSD0iJEtFWVNUT1JFX1BBVEgiIHB5dGhvbjMgLSA8PCdQWScKICAgICAgICAgIGltcG9ydCBvcwogICAgICAgICAgZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgogICAgICAgICAgcHJlc2V0ID0gUGF0aCgiZXhwb3J0X3ByZXNldHMuY2ZnIikKICAgICAgICAgIHRleHQgPSBwcmVzZXQucmVhZF90ZXh0KCkKICAgICAgICAgIGlmICJwYWNrYWdlL3NpZ25lZD1mYWxzZSIgbm90IGluIHRleHQ6CiAgICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgicGFja2FnZS9zaWduZWQ9ZmFsc2Ugbm90IGZvdW5kIikKICAgICAgICAgIHRleHQgPSB0ZXh0LnJlcGxhY2UoInBhY2thZ2Uvc2lnbmVkPWZhbHNlIiwgInBhY2thZ2Uvc2lnbmVkPXRydWUiLCAxKQoKICAgICAgICAgIG1hcmtlciA9ICJcbltwcmVzZXQuMV1cbiIKICAgICAgICAgIGlmIG1hcmtlciBub3QgaW4gdGV4dDoKICAgICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCJpT1MgcHJlc2V0IG1hcmtlciBub3QgZm91bmQiKQogICAgICAgICAga2V5c3RvcmUgPSBvcy5lbnZpcm9uWyJLRVlTVE9SRV9QQVRIIl0ucmVwbGFjZSgiXFwiLCAiLyIpCiAgICAgICAgICBzaWduaW5nID0gKAogICAgICAgICAgICAgICdcbmtleXN0b3JlL3JlbGVhc2U9IiVzIlxuJyAlIGtleXN0b3JlCiAgICAgICAgICAgICAgKyAna2V5c3RvcmUvcmVsZWFzZV91c2VyPSJlY2xpcHNlX2FscGhhMSJcbicKICAgICAgICAgICAgICArICdrZXlzdG9yZS9yZWxlYXNlX3Bhc3N3b3JkPSJlY2xpcHNlMTIzIlxuJwogICAgICAgICAgKQogICAgICAgICAgdGV4dCA9IHRleHQucmVwbGFjZShtYXJrZXIsIHNpZ25pbmcgKyBtYXJrZXIsIDEpCiAgICAgICAgICBwcmVzZXQud3JpdGVfdGV4dCh0ZXh0KQogICAgICAgICAgUFkKCiAgICAgIC0gbmFtZTogRXhwb3J0IEFQSwogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgbWtkaXIgLXAgYnVpbGRzL2FuZHJvaWQKICAgICAgICAgIGdvZG90IC0taGVhZGxlc3MgLS1wYXRoIC4gLS1leHBvcnQtcmVsZWFzZSAiQW5kcm9pZCAtIEFscGhhIDEuMCIgIiQocHdkKS9idWlsZHMvYW5kcm9pZC9wcm9qZWN0X2VjbGlwc2VfYWxwaGExLmFwayIKICAgICAgICAgIGxzIC1saCBidWlsZHMvYW5kcm9pZC8KCiAgICAgIC0gbmFtZTogVmVyaWZ5IEFQSyBhc3NldCBzaXplCiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBBUEs9ImJ1aWxkcy9hbmRyb2lkL3Byb2plY3RfZWNsaXBzZV9hbHBoYTEuYXBrIgogICAgICAgICAgU0laRT0kKHN0YXQgLWMlcyAiJEFQSyIpCiAgICAgICAgICBlY2hvICJBUEsgc2l6ZTogJFNJWkUgYnl0ZXMiCiAgICAgICAgICB0ZXN0ICIkU0laRSIgLWd0IDUyNDI4ODAwMAoKICAgICAgLSBuYW1lOiBVcGxvYWQgQVBLCiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogYW5kcm9pZC1hcGsKICAgICAgICAgIHBhdGg6IGJ1aWxkcy9hbmRyb2lkL3Byb2plY3RfZWNsaXBzZV9hbHBoYTEuYXBrCiAgICAgICAgICBpZi1uby1maWxlcy1mb3VuZDogZXJyb3IKCiAgaW9zOgogICAgbmFtZTogRXhwb3J0IHVuc2lnbmVkIGlPUyBJUEEKICAgIGlmOiAke3sgaW5wdXRzLm9ubHlfYW5kcm9pZCAhPSAndHJ1ZScgfX0KICAgIHJ1bnMtb246IG1hY29zLTE1LWludGVsCiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVja291dAogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjUKCiAgICAgIC0gbmFtZTogR2VuZXJhdGUgd2lyZWQgYXNzZXQgYmFua3MKICAgICAgICBzaGVsbDogYmFzaAogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIHB5dGhvbjMgdG9vbHMvZ2VuZXJhdGVfYXNzZXRfYmFua3MucHkKICAgICAgICAgIHB5dGhvbjMgdG9vbHMvZ2VuZXJhdGVfYXNzZXRfYmFua3MucHkgLS12ZXJpZnkKCiAgICAgIC0gbmFtZTogSW5zdGFsbCBHb2RvdCA0LjMgYW5kIHRlbXBsYXRlcwogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgY3VybCAtZkwgLS1yZXRyeSAzIC1vIGdvZG90X21hY29zLnppcCAiaHR0cHM6Ly9naXRodWIuY29tL2dvZG90ZW5naW5lL2dvZG90L3JlbGVhc2VzL2Rvd25sb2FkLyR7R09ET1RfVkVSU0lPTn0vR29kb3RfdjQuMy1zdGFibGVfbWFjb3MudW5pdmVyc2FsLnppcCIKICAgICAgICAgIHVuemlwIC1xIGdvZG90X21hY29zLnppcAogICAgICAgICAgY2htb2QgK3ggIkdvZG90LmFwcC9Db250ZW50cy9NYWNPUy9Hb2RvdCIKICAgICAgICAgIEdPRE9UPSIkKHB3ZCkvR29kb3QuYXBwL0NvbnRlbnRzL01hY09TL0dvZG90IgogICAgICAgICAgZWNobyAiR09ET1Q9JEdPRE9UIiA+PiAiJEdJVEhVQl9FTlYiCiAgICAgICAgICBjdXJsIC1mTCAtLXJldHJ5IDMgLW8gZ29kb3RfdGVtcGxhdGVzLnRweiAiaHR0cHM6Ly9naXRodWIuY29tL2dvZG90ZW5naW5lL2dvZG90L3JlbGVhc2VzL2Rvd25sb2FkLyR7R09ET1RfVkVSU0lPTn0vR29kb3RfdjQuMy1zdGFibGVfZXhwb3J0X3RlbXBsYXRlcy50cHoiCiAgICAgICAgICBJT1NfVEVNUExBVEVTPSIkSE9NRS9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvR29kb3QvZXhwb3J0X3RlbXBsYXRlcy8ke1RFTVBMQVRFU19WRVJTSU9OfSIKICAgICAgICAgIG1rZGlyIC1wIC90bXAvZ29kb3RfdGVtcGxhdGVzICIkSU9TX1RFTVBMQVRFUyIKICAgICAgICAgIHVuemlwIC1xIGdvZG90X3RlbXBsYXRlcy50cHogLWQgL3RtcC9nb2RvdF90ZW1wbGF0ZXMKICAgICAgICAgIGNwIC1yIC90bXAvZ29kb3RfdGVtcGxhdGVzL3RlbXBsYXRlcy8uICIkSU9TX1RFTVBMQVRFUy8iCiAgICAgICAgICAiJEdPRE9UIiAtLXZlcnNpb24KCiAgICAgIC0gbmFtZTogUHJlcGFyZSB1bnNpZ25lZCBpT1MgZXhwb3J0IHByZXNldAogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgcHl0aG9uMyAtIDw8J1BZJwogICAgICAgICAgZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCiAgICAgICAgICBwcmVzZXQgPSBQYXRoKCdleHBvcnRfcHJlc2V0cy5jZmcnKQogICAgICAgICAgdGV4dCA9IHByZXNldC5yZWFkX3RleHQoKQogICAgICAgICAgbWFya2VyID0gJ1xuW3ByZXNldC4xXVxuJwogICAgICAgICAgaWYgbWFya2VyIG5vdCBpbiB0ZXh0OgogICAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoJ2lPUyBwcmVzZXQgbWFya2VyIG5vdCBmb3VuZCcpCiAgICAgICAgICAjIEdvZG90IDQuMyByZXF1aXJlcyBhIG5vbi1lbXB0eSB0ZWFtIGlkIGZvciBpT1MgZXhwb3J0IHZhbGlkYXRpb24uCiAgICAgICAgICB0ZXh0ID0gdGV4dC5yZXBsYWNlKCdhcHBsaWNhdGlvbi9hcHBfc3RvcmVfdGVhbV9pZD0iIicsICdhcHBsaWNhdGlvbi9hcHBfc3RvcmVfdGVhbV9pZD0iQUJDREUxMjM0NSInLCAxKQogICAgICAgICAgIyBFeHBvcnQgWGNvZGUgcHJvamVjdCBvbmx5OyB3ZSBwYWNrYWdlIGFuIHVuc2lnbmVkIElQQSBvdXJzZWx2ZXMgZm9yIFNpZGVsb2FkbHkuCiAgICAgICAgICB0ZXh0ID0gdGV4dC5yZXBsYWNlKCdhcHBsaWNhdGlvbi9leHBvcnRfcHJvamVjdF9vbmx5PWZhbHNlJywgJ2FwcGxpY2F0aW9uL2V4cG9ydF9wcm9qZWN0X29ubHk9dHJ1ZScsIDEpCiAgICAgICAgICBwcmVzZXQud3JpdGVfdGV4dCh0ZXh0KQogICAgICAgICAgUFkKCiAgICAgIC0gbmFtZTogRXhwb3J0IGlPUyBYY29kZSBwcm9qZWN0CiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBta2RpciAtcCBidWlsZHMvaW9zCiAgICAgICAgICAiJEdPRE9UIiAtLWhlYWRsZXNzIC0tcGF0aCAuIC0tZXhwb3J0LXJlbGVhc2UgImlPUyAtIEFscGhhIDEuMCIgIiQocHdkKS9idWlsZHMvaW9zL1Byb2plY3RFY2xpcHNlQWxwaGExLmlwYSIKICAgICAgICAgIGxzIC1sYSBidWlsZHMvaW9zLwoKICAgICAgLSBuYW1lOiBCdWlsZCB1bnNpZ25lZCBJUEEKICAgICAgICBzaGVsbDogYmFzaAogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIFBST0pfRElSPSJidWlsZHMvaW9zIgogICAgICAgICAgIyBHb2RvdCBleHBvcnRfcHJvamVjdF9vbmx5IHdyaXRlcyB0aGUgWGNvZGUgcHJvamVjdCBuZXh0IHRvIHRoZSBleHBvcnQgcGF0aC4KICAgICAgICAgIFhDT0RFUFJPSj0kKGZpbmQgIiRQUk9KX0RJUiIgLW1heGRlcHRoIDIgLW5hbWUgJyoueGNvZGVwcm9qJyB8IGhlYWQgLW4gMSkKICAgICAgICAgIGlmIFsgLXogIiRYQ09ERVBST0oiIF07IHRoZW4KICAgICAgICAgICAgZWNobyAiTm8gLnhjb2RlcHJvaiBmb3VuZCBpbiAkUFJPSl9ESVIiID4mMgogICAgICAgICAgICBmaW5kICIkUFJPSl9ESVIiIC1tYXhkZXB0aCAzIC10eXBlIGYgLXByaW50ID4mMgogICAgICAgICAgICBleGl0IDEKICAgICAgICAgIGZpCiAgICAgICAgICBlY2hvICJVc2luZyBwcm9qZWN0OiAkWENPREVQUk9KIgogICAgICAgICAgU0NIRU1FPSQoYmFzZW5hbWUgIiRYQ09ERVBST0oiIC54Y29kZXByb2opCiAgICAgICAgICB4Y29kZWJ1aWxkIFwKICAgICAgICAgICAgLXByb2plY3QgIiRYQ09ERVBST0oiIFwKICAgICAgICAgICAgLXNjaGVtZSAiJFNDSEVNRSIgXAogICAgICAgICAgICAtY29uZmlndXJhdGlvbiBSZWxlYXNlIFwKICAgICAgICAgICAgLWRlc3RpbmF0aW9uICJnZW5lcmljL3BsYXRmb3JtPWlPUyIgXAogICAgICAgICAgICAtZGVyaXZlZERhdGFQYXRoICIkUFJPSl9ESVIvRGVyaXZlZERhdGEiIFwKICAgICAgICAgICAgQ09ERV9TSUdOSU5HX0FMTE9XRUQ9Tk8gXAogICAgICAgICAgICBDT0RFX1NJR05JTkdfUkVRVUlSRUQ9Tk8gXAogICAgICAgICAgICBDT0RFX1NJR05fSURFTlRJVFk9IiIgXAogICAgICAgICAgICBDT0RFX1NJR05fRU5USVRMRU1FTlRTPSIiIFwKICAgICAgICAgICAgUFJPVklTSU9OSU5HX1BST0ZJTEVfU1BFQ0lGSUVSPSIiIFwKICAgICAgICAgICAgREVWRUxPUE1FTlRfVEVBTT0iIiBcCiAgICAgICAgICAgIGJ1aWxkCiAgICAgICAgICBBUFBfUEFUSD0kKGZpbmQgIiRQUk9KX0RJUi9EZXJpdmVkRGF0YS9CdWlsZC9Qcm9kdWN0cy9SZWxlYXNlLWlwaG9uZW9zIiAtbWF4ZGVwdGggMiAtbmFtZSAnKi5hcHAnIHwgaGVhZCAtbiAxKQogICAgICAgICAgaWYgWyAteiAiJEFQUF9QQVRIIiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIk5vIC5hcHAgZm91bmQgYWZ0ZXIgeGNvZGVidWlsZCIgPiYyCiAgICAgICAgICAgIGZpbmQgIiRQUk9KX0RJUi9EZXJpdmVkRGF0YS9CdWlsZC9Qcm9kdWN0cyIgLW1heGRlcHRoIDQgLXR5cGUgZCAtcHJpbnQgPiYyIHx8IHRydWUKICAgICAgICAgICAgZXhpdCAxCiAgICAgICAgICBmaQogICAgICAgICAgZWNobyAiUGFja2FnaW5nIGFwcDogJEFQUF9QQVRIIgogICAgICAgICAgcm0gLXJmICIkUFJPSl9ESVIvUGF5bG9hZCIKICAgICAgICAgIG1rZGlyIC1wICIkUFJPSl9ESVIvUGF5bG9hZCIKICAgICAgICAgIGNwIC1SICIkQVBQX1BBVEgiICIkUFJPSl9ESVIvUGF5bG9hZC8iCiAgICAgICAgICAoY2QgIiRQUk9KX0RJUiIgJiYgemlwIC1xcnkgUHJvamVjdEVjbGlwc2VBbHBoYTEuaXBhIFBheWxvYWQpCiAgICAgICAgICBscyAtbGggIiRQUk9KX0RJUi9Qcm9qZWN0RWNsaXBzZUFscGhhMS5pcGEiCgogICAgICAtIG5hbWU6IFZlcmlmeSBJUEEgYXNzZXQgc2l6ZQogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgSVBBPSJidWlsZHMvaW9zL1Byb2plY3RFY2xpcHNlQWxwaGExLmlwYSIKICAgICAgICAgIFNJWkU9JChzdGF0IC1mJXogIiRJUEEiKQogICAgICAgICAgZWNobyAiSVBBIHNpemU6ICRTSVpFIGJ5dGVzIgogICAgICAgICAgdGVzdCAiJFNJWkUiIC1ndCA1MjQyODgwMDAKCiAgICAgIC0gbmFtZTogVXBsb2FkIElQQQogICAgICAgIHVzZXM6IGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IGlvcy1pcGEKICAgICAgICAgIHBhdGg6IGJ1aWxkcy9pb3MvUHJvamVjdEVjbGlwc2VBbHBoYTEuaXBhCiAgICAgICAgICBpZi1uby1maWxlcy1mb3VuZDogZXJyb3IKCiAgcmVsZWFzZS1pb3M6CiAgICBuYW1lOiBQdWJsaXNoIElQQS1maXJzdCByZWxlYXNlCiAgICBuZWVkczogW2lvc10KICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NQoKICAgICAgLSBuYW1lOiBEb3dubG9hZCBJUEEgYXJ0aWZhY3QKICAgICAgICB1c2VzOiBhY3Rpb25zL2Rvd25sb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IGlvcy1pcGEKICAgICAgICAgIHBhdGg6IGRpc3QKCiAgICAgIC0gbmFtZTogUHVibGlzaCBJUEEtb25seSByZWxlYXNlIGZpcnN0CiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBlbnY6CiAgICAgICAgICBHSF9UT0tFTjogJHt7IHNlY3JldHMuR0lUSFVCX1RPS0VOIH19CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgbHMgLWxoIGRpc3QKICAgICAgICAgIGlmIGdoIHJlbGVhc2UgdmlldyBhbHBoYS0xLjAgPi9kZXYvbnVsbCAyPiYxOyB0aGVuCiAgICAgICAgICAgIGdoIHJlbGVhc2UgdXBsb2FkIGFscGhhLTEuMCBkaXN0L1Byb2plY3RFY2xpcHNlQWxwaGExLmlwYSAtLWNsb2JiZXIKICAgICAgICAgIGVsc2UKICAgICAgICAgICAgZ2ggcmVsZWFzZSBjcmVhdGUgYWxwaGEtMS4wIGRpc3QvUHJvamVjdEVjbGlwc2VBbHBoYTEuaXBhIFwKICAgICAgICAgICAgICAtLXRpdGxlICJBbHBoYSAxLjAiIFwKICAgICAgICAgICAgICAtLW5vdGVzLWZpbGUgZG9jcy9SRUxFQVNFX05PVEVTX0FMUEhBMS5tZAogICAgICAgICAgZmkKCiAgcmVsZWFzZS1hbmRyb2lkOgogICAgbmFtZTogQWRkIEFQSyB0byByZWxlYXNlCiAgICBpZjogJHt7IGlucHV0cy5vbmx5X2lvcyAhPSAndHJ1ZScgfX0KICAgIG5lZWRzOiBbYW5kcm9pZF0KICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NQoKICAgICAgLSBuYW1lOiBEb3dubG9hZCBBUEsgYXJ0aWZhY3QKICAgICAgICB1c2VzOiBhY3Rpb25zL2Rvd25sb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IGFuZHJvaWQtYXBrCiAgICAgICAgICBwYXRoOiBkaXN0CgogICAgICAtIG5hbWU6IFB1Ymxpc2ggQVBLIHRvIHJlbGVhc2UKICAgICAgICBzaGVsbDogYmFzaAogICAgICAgIGVudjoKICAgICAgICAgIEdIX1RPS0VOOiAke3sgc2VjcmV0cy5HSVRIVUJfVE9LRU4gfX0KICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBscyAtbGggZGlzdAogICAgICAgICAgaWYgZ2ggcmVsZWFzZSB2aWV3IGFscGhhLTEuMCA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgICAgICAgICAgZ2ggcmVsZWFzZSB1cGxvYWQgYWxwaGEtMS4wIGRpc3QvcHJvamVjdF9lY2xpcHNlX2FscGhhMS5hcGsgLS1jbG9iYmVyCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIGdoIHJlbGVhc2UgY3JlYXRlIGFscGhhLTEuMCBkaXN0L3Byb2plY3RfZWNsaXBzZV9hbHBoYTEuYXBrIFwKICAgICAgICAgICAgICAtLXRpdGxlICJBbHBoYSAxLjAiIFwKICAgICAgICAgICAgICAtLW5vdGVzLWZpbGUgZG9jcy9SRUxFQVNFX05PVEVTX0FMUEhBMS5tZAogICAgICAgICAgZmkK
+name: Build Alpha 1.0 binaries
+
+on:
+  workflow_dispatch:
+    inputs:
+      only_ios:
+        description: "Build and publish only the unsigned IPA"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      only_android:
+        description: "Build and publish only the Android APK"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+  push:
+    tags:
+      - "alpha-*"
+
+permissions:
+  contents: write
+
+env:
+  GODOT_VERSION: "4.3-stable"
+  TEMPLATES_VERSION: "4.3.stable"
+
+jobs:
+  android:
+    name: Export Android APK
+    if: ${{ inputs.only_ios != 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Generate wired asset banks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/generate_asset_banks.py
+          python3 tools/generate_asset_banks.py --verify
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install Godot 4.3
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_linux.x86_64.zip"
+          unzip -q godot.zip
+          chmod +x Godot_v4.3-stable_linux.x86_64
+          sudo install -m 755 Godot_v4.3-stable_linux.x86_64 /usr/local/bin/godot
+          godot --version
+
+      - name: Install export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o godot_templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_export_templates.tpz"
+          mkdir -p /tmp/godot_templates "$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}"
+          unzip -q godot_templates.tpz -d /tmp/godot_templates
+          cp -r /tmp/godot_templates/templates/. "$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}/"
+
+      - name: Install Android SDK packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | head -n 1)"
+          echo "sdkmanager=$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" --install "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+
+      - name: Import project and build class cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot --headless --path . --import
+
+      - name: Install Android build template
+        shell: bash
+        run: |
+          set -euo pipefail
+          TEMPLATE_ZIP="$HOME/.local/share/godot/export_templates/${TEMPLATES_VERSION}/android_source.zip"
+          if [ ! -f "$TEMPLATE_ZIP" ]; then
+            echo "android_source.zip not found at $TEMPLATE_ZIP" >&2
+            find "$HOME/.local/share/godot/export_templates" -maxdepth 3 -type f | sort >&2 || true
+            exit 1
+          fi
+          python3 - <<'PY'
+          import os, pathlib, shutil, zipfile
+          version = os.environ['TEMPLATES_VERSION']
+          tpl = pathlib.Path(os.environ['HOME']) / '.local/share/godot/export_templates' / version / 'android_source.zip'
+          project = pathlib.Path('.').resolve()
+          android_dir = project / 'android'
+          build_dir = android_dir / 'build'
+          tmp = pathlib.Path('/tmp/android_source_extract')
+          if tmp.exists():
+              shutil.rmtree(tmp)
+          tmp.mkdir(parents=True)
+          with zipfile.ZipFile(tpl) as z:
+              names = z.namelist()
+              print('zip entries:', len(names))
+              print('sample:', names[:12])
+              z.extractall(tmp)
+
+          # Godot 4.3 expects:
+          #   res://android/.build_version
+          #   res://android/build/  (gradle project: build.gradle, src/, libs/, etc.)
+          # The android_source.zip root is the gradle project itself.
+          source_root = tmp
+          # If zip wrapped in a single top-level dir, unwrap it.
+          root_items = [p for p in tmp.iterdir() if p.name != '__MACOSX']
+          if len(root_items) == 1 and root_items[0].is_dir():
+              candidate = root_items[0]
+              if (candidate / 'build.gradle').exists() or (candidate / 'AndroidManifest.xml').exists():
+                  source_root = candidate
+
+          if not ((source_root / 'build.gradle').exists() or (source_root / 'AndroidManifest.xml').exists()):
+              for p in sorted(tmp.rglob('*'))[:120]:
+                  print('EXTRACTED:', p.relative_to(tmp))
+              raise SystemExit('Could not locate android gradle template root in zip')
+
+          if android_dir.exists():
+              shutil.rmtree(android_dir)
+          build_dir.mkdir(parents=True, exist_ok=True)
+          # Copy template contents into android/build (the gradle project).
+          for item in source_root.iterdir():
+              target = build_dir / item.name
+              if item.is_dir():
+                  shutil.copytree(item, target)
+              else:
+                  shutil.copy2(item, target)
+
+          (android_dir / '.build_version').write_text(version + '\n')
+          # Ensure gradle wrapper is executable on Linux runners.
+          for name in ('gradlew', 'gradlew.bat'):
+              p = build_dir / name
+              if p.exists():
+                  p.chmod(p.stat().st_mode | 0o755)
+          print('installed android template into', build_dir)
+          print('android top:', sorted([p.name for p in android_dir.iterdir()]))
+          print('android/build top:', sorted([p.name for p in build_dir.iterdir()])[:30])
+          required = [android_dir / '.build_version', build_dir / 'build.gradle', build_dir / 'AndroidManifest.xml', build_dir / 'gradlew']
+          missing = [str(p.relative_to(project)) for p in required if not p.exists()]
+          if missing:
+              raise SystemExit('android template missing required files: ' + ','.join(missing))
+          PY
+
+      - name: Generate test signing keystore and configure preset
+        shell: bash
+        env:
+          KEYSTORE_PATH: ${{ runner.temp }}/eclipse-alpha1-test.jks
+        run: |
+          set -euo pipefail
+          keytool -genkeypair -v \
+            -keystore "$KEYSTORE_PATH" \
+            -alias eclipse_alpha1 \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass eclipse123 -keypass eclipse123 \
+            -dname "CN=Project Eclipse Alpha, OU=Alpha, O=Project Eclipse, L=New Veridia, ST=NA, C=US" >/dev/null
+          KEYSTORE_PATH="$KEYSTORE_PATH" python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          preset = Path("export_presets.cfg")
+          text = preset.read_text()
+          if "package/signed=false" not in text:
+              raise SystemExit("package/signed=false not found")
+          text = text.replace("package/signed=false", "package/signed=true", 1)
+
+          marker = "\n[preset.1]\n"
+          if marker not in text:
+              raise SystemExit("iOS preset marker not found")
+          keystore = os.environ["KEYSTORE_PATH"].replace("\\", "/")
+          signing = (
+              '\nkeystore/release="%s"\n' % keystore
+              + 'keystore/release_user="eclipse_alpha1"\n'
+              + 'keystore/release_password="eclipse123"\n'
+          )
+          text = text.replace(marker, signing + marker, 1)
+          preset.write_text(text)
+          PY
+
+      - name: Export APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p builds/android
+          godot --headless --path . --export-release "Android - Alpha 1.0" "$(pwd)/builds/android/project_eclipse_alpha1.apk"
+          ls -lh builds/android/
+
+      - name: Verify APK asset size
+        shell: bash
+        run: |
+          set -euo pipefail
+          APK="builds/android/project_eclipse_alpha1.apk"
+          SIZE=$(stat -c%s "$APK")
+          echo "APK size: $SIZE bytes"
+          test "$SIZE" -gt 524288000
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-apk
+          path: builds/android/project_eclipse_alpha1.apk
+          if-no-files-found: error
+
+  ios:
+    name: Export unsigned iOS IPA
+    if: ${{ inputs.only_android != 'true' }}
+    runs-on: macos-15-intel
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Generate wired asset banks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/generate_asset_banks.py
+          python3 tools/generate_asset_banks.py --verify
+
+      - name: Install Godot 4.3 and templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o godot_macos.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_macos.universal.zip"
+          unzip -q godot_macos.zip
+          chmod +x "Godot.app/Contents/MacOS/Godot"
+          GODOT="$(pwd)/Godot.app/Contents/MacOS/Godot"
+          echo "GODOT=$GODOT" >> "$GITHUB_ENV"
+          curl -fL --retry 3 -o godot_templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v4.3-stable_export_templates.tpz"
+          IOS_TEMPLATES="$HOME/Library/Application Support/Godot/export_templates/${TEMPLATES_VERSION}"
+          mkdir -p /tmp/godot_templates "$IOS_TEMPLATES"
+          unzip -q godot_templates.tpz -d /tmp/godot_templates
+          cp -r /tmp/godot_templates/templates/. "$IOS_TEMPLATES/"
+          "$GODOT" --version
+
+      - name: Prepare unsigned iOS export preset
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          preset = Path('export_presets.cfg')
+          text = preset.read_text()
+          marker = '\n[preset.1]\n'
+          if marker not in text:
+              raise SystemExit('iOS preset marker not found')
+          # Godot 4.3 requires a non-empty team id for iOS export validation.
+          text = text.replace('application/app_store_team_id=""', 'application/app_store_team_id="ABCDE12345"', 1)
+          # Export Xcode project only; we package an unsigned IPA ourselves for Sideloadly.
+          text = text.replace('application/export_project_only=false', 'application/export_project_only=true', 1)
+          preset.write_text(text)
+          PY
+
+      - name: Export iOS Xcode project
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p builds/ios
+          "$GODOT" --headless --path . --export-release "iOS - Alpha 1.0" "$(pwd)/builds/ios/ProjectEclipseAlpha1.ipa"
+          ls -la builds/ios/
+
+      - name: Build unsigned IPA
+        shell: bash
+        run: |
+          set -euo pipefail
+          PROJ_DIR="builds/ios"
+          # Godot export_project_only writes the Xcode project next to the export path.
+          XCODEPROJ=$(find "$PROJ_DIR" -maxdepth 2 -name '*.xcodeproj' | head -n 1)
+          if [ -z "$XCODEPROJ" ]; then
+            echo "No .xcodeproj found in $PROJ_DIR" >&2
+            find "$PROJ_DIR" -maxdepth 3 -type f -print >&2
+            exit 1
+          fi
+          echo "Using project: $XCODEPROJ"
+          SCHEME=$(basename "$XCODEPROJ" .xcodeproj)
+          xcodebuild \
+            -project "$XCODEPROJ" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath "$PROJ_DIR/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            DEVELOPMENT_TEAM="" \
+            build
+          APP_PATH=$(find "$PROJ_DIR/DerivedData/Build/Products/Release-iphoneos" -maxdepth 2 -name '*.app' | head -n 1)
+          if [ -z "$APP_PATH" ]; then
+            echo "No .app found after xcodebuild" >&2
+            find "$PROJ_DIR/DerivedData/Build/Products" -maxdepth 4 -type d -print >&2 || true
+            exit 1
+          fi
+          echo "Packaging app: $APP_PATH"
+          rm -rf "$PROJ_DIR/Payload"
+          mkdir -p "$PROJ_DIR/Payload"
+          cp -R "$APP_PATH" "$PROJ_DIR/Payload/"
+          (cd "$PROJ_DIR" && zip -qry ProjectEclipseAlpha1.ipa Payload)
+          ls -lh "$PROJ_DIR/ProjectEclipseAlpha1.ipa"
+
+      - name: Verify IPA asset size
+        shell: bash
+        run: |
+          set -euo pipefail
+          IPA="builds/ios/ProjectEclipseAlpha1.ipa"
+          SIZE=$(stat -f%z "$IPA")
+          echo "IPA size: $SIZE bytes"
+          test "$SIZE" -gt 524288000
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-ipa
+          path: builds/ios/ProjectEclipseAlpha1.ipa
+          if-no-files-found: error
+
+  release-ios:
+    name: Publish IPA-first release
+    needs: [ios]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Download IPA artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ios-ipa
+          path: dist
+
+      - name: Publish IPA-only release first
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          ls -lh dist
+          if gh release view alpha-1.0 >/dev/null 2>&1; then
+            gh release upload alpha-1.0 dist/ProjectEclipseAlpha1.ipa --clobber
+          else
+            gh release create alpha-1.0 dist/ProjectEclipseAlpha1.ipa \
+              --title "Alpha 1.0" \
+              --notes-file docs/RELEASE_NOTES_ALPHA1.md
+          fi
+
+  release-android:
+    name: Add APK to release
+    if: ${{ inputs.only_ios != 'true' }}
+    needs: [android]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Download APK artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: android-apk
+          path: dist
+
+      - name: Publish APK to release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          ls -lh dist
+          if gh release view alpha-1.0 >/dev/null 2>&1; then
+            gh release upload alpha-1.0 dist/project_eclipse_alpha1.apk --clobber
+          else
+            gh release create alpha-1.0 dist/project_eclipse_alpha1.apk \
+              --title "Alpha 1.0" \
+              --notes-file docs/RELEASE_NOTES_ALPHA1.md
+          fi

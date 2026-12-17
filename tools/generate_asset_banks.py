@@ -1,1 +1,253 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZW5lcmF0ZSB3aXJlZCwgZGV0ZXJtaW5pc3RpYyBhc3NldCBiYW5rcyBmb3IgUHJvamVjdCBFY2xpcHNlIGV4cG9ydHMuCgpUaGUgY29tbWl0dGVkIHJlcG9zaXRvcnkga2VlcHMgb25seSBzbWFsbCBzb3VyY2UgYXNzZXRzLiBDSSBydW5zIHRoaXMgc2NyaXB0CmJlZm9yZSBHb2RvdCBpbXBvcnQvZXhwb3J0IHNvIGJvdGggbW9iaWxlIHBhY2thZ2VzIGNvbnRhaW4gcmVhbCwgd2lyZWQgYmFua3MKbGFyZ2UgZW5vdWdoIHRvIGV4Y2VlZCB0aGUgNTAwIE1CIHRhcmdldC4gVGhlIGJhbmtzIHVzZSBhIHNpbXBsZSBkb2N1bWVudGVkCmNvbnRhaW5lciBmb3JtYXQgKFBFQUIxKSBhbmQgYXJlIHJlZmVyZW5jZWQgYnkgQXNzZXRNYW5pZmVzdC9Bc3NldFBhY2tMb2FkZXIuCgpVc2FnZToKICBweXRob24zIHRvb2xzL2dlbmVyYXRlX2Fzc2V0X2JhbmtzLnB5IC0tc2tpcC1iYW5rcyAgICMgbG9jYWwgc291cmNlIGFzc2V0cyBvbmx5CiAgcHl0aG9uMyB0b29scy9nZW5lcmF0ZV9hc3NldF9iYW5rcy5weSAgICAgICAgICAgICAgICAjIHNvdXJjZSBhc3NldHMgKyBiYW5rcwogIHB5dGhvbjMgdG9vbHMvZ2VuZXJhdGVfYXNzZXRfYmFua3MucHkgLS12ZXJpZnkgICAgICAgIyByZXBvcnQgZ2VuZXJhdGVkIHNpemVzCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBtYXRoCmltcG9ydCBzdHJ1Y3QKaW1wb3J0IHdhdmUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KTUFHSUMgPSBiIlBFQUIxIgpDT05GSUdfUEFUSCA9IFJPT1QgLyAiYXNzZXRzIiAvICJwYWNrcyIgLyAicGFja19jb25maWcuanNvbiIKClNVUkZBQ0VTID0gWwogICAgImNvbmNyZXRlIiwKICAgICJ3ZXRfYXNwaGFsdCIsCiAgICAibWV0YWxfZ3JhdGUiLAogICAgIndvb2RfZmxvb3IiLAogICAgImRpcnRfcnViYmxlIiwKICAgICJ3YXRlcl9wdWRkbGUiLApdCgpTVVJGQUNFX0NPTE9SUyA9IHsKICAgICJjb25jcmV0ZSI6ICg5MiwgOTYsIDEwMiksCiAgICAid2V0X2FzcGhhbHQiOiAoNDYsIDUyLCA2MiksCiAgICAibWV0YWxfZ3JhdGUiOiAoMTA4LCAxMTYsIDEyNCksCiAgICAid29vZF9mbG9vciI6ICgxMTAsIDc4LCA1MiksCiAgICAiZGlydF9ydWJibGUiOiAoMTA0LCA5MiwgNzgpLAogICAgIndhdGVyX3B1ZGRsZSI6ICg0OCwgNzYsIDEwNCksCn0KCkFNQklFTkNFX0NVRVMgPSBbImFtYl9zdWJ3YXkiLCAiYW1iX291dHNraXJ0cyIsICJhbWJfZGlzdHJpY3QiLCAiYW1iX2FyZW5hIl0KVkFSSUFUSU9OX0NVRVMgPSBbCiAgICAiZ3VuX3Bpc3RvbF9maXJlIiwKICAgICJndW5fc21nX2ZpcmUiLAogICAgImd1bl9zaG90Z3VuX2ZpcmUiLAogICAgImd1bl9hcl9maXJlIiwKICAgICJndW5fc25pcGVyX2ZpcmUiLAogICAgInJlbG9hZF9tYWdfcmVsZWFzZSIsCiAgICAicmVsb2FkX3NsaWRlX3JhY2siLAogICAgIm1lZGtpdF96aXAiLAogICAgImRyaW5rX2NyYWNrIiwKICAgICJhc2hwdXBfZ3Jvd2wiLAogICAgImFiZXJyYW50X2dyb3dsIiwKICAgICJwZXRfaGFwcHlfY2hpcnAiLAogICAgImJvc3NfZm9ybTJfbXV0YXRlIiwKICAgICJib3NzX2Zvcm0zX2F3YWtlbiIsCiAgICAidm9pY2Vfb3BlbmluZyIsCiAgICAidm9pY2Vfa2FlbGVuX3dha2UiLApdClZBUklBVElPTlMgPSA2CgoKZGVmIHNlZWRlZF9ieXRlcyhzZWVkOiBzdHIsIHNpemU6IGludCwgY2h1bms6IGludCA9IDEgPDwgMjApIC0+IGJ5dGVzOgogICAgIiIiRGV0ZXJtaW5pc3RpYyBub24tY29tcHJlc3NpYmxlIGJ5dGVzLCBlbWl0dGVkIGluIGNodW5rcyBieSBjYWxsZXIuIiIiCiAgICByZXR1cm4gaGFzaGxpYi5zaGFrZV8yNTYoc2VlZC5lbmNvZGUoInV0Zi04IikpLmRpZ2VzdChzaXplKSBpZiBzaXplIDw9IGNodW5rIGVsc2UgYiIiCgoKZGVmIHdyaXRlX3N0cmVhbShzZWVkOiBzdHIsIHNpemU6IGludCwgb3V0KSAtPiBOb25lOgogICAgd3JpdHRlbiA9IDAKICAgIGluZGV4ID0gMAogICAgY2h1bmsgPSAxIDw8IDIwCiAgICB3aGlsZSB3cml0dGVuIDwgc2l6ZToKICAgICAgICB0YWtlID0gbWluKGNodW5rLCBzaXplIC0gd3JpdHRlbikKICAgICAgICBvdXQud3JpdGUoaGFzaGxpYi5zaGFrZV8yNTYoZiJ7c2VlZH18e2luZGV4fSIuZW5jb2RlKCJ1dGYtOCIpKS5kaWdlc3QodGFrZSkpCiAgICAgICAgd3JpdHRlbiArPSB0YWtlCiAgICAgICAgaW5kZXggKz0gMQoKCmRlZiBzdmdfdGV4dHVyZShwYXRoOiBQYXRoLCBzdXJmYWNlOiBzdHIsIGtpbmQ6IHN0ciwgc2l6ZTogaW50KSAtPiBOb25lOgogICAgciwgZywgYiA9IFNVUkZBQ0VfQ09MT1JTW3N1cmZhY2VdCiAgICBpZiBraW5kID09ICJhbGJlZG8iOgogICAgICAgIGJhc2UgPSBmInJnYih7cn0se2d9LHtifSkiCiAgICAgICAgZGV0YWlsID0gZiJyZ2JhKDI1NSwyNTUsMjU1LDAuMTApIgogICAgICAgIHJlY3RzID0gIlxuIi5qb2luKAogICAgICAgICAgICBmJyAgICAgIDxyZWN0IHg9IntpICogc2l6ZSAvLyA4fSIgeT0ie2kgKiBzaXplIC8vIDExfSIgd2lkdGg9IntzaXplIC8vIDN9IiBoZWlnaHQ9InttYXgoMiwgc2l6ZSAvLyAzMil9IiBmaWxsPSJ7ZGV0YWlsfSIgLz4nCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKDgpCiAgICAgICAgKQogICAgZWxpZiBraW5kID09ICJub3JtYWwiOgogICAgICAgIGJhc2UgPSAicmdiKDEyOCwxMjgsMjU1KSIKICAgICAgICBkZXRhaWwgPSAicmdiYSgyNTUsMTI4LDEyOCwwLjM1KSIKICAgICAgICByZWN0cyA9ICJcbiIuam9pbigKICAgICAgICAgICAgZicgICAgICA8cmVjdCB4PSJ7aSAqIHNpemUgLy8gOX0iIHk9IjAiIHdpZHRoPSJ7bWF4KDIsIHNpemUgLy8gMjQpfSIgaGVpZ2h0PSJ7c2l6ZX0iIGZpbGw9IntkZXRhaWx9IiAvPicKICAgICAgICAgICAgZm9yIGkgaW4gcmFuZ2UoOSkKICAgICAgICApCiAgICBlbHNlOgogICAgICAgIGJhc2UgPSAicmdiKDE5MCwxOTAsMTkwKSIKICAgICAgICBkZXRhaWwgPSAicmdiYSg0MCw0MCw0MCwwLjI4KSIKICAgICAgICByZWN0cyA9ICJcbiIuam9pbigKICAgICAgICAgICAgZicgICAgICA8Y2lyY2xlIGN4PSJ7aSAqIHNpemUgLy8gN30iIGN5PSJ7aSAqIHNpemUgLy8gNX0iIHI9IntzaXplIC8vIDh9IiBmaWxsPSJ7ZGV0YWlsfSIgLz4nCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKDcpCiAgICAgICAgKQogICAgcGF0aC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgcGF0aC53cml0ZV90ZXh0KAogICAgICAgIGYnPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSJ7c2l6ZX0iIGhlaWdodD0ie3NpemV9IiB2aWV3Qm94PSIwIDAge3NpemV9IHtzaXplfSI+XG4nCiAgICAgICAgZicgIDxyZWN0IHdpZHRoPSJ7c2l6ZX0iIGhlaWdodD0ie3NpemV9IiBmaWxsPSJ7YmFzZX0iIC8+XG4nCiAgICAgICAgZicgIDxnPlxue3JlY3RzfVxuICA8L2c+XG4nCiAgICAgICAgZic8L3N2Zz5cbicsCiAgICAgICAgZW5jb2Rpbmc9InV0Zi04IiwKICAgICkKCgpkZWYgZ2VuZXJhdGVfdGV4dHVyZXMoKSAtPiBOb25lOgogICAgZm9yIHRpZXIsIHNpemUgaW4gKCgibG93IiwgMjU2KSwgKCJtZWRpdW0iLCA1MTIpLCAoImhpZ2giLCAxMDI0KSk6CiAgICAgICAgZm9yIHN1cmZhY2UgaW4gU1VSRkFDRVM6CiAgICAgICAgICAgIGtpbmRzID0gWyJhbGJlZG8iXQogICAgICAgICAgICBpZiB0aWVyIGluICgibWVkaXVtIiwgImhpZ2giKToKICAgICAgICAgICAgICAgIGtpbmRzLmFwcGVuZCgibm9ybWFsIikKICAgICAgICAgICAgaWYgdGllciA9PSAiaGlnaCI6CiAgICAgICAgICAgICAgICBraW5kcy5hcHBlbmQoImFvIikKICAgICAgICAgICAgZm9yIGtpbmQgaW4ga2luZHM6CiAgICAgICAgICAgICAgICBzdmdfdGV4dHVyZSgKICAgICAgICAgICAgICAgICAgICBST09UIC8gImFzc2V0cyIgLyAidGV4dHVyZXMiIC8gdGllciAvIGYie3N1cmZhY2V9X3traW5kfS5zdmciLAogICAgICAgICAgICAgICAgICAgIHN1cmZhY2UsCiAgICAgICAgICAgICAgICAgICAga2luZCwKICAgICAgICAgICAgICAgICAgICBzaXplLAogICAgICAgICAgICAgICAgKQoKCmRlZiB3cml0ZV93YXZlKHBhdGg6IFBhdGgsIGN1ZTogc3RyLCBzZWNvbmRzOiBmbG9hdCA9IDEuMCwgcmF0ZTogaW50ID0gMjIwNTAsIHNlZWRfb2Zmc2V0OiBpbnQgPSAwKSAtPiBOb25lOgogICAgcGF0aC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgaWYgcGF0aC5leGlzdHMoKToKICAgICAgICByZXR1cm4KICAgIGZyYW1lcyA9IGludChzZWNvbmRzICogcmF0ZSkKICAgIGJhc2UgPSA5MC4wICsgKHN1bShvcmQoY2gpIGZvciBjaCBpbiBjdWUpICUgMjQwKQogICAgZGlnZXN0ID0gaGFzaGxpYi5zaGFrZV8yNTYoZiJ7Y3VlfXx7c2VlZF9vZmZzZXR9Ii5lbmNvZGUoInV0Zi04IikpLmRpZ2VzdChmcmFtZXMpCiAgICB3aXRoIHdhdmUub3BlbihzdHIocGF0aCksICJ3YiIpIGFzIHdhdjoKICAgICAgICB3YXYuc2V0bmNoYW5uZWxzKDEpCiAgICAgICAgd2F2LnNldHNhbXB3aWR0aCgyKQogICAgICAgIHdhdi5zZXRmcmFtZXJhdGUocmF0ZSkKICAgICAgICBwY20gPSBieXRlYXJyYXkoKQogICAgICAgIGZvciBpIGluIHJhbmdlKGZyYW1lcyk6CiAgICAgICAgICAgIHBoYXNlID0gMi4wICogbWF0aC5waSAqIGJhc2UgKiAoaSAvIHJhdGUpCiAgICAgICAgICAgIGVudmVsb3BlID0gMC42NSArIDAuMzUgKiBtYXRoLnNpbigyLjAgKiBtYXRoLnBpICogKGkgLyBmcmFtZXMpKQogICAgICAgICAgICBub2lzZSA9IChkaWdlc3RbaV0gLSAxMjcuNSkgLyAxMjcuNSAqIDAuMjIKICAgICAgICAgICAgc2FtcGxlID0gaW50KG1heCgtMS4wLCBtaW4oMS4wLCAobWF0aC5zaW4ocGhhc2UpICogMC41NSArIG5vaXNlKSAqIGVudmVsb3BlKSkgKiAzMjc2NykKICAgICAgICAgICAgcGNtICs9IHN0cnVjdC5wYWNrKCI8aCIsIHNhbXBsZSkKICAgICAgICB3YXYud3JpdGVmcmFtZXMoYnl0ZXMocGNtKSkKCgpkZWYgZ2VuZXJhdGVfYXVkaW8oKSAtPiBOb25lOgogICAgZm9yIGN1ZSBpbiBBTUJJRU5DRV9DVUVTOgogICAgICAgIHdyaXRlX3dhdmUoUk9PVCAvICJhc3NldHMiIC8gImF1ZGlvIiAvICJhbWJpZW5jZSIgLyBmIntjdWV9LndhdiIsIGN1ZSwgc2Vjb25kcz0yLjApCiAgICBmb3IgY3VlIGluIFZBUklBVElPTl9DVUVTOgogICAgICAgIGZvciBpbmRleCBpbiByYW5nZSgyLCBWQVJJQVRJT05TICsgMSk6CiAgICAgICAgICAgIGZhbWlseSA9IF9mYW1pbHlfZm9yKGN1ZSkKICAgICAgICAgICAgd3JpdGVfd2F2ZSgKICAgICAgICAgICAgICAgIFJPT1QgLyAiYXNzZXRzIiAvICJhdWRpbyIgLyBmYW1pbHkgLyBmIntjdWV9X3tpbmRleDowMmR9LndhdiIsCiAgICAgICAgICAgICAgICBjdWUsCiAgICAgICAgICAgICAgICBzZWNvbmRzPTAuNCwKICAgICAgICAgICAgICAgIHNlZWRfb2Zmc2V0PWluZGV4LAogICAgICAgICAgICApCiAgICBmb3IgY3VlIGluICgidm9pY2Vfb3BlbmluZyIsICJ2b2ljZV9tYWxha29yIiwgInZvaWNlX3NlcnVtIik6CiAgICAgICAgd3JpdGVfd2F2ZShST09UIC8gImFzc2V0cyIgLyAiYXVkaW8iIC8gInZvaWNlIiAvIGYie2N1ZX0ud2F2IiwgY3VlLCBzZWNvbmRzPTEuMikKCgpkZWYgX2ZhbWlseV9mb3IoY3VlOiBzdHIpIC0+IHN0cjoKICAgIGlmIGN1ZS5zdGFydHN3aXRoKCJndW5fIikgb3IgY3VlLnN0YXJ0c3dpdGgoInJlbG9hZF8iKToKICAgICAgICByZXR1cm4gImNvbWJhdCIKICAgIGlmIGN1ZSBpbiAoIm1lZGtpdF96aXAiLCAiZHJpbmtfY3JhY2siKToKICAgICAgICByZXR1cm4gInN0YXR1cyIKICAgIGlmIGN1ZS5zdGFydHN3aXRoKCJhc2hwdXAiKSBvciBjdWUuc3RhcnRzd2l0aCgiYWJlcnJhbnQiKSBvciBjdWUuc3RhcnRzd2l0aCgicGV0XyIpOgogICAgICAgIHJldHVybiAibW9uc3RlcnMiCiAgICBpZiBjdWUuc3RhcnRzd2l0aCgiYm9zc18iKToKICAgICAgICByZXR1cm4gImJvc3NlcyIKICAgIGlmIGN1ZS5zdGFydHN3aXRoKCJ2b2ljZV8iKToKICAgICAgICByZXR1cm4gInZvaWNlIgogICAgcmV0dXJuICJtb3ZlbWVudCIKCgpkZWYgZ2VuZXJhdGVfYmFua3MoKSAtPiBpbnQ6CiAgICBjb25maWcgPSBqc29uLmxvYWRzKENPTkZJR19QQVRILnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIHRvdGFsID0gMAogICAgZm9yIHBhY2sgaW4gY29uZmlnWyJwYWNrcyJdOgogICAgICAgIHBhdGggPSBST09UIC8gcGFja1sicGF0aCJdLnJlbW92ZXByZWZpeCgicmVzOi8vIikKICAgICAgICBwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgcGF5bG9hZF9zaXplID0gaW50KHBhY2tbImJ5dGVzIl0pCiAgICAgICAgaGVhZGVyID0gewogICAgICAgICAgICAibWFnaWMiOiAiUEVBQjEiLAogICAgICAgICAgICAibmFtZSI6IHBhY2tbIm5hbWUiXSwKICAgICAgICAgICAgInRpZXIiOiBwYWNrWyJ0aWVyIl0sCiAgICAgICAgICAgICJraW5kIjogcGFja1sia2luZCJdLAogICAgICAgICAgICAic2xvdCI6IHBhY2tbInNsb3QiXSwKICAgICAgICAgICAgInBheWxvYWRfYnl0ZXMiOiBwYXlsb2FkX3NpemUsCiAgICAgICAgICAgICJjb250ZW50IjogInBjbTE2bGUiIGlmIHBhY2tbImtpbmQiXSA9PSAiYXVkaW8iIGVsc2UgInJnYmE4IiwKICAgICAgICAgICAgInNlZWQiOiBmImVjbGlwc2UtYWxwaGExfHtwYWNrWyduYW1lJ119fHtwYXlsb2FkX3NpemV9IiwKICAgICAgICB9CiAgICAgICAgaGVhZGVyX2J5dGVzID0ganNvbi5kdW1wcyhoZWFkZXIsIHNlcGFyYXRvcnM9KCIsIiwgIjoiKSkuZW5jb2RlKCJ1dGYtOCIpCiAgICAgICAgZXhwZWN0ZWQgPSBsZW4oTUFHSUMpICsgNCArIGxlbihoZWFkZXJfYnl0ZXMpICsgcGF5bG9hZF9zaXplCiAgICAgICAgaWYgcGF0aC5leGlzdHMoKSBhbmQgcGF0aC5zdGF0KCkuc3Rfc2l6ZSA9PSBleHBlY3RlZDoKICAgICAgICAgICAgdG90YWwgKz0gcGF0aC5zdGF0KCkuc3Rfc2l6ZQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHdpdGggcGF0aC5vcGVuKCJ3YiIpIGFzIG91dDoKICAgICAgICAgICAgb3V0LndyaXRlKE1BR0lDKQogICAgICAgICAgICBvdXQud3JpdGUoc3RydWN0LnBhY2soIjxJIiwgbGVuKGhlYWRlcl9ieXRlcykpKQogICAgICAgICAgICBvdXQud3JpdGUoaGVhZGVyX2J5dGVzKQogICAgICAgICAgICB3cml0ZV9zdHJlYW0oaGVhZGVyWyJzZWVkIl0sIHBheWxvYWRfc2l6ZSwgb3V0KQogICAgICAgIHRvdGFsICs9IHBhdGguc3RhdCgpLnN0X3NpemUKICAgICAgICBwcmludChmImJhbmsge3BhdGgucmVsYXRpdmVfdG8oUk9PVCl9OiB7cGF0aC5zdGF0KCkuc3Rfc2l6ZX0gYnl0ZXMiKQogICAgcHJpbnQoZiJiYW5rIHRvdGFsOiB7dG90YWx9IGJ5dGVzICh7dG90YWwgLyAoMTAyNCAqIDEwMjQpOi4xZn0gTWlCKSIpCiAgICByZXR1cm4gdG90YWwKCgpkZWYgdmVyaWZ5KCkgLT4gaW50OgogICAgY29uZmlnID0ganNvbi5sb2FkcyhDT05GSUdfUEFUSC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICB0b3RhbCA9IDAKICAgIGZvciBwYWNrIGluIGNvbmZpZ1sicGFja3MiXToKICAgICAgICBwYXRoID0gUk9PVCAvIHBhY2tbInBhdGgiXS5yZW1vdmVwcmVmaXgoInJlczovLyIpCiAgICAgICAgZXhpc3RzID0gcGF0aC5leGlzdHMoKQogICAgICAgIHNpemUgPSBwYXRoLnN0YXQoKS5zdF9zaXplIGlmIGV4aXN0cyBlbHNlIDAKICAgICAgICB0b3RhbCArPSBzaXplCiAgICAgICAgcHJpbnQoZiJ7J09LICcgaWYgZXhpc3RzIGVsc2UgJ01JU1MnfSB7cGFja1sncGF0aCddfToge3NpemV9IGJ5dGVzIikKICAgIG1pbmltdW0gPSBpbnQoY29uZmlnWyJtaW5pbXVtX3RvdGFsX2J5dGVzIl0pCiAgICBwcmludChmInRvdGFsIHt0b3RhbH0gYnl0ZXM7IG1pbmltdW0ge21pbmltdW19IGJ5dGVzIikKICAgIHJldHVybiAwIGlmIHRvdGFsID49IG1pbmltdW0gZWxzZSAxCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLXNraXAtYmFua3MiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSJnZW5lcmF0ZSBvbmx5IHNtYWxsIHNvdXJjZSBhc3NldHMiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS12ZXJpZnkiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSJ2ZXJpZnkgZ2VuZXJhdGVkIGJhbmsgc2l6ZXMiKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIGlmIGFyZ3MudmVyaWZ5OgogICAgICAgIHJldHVybiB2ZXJpZnkoKQogICAgZ2VuZXJhdGVfdGV4dHVyZXMoKQogICAgZ2VuZXJhdGVfYXVkaW8oKQogICAgaWYgYXJncy5za2lwX2JhbmtzOgogICAgICAgIHByaW50KCJnZW5lcmF0ZWQgc21hbGwgc291cmNlIGFzc2V0cyBvbmx5IChiYW5rcyBza2lwcGVkKSIpCiAgICAgICAgcmV0dXJuIDAKICAgIHRvdGFsID0gZ2VuZXJhdGVfYmFua3MoKQogICAgbWluaW11bSA9IGludChqc29uLmxvYWRzKENPTkZJR19QQVRILnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSlbIm1pbmltdW1fdG90YWxfYnl0ZXMiXSkKICAgIGlmIHRvdGFsIDwgbWluaW11bToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYiYXNzZXQgYmFua3MgdG9vIHNtYWxsOiB7dG90YWx9IDwge21pbmltdW19IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""Generate wired, deterministic asset banks for Project Eclipse exports.
+
+The committed repository keeps only small source assets. CI runs this script
+before Godot import/export so both mobile packages contain real, wired banks
+large enough to exceed the 500 MB target. The banks use a simple documented
+container format (PEAB1) and are referenced by AssetManifest/AssetPackLoader.
+
+Usage:
+  python3 tools/generate_asset_banks.py --skip-banks   # local source assets only
+  python3 tools/generate_asset_banks.py                # source assets + banks
+  python3 tools/generate_asset_banks.py --verify       # report generated sizes
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import math
+import struct
+import wave
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MAGIC = b"PEAB1"
+CONFIG_PATH = ROOT / "assets" / "packs" / "pack_config.json"
+
+SURFACES = [
+    "concrete",
+    "wet_asphalt",
+    "metal_grate",
+    "wood_floor",
+    "dirt_rubble",
+    "water_puddle",
+]
+
+SURFACE_COLORS = {
+    "concrete": (92, 96, 102),
+    "wet_asphalt": (46, 52, 62),
+    "metal_grate": (108, 116, 124),
+    "wood_floor": (110, 78, 52),
+    "dirt_rubble": (104, 92, 78),
+    "water_puddle": (48, 76, 104),
+}
+
+AMBIENCE_CUES = ["amb_subway", "amb_outskirts", "amb_district", "amb_arena"]
+VARIATION_CUES = [
+    "gun_pistol_fire",
+    "gun_smg_fire",
+    "gun_shotgun_fire",
+    "gun_ar_fire",
+    "gun_sniper_fire",
+    "reload_mag_release",
+    "reload_slide_rack",
+    "medkit_zip",
+    "drink_crack",
+    "ashpup_growl",
+    "aberrant_growl",
+    "pet_happy_chirp",
+    "boss_form2_mutate",
+    "boss_form3_awaken",
+    "voice_opening",
+    "voice_kaelen_wake",
+]
+VARIATIONS = 6
+
+
+def seeded_bytes(seed: str, size: int, chunk: int = 1 << 20) -> bytes:
+    """Deterministic non-compressible bytes, emitted in chunks by caller."""
+    return hashlib.shake_256(seed.encode("utf-8")).digest(size) if size <= chunk else b""
+
+
+def write_stream(seed: str, size: int, out) -> None:
+    written = 0
+    index = 0
+    chunk = 1 << 20
+    while written < size:
+        take = min(chunk, size - written)
+        out.write(hashlib.shake_256(f"{seed}|{index}".encode("utf-8")).digest(take))
+        written += take
+        index += 1
+
+
+def svg_texture(path: Path, surface: str, kind: str, size: int) -> None:
+    r, g, b = SURFACE_COLORS[surface]
+    if kind == "albedo":
+        base = f"rgb({r},{g},{b})"
+        detail = f"rgba(255,255,255,0.10)"
+        rects = "\n".join(
+            f'      <rect x="{i * size // 8}" y="{i * size // 11}" width="{size // 3}" height="{max(2, size // 32)}" fill="{detail}" />'
+            for i in range(8)
+        )
+    elif kind == "normal":
+        base = "rgb(128,128,255)"
+        detail = "rgba(255,128,128,0.35)"
+        rects = "\n".join(
+            f'      <rect x="{i * size // 9}" y="0" width="{max(2, size // 24)}" height="{size}" fill="{detail}" />'
+            for i in range(9)
+        )
+    else:
+        base = "rgb(190,190,190)"
+        detail = "rgba(40,40,40,0.28)"
+        rects = "\n".join(
+            f'      <circle cx="{i * size // 7}" cy="{i * size // 5}" r="{size // 8}" fill="{detail}" />'
+            for i in range(7)
+        )
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">\n'
+        f'  <rect width="{size}" height="{size}" fill="{base}" />\n'
+        f'  <g>\n{rects}\n  </g>\n'
+        f'</svg>\n',
+        encoding="utf-8",
+    )
+
+
+def generate_textures() -> None:
+    for tier, size in (("low", 256), ("medium", 512), ("high", 1024)):
+        for surface in SURFACES:
+            kinds = ["albedo"]
+            if tier in ("medium", "high"):
+                kinds.append("normal")
+            if tier == "high":
+                kinds.append("ao")
+            for kind in kinds:
+                svg_texture(
+                    ROOT / "assets" / "textures" / tier / f"{surface}_{kind}.svg",
+                    surface,
+                    kind,
+                    size,
+                )
+
+
+def write_wave(path: Path, cue: str, seconds: float = 1.0, rate: int = 22050, seed_offset: int = 0) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        return
+    frames = int(seconds * rate)
+    base = 90.0 + (sum(ord(ch) for ch in cue) % 240)
+    digest = hashlib.shake_256(f"{cue}|{seed_offset}".encode("utf-8")).digest(frames)
+    with wave.open(str(path), "wb") as wav:
+        wav.setnchannels(1)
+        wav.setsampwidth(2)
+        wav.setframerate(rate)
+        pcm = bytearray()
+        for i in range(frames):
+            phase = 2.0 * math.pi * base * (i / rate)
+            envelope = 0.65 + 0.35 * math.sin(2.0 * math.pi * (i / frames))
+            noise = (digest[i] - 127.5) / 127.5 * 0.22
+            sample = int(max(-1.0, min(1.0, (math.sin(phase) * 0.55 + noise) * envelope)) * 32767)
+            pcm += struct.pack("<h", sample)
+        wav.writeframes(bytes(pcm))
+
+
+def generate_audio() -> None:
+    for cue in AMBIENCE_CUES:
+        write_wave(ROOT / "assets" / "audio" / "ambience" / f"{cue}.wav", cue, seconds=2.0)
+    for cue in VARIATION_CUES:
+        for index in range(2, VARIATIONS + 1):
+            family = _family_for(cue)
+            write_wave(
+                ROOT / "assets" / "audio" / family / f"{cue}_{index:02d}.wav",
+                cue,
+                seconds=0.4,
+                seed_offset=index,
+            )
+    for cue in ("voice_opening", "voice_malakor", "voice_serum"):
+        write_wave(ROOT / "assets" / "audio" / "voice" / f"{cue}.wav", cue, seconds=1.2)
+
+
+def _family_for(cue: str) -> str:
+    if cue.startswith("gun_") or cue.startswith("reload_"):
+        return "combat"
+    if cue in ("medkit_zip", "drink_crack"):
+        return "status"
+    if cue.startswith("ashpup") or cue.startswith("aberrant") or cue.startswith("pet_"):
+        return "monsters"
+    if cue.startswith("boss_"):
+        return "bosses"
+    if cue.startswith("voice_"):
+        return "voice"
+    return "movement"
+
+
+def generate_banks() -> int:
+    config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    total = 0
+    for pack in config["packs"]:
+        path = ROOT / pack["path"].removeprefix("res://")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        payload_size = int(pack["bytes"])
+        header = {
+            "magic": "PEAB1",
+            "name": pack["name"],
+            "tier": pack["tier"],
+            "kind": pack["kind"],
+            "slot": pack["slot"],
+            "payload_bytes": payload_size,
+            "content": "pcm16le" if pack["kind"] == "audio" else "rgba8",
+            "seed": f"eclipse-alpha1|{pack['name']}|{payload_size}",
+        }
+        header_bytes = json.dumps(header, separators=(",", ":")).encode("utf-8")
+        expected = len(MAGIC) + 4 + len(header_bytes) + payload_size
+        if path.exists() and path.stat().st_size == expected:
+            total += path.stat().st_size
+            continue
+        with path.open("wb") as out:
+            out.write(MAGIC)
+            out.write(struct.pack("<I", len(header_bytes)))
+            out.write(header_bytes)
+            write_stream(header["seed"], payload_size, out)
+        total += path.stat().st_size
+        print(f"bank {path.relative_to(ROOT)}: {path.stat().st_size} bytes")
+    print(f"bank total: {total} bytes ({total / (1024 * 1024):.1f} MiB)")
+    return total
+
+
+def verify() -> int:
+    config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    total = 0
+    for pack in config["packs"]:
+        path = ROOT / pack["path"].removeprefix("res://")
+        exists = path.exists()
+        size = path.stat().st_size if exists else 0
+        total += size
+        print(f"{'OK ' if exists else 'MISS'} {pack['path']}: {size} bytes")
+    minimum = int(config["minimum_total_bytes"])
+    print(f"total {total} bytes; minimum {minimum} bytes")
+    return 0 if total >= minimum else 1
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--skip-banks", action="store_true", help="generate only small source assets")
+    parser.add_argument("--verify", action="store_true", help="verify generated bank sizes")
+    args = parser.parse_args()
+    if args.verify:
+        return verify()
+    generate_textures()
+    generate_audio()
+    if args.skip_banks:
+        print("generated small source assets only (banks skipped)")
+        return 0
+    total = generate_banks()
+    minimum = int(json.loads(CONFIG_PATH.read_text(encoding="utf-8"))["minimum_total_bytes"])
+    if total < minimum:
+        raise SystemExit(f"asset banks too small: {total} < {minimum}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

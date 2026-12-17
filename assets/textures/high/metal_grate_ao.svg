@@ -1,1 +1,13 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPgogIDxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9InJnYigxOTAsMTkwLDE5MCkiIC8+CiAgPGc+CiAgICAgIDxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSIxMjgiIGZpbGw9InJnYmEoNDAsNDAsNDAsMC4yOCkiIC8+CiAgICAgIDxjaXJjbGUgY3g9IjE0NiIgY3k9IjIwNSIgcj0iMTI4IiBmaWxsPSJyZ2JhKDQwLDQwLDQwLDAuMjgpIiAvPgogICAgICA8Y2lyY2xlIGN4PSIyOTMiIGN5PSI0MTAiIHI9IjEyOCIgZmlsbD0icmdiYSg0MCw0MCw0MCwwLjI4KSIgLz4KICAgICAgPGNpcmNsZSBjeD0iNDM5IiBjeT0iNjE0IiByPSIxMjgiIGZpbGw9InJnYmEoNDAsNDAsNDAsMC4yOCkiIC8+CiAgICAgIDxjaXJjbGUgY3g9IjU4NSIgY3k9IjgxOSIgcj0iMTI4IiBmaWxsPSJyZ2JhKDQwLDQwLDQwLDAuMjgpIiAvPgogICAgICA8Y2lyY2xlIGN4PSI3MzEiIGN5PSIxMDI0IiByPSIxMjgiIGZpbGw9InJnYmEoNDAsNDAsNDAsMC4yOCkiIC8+CiAgICAgIDxjaXJjbGUgY3g9Ijg3OCIgY3k9IjEyMjkiIHI9IjEyOCIgZmlsbD0icmdiYSg0MCw0MCw0MCwwLjI4KSIgLz4KICAgICAgPGNpcmNsZSBjeD0iMTAyNCIgY3k9IjE0MzQiIHI9IjEyOCIgZmlsbD0icmdiYSg0MCw0MCw0MCwwLjI4KSIgLz4KICA8L2c+Cjwvc3ZnPgo=
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="rgb(190,190,190)" />
+  <g>
+      <circle cx="0" cy="0" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="146" cy="205" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="293" cy="410" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="439" cy="614" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="585" cy="819" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="731" cy="1024" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="878" cy="1229" r="128" fill="rgba(40,40,40,0.28)" />
+      <circle cx="1024" cy="1434" r="128" fill="rgba(40,40,40,0.28)" />
+  </g>
+</svg>

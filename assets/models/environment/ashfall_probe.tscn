@@ -1,1 +1,9 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9MiBmb3JtYXQ9M10KCltzdWJfcmVzb3VyY2UgdHlwZT0iQm94TWVzaCIgaWQ9IkJveE1lc2hfYXNoZmFsbCJdCnNpemUgPSBWZWN0b3IzKDAuOCwgMC40LCAwLjgpCgpbbm9kZSBuYW1lPSJBc2hmYWxsV2lyZWRQcm9wIiB0eXBlPSJOb2RlM0QiXQoKW25vZGUgbmFtZT0iTWVzaCIgdHlwZT0iTWVzaEluc3RhbmNlM0QiIHBhcmVudD0iLiJdCm1lc2ggPSBTdWJSZXNvdXJjZSgiQm94TWVzaF9hc2hmYWxsIikK
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ashfall"]
+size = Vector3(0.8, 0.4, 0.8)
+
+[node name="AshfallWiredProp" type="Node3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_ashfall")

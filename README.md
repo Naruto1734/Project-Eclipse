@@ -1,1 +1,67 @@
-IyBQcm9qZWN0IEVjbGlwc2UgLyBUaGUgQXNoZmFsbCBCcmVhY2gg4oCUIEFscGhhIDEuMAoKR29kb3QgNC54IG1vYmlsZS1maXJzdCAzRCBhY3Rpb24tc3Vydml2YWwgUlBHIHNjYWZmb2xkLiBBbHBoYSAxLjAgcnVucyB3aXRoIHByb2NlZHVyYWwgZ2VvbWV0cnkgYW5kIHN5bnRoZXNpemVkIGF1ZGlvIGZhbGxiYWNrcywgcGx1cyB3aXJlZCB0ZXh0dXJlL21vZGVsL2F1ZGlvIGJhbmtzIGdlbmVyYXRlZCBmb3IgYSA1MDAgTUIrIGV4cG9ydC4KCiMjIFNjb3BlCgotIEZvdXIgZGlzY3JldGUgbWFwczogYFN1YndheV9TYWZlSG91c2VgLCBgQXNoZmFsbF9PdXRza2lydHNgLCBgRGlzdHJpY3RfMV9SdWluc2AsIGBMYWJfQ2hlY2twb2ludF9BcmVuYWAuCi0gVG91Y2ggSFVEIHBsdXMgUEMga2V5Ym9hcmQvbW91c2UgdGhyb3VnaCBvbmUgbmFtZWQgSW5wdXRNYXAgYWN0aW9uIHNldC4KLSBIZWFsdGgsIHN0YXRzLCBpbnZlbnRvcnksIHdlYXBvbnMsIEFiZXJyYW50IEFJLCBwZXQgY29tbWFuZHMgYW5kIG1vZHVsYXIgYm9zcyBwaGFzZXMuCi0gTG93L01lZGl1bS9IaWdoIG1hdGVyaWFsL3RleHR1cmUgYW5kIHBvc3QtRlggcHJlc2V0cyBmb3IgdGhlIEdvZG90IE1vYmlsZSByZW5kZXJlci4KLSBNYW5pZmVzdC13aXJlZCB0ZXh0dXJlcywgem9uZSBtb2RlbCBzbG90cywgc2l4LXdheSBhdWRpbyB2YXJpYXRpb25zIGFuZCBnZW5lcmF0ZWQgNTAwIE1CKyBhc3NldCBiYW5rcy4KLSBKU09OIHNhdmUvbG9hZCwgc2tpbGxzLCBwbGF5ZXIvcGV0IGdlYXIsIHdlYXBvbiB1cGdyYWRlcyBhbmQgYW4gYWQtZnJlZSBDdXN0b20gU3RvcmUgd2l0aCBzaW11bGF0ZWQgcHVyY2hhc2UgaG9va3MuCi0gRnVsbCBgQXVkaW9NYW5hZ2VyYC9gQXVkaW9EYXRhYmFzZWAgYnVzIGFyY2hpdGVjdHVyZSB3aXRoIHByb2NlZHVyYWwgZmFsbGJhY2tzIGZvciBldmVyeSBkb2N1bWVudGVkIGN1ZS4KCiMjIFJ1bgoKMS4gSW5zdGFsbCBHb2RvdCA0LjMgb3IgbmV3ZXIuCjIuIE9wZW4gYHByb2plY3QuZ29kb3RgIGluIEdvZG90LgozLiBQcmVzcyAqKlBsYXkqKi4gVGhlIHRpdGxlIHNjcmVlbiBvZmZlcnMgTmV3IEdhbWUsIENvbnRpbnVlIGFuZCBTZXR0aW5ncy4KNC4gRm9yIHRvdWNoIHRlc3RpbmcsIGVuYWJsZSBtb2JpbGUtc3R5bGUgY29udHJvbHMgZnJvbSBIVUQg4oaSIFNldHRpbmdzIOKGkiBUb3VjaCBDb250cm9scywgb3IgcnVuIG9uIGEgZGV2aWNlLgoKVGhlIHNvdXJjZSBjaGVja291dCBydW5zIHdpdGhvdXQgdGhlIGxhcmdlIGJhbmtzOyBDSSBnZW5lcmF0ZXMgdGhlbSBiZWZvcmUgbW9iaWxlIGV4cG9ydC4gU2VlIGBkb2NzL01BTlVBTF9HT0RPVF9TVEVQUy5tZGAgZm9yIGV4YWN0IGFzc2V0IGRyb3AgcGF0aHMgYW5kIG1hbnVhbCBleHBvcnQgaW5zdHJ1Y3Rpb25zLgoKIyMgTWFwIGZsb3cKCnwgTWFwIHwgUHVycG9zZSB8CnwgLS0tIHwgLS0tIHwKfCBgU3Vid2F5X1NhZmVIb3VzZWAgfCBTYWZlIHByb2xvZ3VlLCBtb3ZlbWVudC9kb29yL2xvY2tlciB0dXRvcmlhbCwgc3RhcnRlciBwaXN0b2wsIGJhbmRhZ2UsIGVuZXJneSBkcmluay4gTm8gZW5lbWllcy4gfAp8IGBBc2hmYWxsX091dHNraXJ0c2AgfCBSdWluZWQgc3RyZWV0LCBjb3ZlciwgbG9vdCwgdHdvIGFnZ3Jlc3NpdmUgQXNoLVB1cHMgYW5kIG9uZSB3ZWFrZW5lZCBwdXAgZm9yIHRoZSBmaXJzdCBOZXVyYWwgQ29sbGFyIHRhbWUuIHwKfCBgRGlzdHJpY3RfMV9SdWluc2AgfCBTZW1pLW9wZW4gaHViIHdpdGggZW50ZXJhYmxlIGJ1aWxkaW5ncywgcm9vZnRvcC9hbGxleSBsb290LCByb2FtaW5nIEFiZXJyYW50cywgd29ya2JlbmNoLCBraW9za3MgYW5kIEN1c3RvbSBTdG9yZS4gfAp8IGBMYWJfQ2hlY2twb2ludF9BcmVuYWAgfCBTZWFsZWQgYm9zcyBhcmVuYS4gVm9yZ2F0aCBmaXJzdDsgRGlyZWN0b3IgQXJpcyBUaG9ybmUg4oaSIFRoZSBIdXNrIOKGkiBTb3ZlcmVpZ24gb2YgQXNoIGFmdGVyIHByb2dyZXNzaW9uLiB8CgojIyBJbnB1dCBzdW1tYXJ5Cgp8IEFjdGlvbiB8IFBDIHwgVG91Y2ggfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgTW92ZSB8IGBXQVNEYCB8IExlZnQgdmlydHVhbCBzdGljayB8CnwgU3ByaW50IHwgYFNoaWZ0YCB8IFB1c2ggc3RpY2sgcGFzdCBvdXRlciByaW5nIHwKfCBEb2RnZSB8IGBTcGFjZWAgfCBEb2RnZSBidXR0b24gfAp8IEFpbSB8IFJpZ2h0IG1vdXNlIHwgQWltIHN0aWNrIHwKfCBGaXJlIHwgTGVmdCBtb3VzZSB8IEZpcmUgYnV0dG9uIHwKfCBSZWxvYWQgfCBgUmAgfCBSZWxvYWQgYnV0dG9uIHwKfCBXZWFwb24gc2xvdHMgfCBgMWDigJNgNWAgfCBDeWNsZSBidXR0b24gfAp8IEludGVyYWN0IHwgYEVgIHwgQ29udGV4dCBidXR0b24gfAp8IE1lZGtpdCAvIGRyaW5rIHwgYFFgIC8gYEZgIHwgUXVpY2stdGFwIGljb25zIHwKfCBUYW1lIC8gY29tbWFuZCB8IGBUYCAvIGBHYCB8IFRhbWUgLyBDb21tYW5kIGJ1dHRvbnMgfAp8IE1lbnUgfCBgVGFiYCBvciBgSWAgfCBUb3AgbWVudSBidXR0b24gfAoKRnVsbCBkZXRhaWxzIGxpdmUgaW4gYGRvY3MvQ09OVFJPTFMubWRgLgoKIyMgSW1wb3J0YW50IGZpbGVzCgotIGBwcm9qZWN0LmdvZG90YCDigJQgcmVuZGVyZXIsIGF1dG9sb2FkcyBhbmQgYWxsIG5hbWVkIElucHV0TWFwIGFjdGlvbnMuCi0gYENMQVVERS5tZGAg4oCUIGJ1aWxkIHJ1bGVzIGFuZCBjYW5vbmljYWwgc3Rvcnkvc3lzdGVtIHJlcXVpcmVtZW50cy4KLSBgZG9jcy9BUElfQ09OVFJBQ1QubWRgIOKAlCBleGFjdCBpbnRlcmZhY2VzIHVzZWQgYWNyb3NzIHN1YnN5c3RlbXMuCi0gYGRvY3MvTUFOVUFMX0dPRE9UX1NURVBTLm1kYCDigJQgZWRpdG9yLW9ubHkgYXNzZXQvaW1wb3J0L2V4cG9ydCB3b3JrLgotIGBkb2NzL0ZJTEVfTUFOSUZFU1QubWRgIOKAlCBmaWxlLWJ5LWZpbGUgZXhwbGFuYXRpb24uCi0gYGRvY3MvQVVESU9fQ1VFX01BUC5tZGAg4oCUIGF1ZGlvIGN1ZSBzbG90cyBhbmQgZmFsbGJhY2sgcG9saWN5LgotIGBleHBvcnRfcHJlc2V0cy5jZmdgIOKAlCBBbmRyb2lkIDEyKyBhbmQgaU9TIDE1LjguOCsgcHJlc2V0cy4KCiMjIE1vbmV0aXphdGlvbgoKTm8gYWRzIG9mIGFueSBraW5kLiBgU3RvcmVNYW5hZ2VyYCBzZWxscyBjb3NtZXRpYyBza2lucywgcGV0IGJ1bmRsZXMsIHN0YXJ0ZXIgcGFja3MgYW5kIGZ1dHVyZSBleHBhbnNpb24gdW5sb2NrcyB0aHJvdWdoIGEgc2FuZGJveCBwdXJjaGFzZSBhZGFwdGVyLiBSZXBsYWNlIG9ubHkgdGhlIGFkYXB0ZXIgaG9va3Mgd2l0aCBhIHJlYWwgc3RvcmUgU0RLIHdoZW4gcmVhZHkuCgojIyBTYXZlIGRhdGEKCmB1c2VyOi8vZWNsaXBzZV9hbHBoYTFfc2F2ZS5qc29uYCBzdG9yZXMgcGxheWVyIHN0YXRlLCBwcm9ncmVzc2lvbiwgaW52ZW50b3J5LCBncmFwaGljcyBwcmVzZXQgYW5kIG93bmVkIHN0b3JlIHByb2R1Y3RzLiBVc2UgU2V0dGluZ3Mg4oaSIERlbGV0ZSBTYXZlIHRvIHJlc2V0IEFscGhhIHByb2dyZXNzLgo=
+# Project Eclipse / The Ashfall Breach — Alpha 1.0
+
+Godot 4.x mobile-first 3D action-survival RPG scaffold. Alpha 1.0 runs with procedural geometry and synthesized audio fallbacks, plus wired texture/model/audio banks generated for a 500 MB+ export.
+
+## Scope
+
+- Four discrete maps: `Subway_SafeHouse`, `Ashfall_Outskirts`, `District_1_Ruins`, `Lab_Checkpoint_Arena`.
+- Touch HUD plus PC keyboard/mouse through one named InputMap action set.
+- Health, stats, inventory, weapons, Aberrant AI, pet commands and modular boss phases.
+- Low/Medium/High material/texture and post-FX presets for the Godot Mobile renderer.
+- Manifest-wired textures, zone model slots, six-way audio variations and generated 500 MB+ asset banks.
+- JSON save/load, skills, player/pet gear, weapon upgrades and an ad-free Custom Store with simulated purchase hooks.
+- Full `AudioManager`/`AudioDatabase` bus architecture with procedural fallbacks for every documented cue.
+
+## Run
+
+1. Install Godot 4.3 or newer.
+2. Open `project.godot` in Godot.
+3. Press **Play**. The title screen offers New Game, Continue and Settings.
+4. For touch testing, enable mobile-style controls from HUD → Settings → Touch Controls, or run on a device.
+
+The source checkout runs without the large banks; CI generates them before mobile export. See `docs/MANUAL_GODOT_STEPS.md` for exact asset drop paths and manual export instructions.
+
+## Map flow
+
+| Map | Purpose |
+| --- | --- |
+| `Subway_SafeHouse` | Safe prologue, movement/door/locker tutorial, starter pistol, bandage, energy drink. No enemies. |
+| `Ashfall_Outskirts` | Ruined street, cover, loot, two aggressive Ash-Pups and one weakened pup for the first Neural Collar tame. |
+| `District_1_Ruins` | Semi-open hub with enterable buildings, rooftop/alley loot, roaming Aberrants, workbench, kiosks and Custom Store. |
+| `Lab_Checkpoint_Arena` | Sealed boss arena. Vorgath first; Director Aris Thorne → The Husk → Sovereign of Ash after progression. |
+
+## Input summary
+
+| Action | PC | Touch |
+| --- | --- | --- |
+| Move | `WASD` | Left virtual stick |
+| Sprint | `Shift` | Push stick past outer ring |
+| Dodge | `Space` | Dodge button |
+| Aim | Right mouse | Aim stick |
+| Fire | Left mouse | Fire button |
+| Reload | `R` | Reload button |
+| Weapon slots | `1`–`5` | Cycle button |
+| Interact | `E` | Context button |
+| Medkit / drink | `Q` / `F` | Quick-tap icons |
+| Tame / command | `T` / `G` | Tame / Command buttons |
+| Menu | `Tab` or `I` | Top menu button |
+
+Full details live in `docs/CONTROLS.md`.
+
+## Important files
+
+- `project.godot` — renderer, autoloads and all named InputMap actions.
+- `CLAUDE.md` — build rules and canonical story/system requirements.
+- `docs/API_CONTRACT.md` — exact interfaces used across subsystems.
+- `docs/MANUAL_GODOT_STEPS.md` — editor-only asset/import/export work.
+- `docs/FILE_MANIFEST.md` — file-by-file explanation.
+- `docs/AUDIO_CUE_MAP.md` — audio cue slots and fallback policy.
+- `export_presets.cfg` — Android 12+ and iOS 15.8.8+ presets.
+
+## Monetization
+
+No ads of any kind. `StoreManager` sells cosmetic skins, pet bundles, starter packs and future expansion unlocks through a sandbox purchase adapter. Replace only the adapter hooks with a real store SDK when ready.
+
+## Save data
+
+`user://eclipse_alpha1_save.json` stores player state, progression, inventory, graphics preset and owned store products. Use Settings → Delete Save to reset Alpha progress.

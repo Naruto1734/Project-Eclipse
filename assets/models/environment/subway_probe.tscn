@@ -1,1 +1,9 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9MiBmb3JtYXQ9M10KCltzdWJfcmVzb3VyY2UgdHlwZT0iQm94TWVzaCIgaWQ9IkJveE1lc2hfc3Vid2F5Il0Kc2l6ZSA9IFZlY3RvcjMoMC41LCAwLjUsIDEuMikKCltub2RlIG5hbWU9IlN1YndheVdpcmVkUHJvcCIgdHlwZT0iTm9kZTNEIl0KCltub2RlIG5hbWU9Ik1lc2giIHR5cGU9Ik1lc2hJbnN0YW5jZTNEIiBwYXJlbnQ9Ii4iXQptZXNoID0gU3ViUmVzb3VyY2UoIkJveE1lc2hfc3Vid2F5IikK
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxMesh" id="BoxMesh_subway"]
+size = Vector3(0.5, 0.5, 1.2)
+
+[node name="SubwayWiredProp" type="Node3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_subway")

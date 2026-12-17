@@ -1,1 +1,162 @@
-IyBNYW51YWwgR29kb3QgZWRpdG9yIHN0ZXBzCgpBbHBoYSAxLjAgaXMgcGxheWFibGUgd2l0aG91dCB0aGVzZSBzdGVwczogcHJvY2VkdXJhbCBnZW9tZXRyeSBhbmQgc3ludGhlc2l6ZWQgYXVkaW8gYXJlIGFsd2F5cyBhdmFpbGFibGUgYXMgZmFsbGJhY2tzLiBUaGVzZSBzdGVwcyBhcmUgcmVxdWlyZWQgdG8gcmVwbGFjZSBwbGFjZWhvbGRlcnMgd2l0aCBmaW5hbCBhcnQvYXVkaW8sIHJlZ2VuZXJhdGUgdGhlIHdpcmVkIDUwMCBNQisgYXNzZXQgYmFua3MsIGFuZCBwcm9kdWNlIHNpZ25lZCBtb2JpbGUgYnVpbGRzLgoKIyMgMS4gT3BlbiB0aGUgcHJvamVjdAoKMS4gSW5zdGFsbCBHb2RvdCA0LjMrIHdpdGggZXhwb3J0IHRlbXBsYXRlcy4KMi4gT3BlbiBgUHJvamVjdF9FY2xpcHNlL3Byb2plY3QuZ29kb3RgLgozLiBDb25maXJtICoqUHJvamVjdCDihpIgUHJvamVjdCBTZXR0aW5ncyDihpIgUmVuZGVyaW5nIOKGkiBSZW5kZXJlciDihpIgUmVuZGVyaW5nIE1ldGhvZCoqIGlzIGBNb2JpbGVgLgo0LiBDb25maXJtIHRoZSBhdXRvbG9hZCBvcmRlciBtYXRjaGVzIGBwcm9qZWN0LmdvZG90YDoKCiAgIGBFdmVudEJ1c2AsIGBHYW1lU3RhdGVgLCBgQXNzZXRNYW5pZmVzdGAsIGBBc3NldFBhY2tMb2FkZXJgLCBgTWF0ZXJpYWxQcmVzZXRCYW5rYCwgYEF1ZGlvRGF0YWJhc2VgLCBgQXVkaW9NYW5hZ2VyYCwgYEdyYXBoaWNzU2V0dGluZ3NNYW5hZ2VyYCwgYFN0b3JlTWFuYWdlcmAsIGBTYXZlTWFuYWdlcmAsIGBJbnB1dFJvdXRlcmAsIGBab25lUm91dGVyYC4KCjUuIFJ1biBgcmVzOi8vc2NlbmVzL21haW4udHNjbmAuCgojIyAyLiBBc3NldCBkcm9wIHBhdGhzIChleGFjdCkKCkV2ZXJ5IHBhdGggYmVsb3cgaXMgYWN0aXZlbHkgcmVmZXJlbmNlZCBieSBgc2NyaXB0cy9hdXRvbG9hZC9hc3NldF9tYW5pZmVzdC5nZGAgb3IgZ2VuZXJhdGVkIGJ5IGB0b29scy9nZW5lcmF0ZV9hc3NldF9iYW5rcy5weWAuIEtlZXAgdGhlIGZpbGVuYW1lcyB3aGVuIHJlcGxhY2luZyBwbGFjZWhvbGRlcnM7IGlmIHlvdSBjaGFuZ2UgYW4gZXh0ZW5zaW9uIG9yIGZpbGVuYW1lLCB1cGRhdGUgdGhlIG1hdGNoaW5nIGNvbnN0YW50IGluIGBBc3NldE1hbmlmZXN0YCBvciBgQXVkaW9EYXRhYmFzZWAuCgojIyMgVGV4dHVyZXMKCnwgVGllciB8IEV4YWN0IHBhdGhzIHwgUnVudGltZSB1c2UgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgTG93IHwgYGFzc2V0cy90ZXh0dXJlcy9sb3cvPHN1cmZhY2U+X2FsYmVkby5zdmdgIHwgRGlmZnVzZS1vbmx5IG1hdGVyaWFsIHRpZXIuIHwKfCBNZWRpdW0gfCBgYXNzZXRzL3RleHR1cmVzL21lZGl1bS88c3VyZmFjZT5fYWxiZWRvLnN2Z2AsIGA8c3VyZmFjZT5fbm9ybWFsLnN2Z2AgfCBBbGJlZG8gKyBub3JtYWwgdGllci4gfAp8IEhpZ2ggfCBgYXNzZXRzL3RleHR1cmVzL2hpZ2gvPHN1cmZhY2U+X2FsYmVkby5zdmdgLCBgPHN1cmZhY2U+X25vcm1hbC5zdmdgLCBgPHN1cmZhY2U+X2FvLnN2Z2AgfCBGdWxsIFBCUiArIGJha2VkIEFPIHRpZXIuIHwKCmA8c3VyZmFjZT5gIGlzIG9uZSBvZiBgY29uY3JldGVgLCBgd2V0X2FzcGhhbHRgLCBgbWV0YWxfZ3JhdGVgLCBgd29vZF9mbG9vcmAsIGBkaXJ0X3J1YmJsZWAsIGB3YXRlcl9wdWRkbGVgLiBUaGUgZ2VuZXJhdGVkIHBsYWNlaG9sZGVycyBhcmUgU1ZHIGZpbGVzIHNvIEdvZG90IGltcG9ydHMgdGhlbSBhcyB0ZXh0dXJlcyB3aXRob3V0IGV4dGVybmFsIHRvb2xpbmcuIFJlcGxhY2UgdGhlbSBpbiBwbGFjZSB3aXRoIGZpbmFsIGFydHdvcmssIG9yIHN3aXRjaCB0aGUgYEFzc2V0TWFuaWZlc3RgIHByZWxvYWQgcGF0aHMgdG8gYC5wbmdgL2AuanBnYC9gLmt0eDJgIGlmIHlvdXIgRENDIHBpcGVsaW5lIHByZWZlcnMgdGhvc2UgZm9ybWF0cy4KCkJha2VkIEFPL2xpZ2h0bWFwcyBtYXkgYWxzbyBiZSBhdXRob3JlZCBpbnRvIGBhc3NldHMvbWF0ZXJpYWxzL2A7IGFzc2lnbiB0aGVtIGluIEhpZ2gtdGllciBtYXRlcmlhbHMgaWYgeW91IHJlcGxhY2UgdGhlIGJhbmsuIGBHcmFwaGljc1NldHRpbmdzTWFuYWdlcmAgc3dhcHMgdGV4dHVyZS9tYXRlcmlhbCB0aWVycyB0aHJvdWdoIGBNYXRlcmlhbFByZXNldEJhbmtgLCB3aGlsZSBrZWVwaW5nIHNoYWRvdywgZ2xvdy9mb2cgYW5kIGRyYXctZGlzdGFuY2Ugc2V0dGluZ3MgaW4gbG9ja3N0ZXAuCgojIyMgM0QgbW9kZWwvc2NlbmUgc2xvdHMKCk9uZSB3aXJlZCBlbnZpcm9ubWVudCBzY2VuZSBleGlzdHMgcGVyIHpvbmU6CgotIGBhc3NldHMvbW9kZWxzL2Vudmlyb25tZW50L3N1YndheV9wcm9iZS50c2NuYCDihpIgYFN1YndheV9TYWZlSG91c2VgCi0gYGFzc2V0cy9tb2RlbHMvZW52aXJvbm1lbnQvYXNoZmFsbF9wcm9iZS50c2NuYCDihpIgYEFzaGZhbGxfT3V0c2tpcnRzYAotIGBhc3NldHMvbW9kZWxzL2Vudmlyb25tZW50L2Rpc3RyaWN0X3Byb2JlLnRzY25gIOKGkiBgRGlzdHJpY3RfMV9SdWluc2AKLSBgYXNzZXRzL21vZGVscy9lbnZpcm9ubWVudC9hcmVuYV9wcm9iZS50c2NuYCDihpIgYExhYl9DaGVja3BvaW50X0FyZW5hYAoKUmVwbGFjZSBlYWNoIGAudHNjbmAgd2l0aCBhIGZpbmFsIGAuZ2xiYC9gLmdsdGZgIHNjZW5lIGFuZCB1cGRhdGUgYEFzc2V0TWFuaWZlc3QuWk9ORV9TQ0VORV9TTE9UU2AgYWNjb3JkaW5nbHkuIFJlY29tbWVuZGVkIGltcG9ydCBzZXR0aW5nczoKCi0gVXNlIGAuZ2xiYCB3aGVyZSBwb3NzaWJsZTsgYC5nbHRmYCArIGJpbi90ZXh0dXJlcyBpcyBhbHNvIGZpbmUuCi0gRW5hYmxlIGNvbXByZXNzZWQgdGV4dHVyZXMgd2l0aCBFVEMyL0FTVEMgZm9yIG1vYmlsZS4KLSBHZW5lcmF0ZSBjb2xsaXNpb24gb25seSBmb3Igc2ltcGxlIHByb3BzOyBrZWVwIHNpbXBsaWZpZWQgc3RhdGljIGJvZGllcyBmb3IgYnVpbGRpbmdzIGFuZCBjaGFyYWN0ZXJzLgotIFByZXNlcnZlIGBXb3JsZEJ1aWxkZXJgIGNvbGxpc2lvbiBub2RlcyBuYW1lZCBgU2hhcGVgIGFuZCByZXBsYWNlIG9ubHkgdGhlIGNoaWxkIG5vZGUgbmFtZWQgYE1lc2hgLiBUaGlzIGtlZXBzIHN1cmZhY2UgZm9vdHN0ZXBzIGFuZCBjb2xsaXNpb24gbWV0YWRhdGEgaW50YWN0LgotIEFkZCBgd2Vha3BvaW50YCBtZXRhZGF0YSB0byBib3NzL2hlYWQgbWVzaGVzIGFuZCBgY2hpdGluYCBvciBgZmxlc2hgIG1ldGFkYXRhIHRvIGRhbWFnZWQgYm9kaWVzIHNvIGNvbWJhdCBhdWRpby9oaXQgZmVlZGJhY2sgc3RheXMgY29ycmVjdC4KLSBGb3IgZW50ZXJhYmxlIGJ1aWxkaW5ncywga2VlcCBkb29yd2F5IGdhcHMgb3IgZXhwb3J0IGRvb3J3YXkgY29sbGlzaW9uIHNlcGFyYXRlbHkuCgpBZGRpdGlvbmFsIGZpbmFsLWFydCBmb2xkZXJzIHJlbWFpbiBhdmFpbGFibGU6IGBhc3NldHMvbW9kZWxzL2NoYXJhY3RlcnMvYCwgYGFzc2V0cy9tb2RlbHMvZW5lbWllcy9gLCBgYXNzZXRzL21vZGVscy93ZWFwb25zL2AsIGBhc3NldHMvYW5pbWF0aW9ucy9gLCBgYXNzZXRzL2ZvbnRzL2AsIGBhc3NldHMvbG9jYWxpemF0aW9ucy9gLgoKIyMjIEF1ZGlvCgpEcm9wIGAub2dnYCAocHJlZmVycmVkIGZvciBtb2JpbGUpIG9yIGAud2F2YCBmaWxlcyBpbnRvIHRoZSBtYXRjaGluZyBmYW1pbHkgZm9sZGVyIHVuZGVyIGBhc3NldHMvYXVkaW8vYDoKCmBhbWJpZW5jZS9gLCBgYm9zc2VzL2AsIGBjb21iYXQvYCwgYGZvb3RzdGVwcy9gLCBgaW50ZXJhY3Rpb25zL2AsIGBtb25zdGVycy9gLCBgbW92ZW1lbnQvYCwgYG11c2ljL2AsIGBzdGF0dXMvYCwgYHVpL2AsIGB2b2ljZS9gLgoKVGhlIGV4YWN0IGN1ZS1JRCBmaWxlbmFtZSBjb252ZW50aW9uIGlzOgoKYGBgCmFzc2V0cy9hdWRpby88ZmFtaWx5Pi88Y3VlX2lkPi5vZ2cgICAgICAjIHZhcmlhdGlvbiAwMQphc3NldHMvYXVkaW8vPGZhbWlseT4vPGN1ZV9pZD5fMDIub2dnICAgIyB2YXJpYXRpb25zIDAyLi4wNgphc3NldHMvYXVkaW8vPGZhbWlseT4vPGN1ZV9pZD5fMDMub2dnCmFzc2V0cy9hdWRpby88ZmFtaWx5Pi88Y3VlX2lkPl8wNC5vZ2cKYXNzZXRzL2F1ZGlvLzxmYW1pbHk+LzxjdWVfaWQ+XzA1Lm9nZwphc3NldHMvYXVkaW8vPGZhbWlseT4vPGN1ZV9pZD5fMDYub2dnCmBgYAoKVGhlIHNhbWUgc2l4IHNsb3RzIGV4aXN0IHdpdGggYC53YXZgLiBgQXVkaW9EYXRhYmFzZS5WQVJJQVRJT05TX1BFUl9DVUUgPSA2YDsgYEF1ZGlvTWFuYWdlcmAgcGlja3MgYSByYW5kb20gdmFyaWF0aW9uIGZvciBvbmUtc2hvdHMgYW5kIGtlZXBzIGxvb3BzIGRldGVybWluaXN0aWMuIEFtYmllbmNlL211c2ljIGxvb3BzIHNob3VsZCBiZSBhdXRob3JlZCBhcyBzZWFtbGVzcyBsb29wcy4gTWlzc2luZyBmaWxlcyBhbHdheXMgZmFsbCBiYWNrIHRvIHN5bnRoZXNpemVkIGF1ZGlvIHRocm91Z2ggYEF1ZGlvRGF0YWJhc2VgIHN5bnRoIHNwZWNzLiBWb2ljZSBsaW5lcyByb3V0ZSB0aHJvdWdoIGBhc3NldHMvYXVkaW8vdm9pY2UvYCBhbmQgdGhlIGBWb2ljZWAgYnVzLiBObyBhZCBhdWRpbyBvciByZXdhcmQtY2FsbGJhY2sgYXVkaW8gZXhpc3RzIGJ5IGRlc2lnbi4KCmBkb2NzL0FVRElPX0NVRV9NQVAubWRgIGxpc3RzIHRoZSBzdGFibGUgY3VlIElEcy4gRm9vdHN0ZXBzIGVtaXR0ZWQgYnkgYEF1ZGlvRGF0YWJhc2VgIHVzZSB0aGUgYG1vdmVtZW50YCBmYW1pbHkgZXZlbiB0aG91Z2ggYSBsZWdhY3kgYGZvb3RzdGVwcy9gIGZvbGRlciByZW1haW5zIGZvciBoYW5kLWF1dGhvcmVkIGRyb3BzOyBrZWVwIGJvdGggZm9sZGVycyBpZiB5b3Ugc3VwcGx5IGJvdGggY29udmVudGlvbnMuCgojIyMgR2VuZXJhdGVkIGFzc2V0IGJhbmtzCgpgYXNzZXRzL3BhY2tzL3BhY2tfY29uZmlnLmpzb25gIGRlY2xhcmVzIGVpZ2h0IGdlbmVyYXRlZCBiYW5rczoKCi0gYGFzc2V0cy9wYWNrcy90ZXh0dXJlc19sb3cuYmFua2Ag4oCUIDgwIE1pQgotIGBhc3NldHMvcGFja3MvdGV4dHVyZXNfbWVkaXVtLmJhbmtgIOKAlCAxMjAgTWlCCi0gYGFzc2V0cy9wYWNrcy90ZXh0dXJlc19oaWdoLmJhbmtgIOKAlCAxODAgTWlCCi0gYGFzc2V0cy9wYWNrcy9hdWRpb19zdWJ3YXkuYmFua2Ag4oCUIDQ1IE1pQgotIGBhc3NldHMvcGFja3MvYXVkaW9fb3V0c2tpcnRzLmJhbmtgIOKAlCA0NSBNaUIKLSBgYXNzZXRzL3BhY2tzL2F1ZGlvX2Rpc3RyaWN0LmJhbmtgIOKAlCA0NSBNaUIKLSBgYXNzZXRzL3BhY2tzL2F1ZGlvX2FyZW5hLmJhbmtgIOKAlCA0NSBNaUIKLSBgYXNzZXRzL3BhY2tzL3ZvaWNlX2FuZF91aS5iYW5rYCDigJQgMzAgTWlCCgpUb3RhbDogKio2MTgsNjU5LDg0MCBieXRlcyAofjU5MCBNaUIpKiogYmVmb3JlIGJhc2UgZ2FtZSBkYXRhLCBzbyBib3RoIG1vYmlsZSBleHBvcnRzIGV4Y2VlZCA1MDAgTUIuIFRoZSBgLmJhbmtgIGZpbGVzIHVzZSB0aGUgZG9jdW1lbnRlZCBgUEVBQjFgIGNvbnRhaW5lciBhbmQgYXJlIGludGVudGlvbmFsbHkgbm90IGNvbW1pdHRlZC4KCkdlbmVyYXRlIHRoZW0gbG9jYWxseSB3aXRoOgoKYGBgYmFzaApweXRob24zIHRvb2xzL2dlbmVyYXRlX2Fzc2V0X2JhbmtzLnB5CnB5dGhvbjMgdG9vbHMvZ2VuZXJhdGVfYXNzZXRfYmFua3MucHkgLS12ZXJpZnkKYGBgCgpPbiBXaW5kb3dzLCB1c2UgYHB5dGhvbmAgaW5zdGVhZCBvZiBgcHl0aG9uM2AuIElmIHlvdXIgbG9jYWwgUHl0aG9uIGVudmlyb25tZW50IGNhbm5vdCB3cml0ZSBpbnRvIHRoZSBwcm9qZWN0IGZvbGRlciwgYHRvb2xzL2dlbmVyYXRlX2xvY2FsX2Fzc2V0cy5wczFgIHJlZ2VuZXJhdGVzIHRoZSBzbWFsbCBTVkcvV0FWIHNvdXJjZSBhc3NldHMgb25seTsgdGhlIENJIHdvcmtmbG93IGFsd2F5cyBnZW5lcmF0ZXMgdGhlIGxhcmdlIGJhbmtzLgoKYEFzc2V0UGFja0xvYWRlcmAgcmVhZHMgYGFzc2V0cy9wYWNrcy9wYWNrX2NvbmZpZy5qc29uYCBhbmQgY2FuIGJlIG92ZXJyaWRkZW4gYXQgcnVudGltZSBieSB3cml0aW5nIGB1c2VyOi8vZWNsaXBzZV9hc3NldF9wYWNrcy5qc29uYCB3aXRoIHRoZSBzYW1lIHNjaGVtYS4gSXQgaW5zcGVjdHMgb25seSBoZWFkZXJzL3NpemVzIGR1cmluZyBwbGF5OyBmdWxsIGJhbmsgcGF5bG9hZHMgYXJlIG5ldmVyIGxvYWRlZCBpbnRvIG1lbW9yeS4gRXZlcnkgbWFwIHZhbGlkYXRlcyBpdHMgem9uZSBhdWRpbyBiYW5rIG1ldGFkYXRhIGR1cmluZyBgTWFwQmFzZS5zZXR1cF9tYXAoKWAuCgojIyAzLiBUZXh0dXJlL21hdGVyaWFsIHByZXNldCBiZWhhdmlvcgoKfCBQcmVzZXQgfCBUZXh0dXJlIHRhcmdldCB8IE5vcm1hbCBtYXBzIHwgUm91Z2huZXNzL0FPIHwgUnVudGltZSBGWCB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCBMb3cgfCAyNTbDlzI1NiB8IE9mZiB8IERpZmZ1c2Ugb25seSB8IE5vIGdsb3cvZm9nLCBtaW5pbWFsIHNoYWRvd3MsIH41NSBtIGRyYXcgZGlzdGFuY2UuIHwKfCBNZWRpdW0gfCA1MTLDlzUxMiB8IEtleSBzdXJmYWNlcyB8IFJvdWdobmVzcyBvbiBrZXkgcHJvcHMgfCBMaWdodCBnbG93L2ZvZywgc2VsZWN0aXZlIHNoYWRvd3MsIH45MCBtIGRyYXcgZGlzdGFuY2UuIHwKfCBIaWdoIHwgMTAyNOKAkzIwNDggfCBBbGwgbWFqb3Igc3VyZmFjZXMgfCBBbGJlZG8gKyBub3JtYWwgKyByb3VnaG5lc3MgKyBiYWtlZCBBTyB8IERpcmVjdGlvbmFsIHNoYWRvd3MsIHN1YnRsZSBibG9vbS9mb2csIH4xNTAgbSBkcmF3IGRpc3RhbmNlLiB8CgpgTWF0ZXJpYWxQcmVzZXRCYW5rYCByZWFjdHMgdG8gYEV2ZW50QnVzLnNldHRpbmdzX2NoYW5nZWRgIGFuZCBgRXZlbnRCdXMuem9uZV9sb2FkZWRgLCBzd2FwcGluZyBgbWF0ZXJpYWxfb3ZlcnJpZGVgIG9uIGV2ZXJ5IG1lc2ggY2FycnlpbmcgYHN1cmZhY2VfdHlwZWAgbWV0YWRhdGEuIGBHcmFwaGljc1NldHRpbmdzTWFuYWdlcmAgb3ducyBzY2FsaW5nLCBNU0FBLCBzaGFkb3dzLCBnbG93L2ZvZyBhbmQgY2FtZXJhIGRpc3RhbmNlOyBgQXNzZXRNYW5pZmVzdC5jdXJyZW50X3RpZXIoKWAga2VlcHMgYm90aCBzeXN0ZW1zIG9uIHRoZSBzYW1lIExvdy9NZWRpdW0vSGlnaCB0aWVyLgoKIyMgNC4gQW5kcm9pZCAxMisgZXhwb3J0CgoxLiBJbnN0YWxsIEFuZHJvaWQgU0RLIFBsYXRmb3JtIDMxKywgYnVpbGQgdG9vbHMsIEpESyAxNyBhbmQgdGhlIEdvZG90IEFuZHJvaWQgZXhwb3J0IHRlbXBsYXRlcy4KMi4gR2VuZXJhdGUgYXNzZXQgYmFua3MgKHNlY3Rpb24gMikgdW5sZXNzIEdpdEh1YiBBY3Rpb25zIGFscmVhZHkgZGlkIGl0LgozLiBJbiAqKlByb2plY3Qg4oaSIEV4cG9ydCoqLCBzZWxlY3QgKipBbmRyb2lkIC0gQWxwaGEgMS4wKiouCjQuIENvbmZpcm0gdGhlIHByZXNldCBoYXMgYGluY2x1ZGVfZmlsdGVyPSJhc3NldHMvKixhc3NldHMvKiovKiJgIHNvIGJhbmtzIGFyZSBmb3JjZWQgaW50byB0aGUgZXhwb3J0OyBgZXhwb3J0X2ZpbHRlcj0iYWxsX3Jlc291cmNlcyJgIGlzIHN0aWxsIHVzZWQgZm9yIGNvZGUgYW5kIHNjZW5lcy4KNS4gQ29uZmlybSBgbWluX3Nkaz0iMzEiYCwgYHRhcmdldF9zZGs9IjM1ImAgYW5kIGBhcm02NC12OGFgIGlzIHRoZSBvbmx5IGVuYWJsZWQgQUJJLgo2LiBDcmVhdGUvc2lnbiBhIGRlYnVnIGtleXN0b3JlIGZvciBkZXZpY2UgdGVzdGluZyBhbmQgYSByZWxlYXNlIGtleXN0b3JlIGZvciBkaXN0cmlidXRpb24uIFNldCB0aGVtIGluIHRoZSBwcmVzZXQ7IGBwYWNrYWdlL3NpZ25lZD1mYWxzZWAgaXMgaW50ZW50aW9uYWwgdW50aWwgeW91IGFkZCB5b3VyIGtleXN0b3JlLiBDSSB1c2VzIGEgZ2VuZXJhdGVkIHRlc3Qga2V5c3RvcmUgYW5kIHBhdGNoZXMgdGhpcyBhdXRvbWF0aWNhbGx5Lgo3LiBFeHBvcnQgdG8gYGJ1aWxkcy9hbmRyb2lkL2AuCjguIEluc3RhbGwgd2l0aCBgYWRiIGluc3RhbGwgLXIgYnVpbGRzL2FuZHJvaWQvcHJvamVjdF9lY2xpcHNlX2FscGhhMS5hcGtgLgo5LiBWZXJpZnkgdGhlIEFQSyBpcyBsYXJnZXIgdGhhbiA1MjQsMjg4LDAwMCBieXRlcy4KMTAuIEtlZXAgYHBlcm1pc3Npb25zL2ludGVybmV0PWZhbHNlYCBmb3IgdGhlIHNhbmRib3ggYnVpbGQuIEVuYWJsZSBpdCBvbmx5IHdoZW4gYSByZWFsIGN1c3RvbS1wdXJjaGFzZSBTREsgcmVxdWlyZXMgbmV0d29yayBhY2Nlc3MuCgojIyA1LiBpT1MgMTUuOC44IHRocm91Z2ggaU9TIDI2IGV4cG9ydAoKaU9TIGV4cG9ydCByZXF1aXJlcyBtYWNPUywgWGNvZGUsIGNvbW1hbmQtbGluZSB0b29scyBhbmQgR29kb3QgaU9TIGV4cG9ydCB0ZW1wbGF0ZXMuCgoxLiBHZW5lcmF0ZSBhc3NldCBiYW5rcyAoc2VjdGlvbiAyKSB1bmxlc3MgR2l0SHViIEFjdGlvbnMgYWxyZWFkeSBkaWQgaXQuCjIuIE9wZW4gKipQcm9qZWN0IOKGkiBFeHBvcnQg4oaSIGlPUyAtIEFscGhhIDEuMCoqLgozLiBDb25maXJtIHRoZSBzYW1lIGBpbmNsdWRlX2ZpbHRlcj0iYXNzZXRzLyosYXNzZXRzLyoqLyoiYCBzbyBiYW5rcyBhcmUgZXhwb3J0ZWQuCjQuIFNldCB5b3VyIEFwcGxlIGRldmVsb3BlciB0ZWFtLCBidW5kbGUgSUQgYW5kIHNpZ25pbmcgaWRlbnRpdHkvcHJvdmlzaW9uaW5nIHByb2ZpbGUuCjUuIENvbmZpcm0gYGFwcGxpY2F0aW9uL21pbl9pb3NfdmVyc2lvbj0iMTUuOC44ImAuIElmIFhjb2RlIHJlamVjdHMgdGhlIHBhdGNoLWxldmVsIHZhbHVlLCB1c2UgYDE1LjhgIGluIHRoZSBwcmVzZXQgYW5kIGFkZCBgTWluaW11bU9TVmVyc2lvbj0xNS44LjhgIHRocm91Z2ggYGFwcGxpY2F0aW9uL2FkZGl0aW9uYWxfcGxpc3RfY29udGVudGAuCjYuIEZvciBhbiB1bnNpZ25lZCBTaWRlbG9hZGx5IElQQSwgZXhwb3J0IHRoZSBYY29kZSBwcm9qZWN0IG9ubHksIGJ1aWxkIHdpdGggYENPREVfU0lHTklOR19BTExPV0VEPU5PYCwgYW5kIHppcCBgUGF5bG9hZC9gIGludG8gYFByb2plY3RFY2xpcHNlQWxwaGExLmlwYWAuIENJIHBlcmZvcm1zIHRoZXNlIHN0ZXBzIGF1dG9tYXRpY2FsbHkuCjcuIEV4cG9ydCB0byBgYnVpbGRzL2lvcy9gLgo4LiBUZXN0IG9uIGF0IGxlYXN0IG9uZSBpT1MgMTUuOC44IGRldmljZSBhbmQgb25lIGN1cnJlbnQgaU9TIGRldmljZS4gVGhlIHRhcmdldCByYW5nZSBleHRlbmRzIHRocm91Z2ggaU9TIDI2Lgo5LiBWZXJpZnkgdGhlIElQQSBpcyBsYXJnZXIgdGhhbiA1MjQsMjg4LDAwMCBieXRlcy4KMTAuIFVzZSBpbnN0cnVtZW50YXRpb24gdG8gdmVyaWZ5IHRleHR1cmUgbWVtb3J5IHN0YXlzIHByZWRpY3RhYmxlIGR1cmluZyByZXBlYXRlZCB6b25lIHRyYW5zaXRpb25zOyBiYW5rcyBhcmUgZmlsZS1iYWNrZWQgYW5kIGFyZSBub3QgZnVsbHkgbG9hZGVkIGludG8gUkFNLgoKIyMgNi4gVmFsaWRhdGUgem9uZSBjbGVhbnVwCgpGb3IgZWFjaCB0cmFuc2l0aW9uIOKAlCBTYWZlSG91c2Ug4oaSIE91dHNraXJ0cyDihpIgRGlzdHJpY3Qg4oaSIEFyZW5hIOKGkiBEaXN0cmljdCDigJQgY2hlY2s6CgotIE9ubHkgb25lIGBNYXBSb290YCBjaGlsZCBleGlzdHMgdW5kZXIgYC9yb290YC4KLSBUaGUgcHJldmlvdXMgbWFwIHJvb3QgaXMgZnJlZWQuCi0gTm8gZHVwbGljYXRlIGBBdWRpb1N0cmVhbVBsYXllcjNEYCB2b2ljZXMgY29udGludWUgYWZ0ZXIgdHJhbnNpdGlvbi4KLSBFYWNoIG1hcCBoYXMgYSBgV2lyZWRBc3NldFNsb3RfPHpvbmVfaWQ+YCBub2RlIGFuZCBvbmUgdmFsaWQgYGF1ZGlvX3BhY2tfcmVhZHlgIG1ldGFkYXRhIGZsYWcuCi0gYFNhdmVNYW5hZ2VyYCB3cml0ZXMgYHVzZXI6Ly9lY2xpcHNlX2FscGhhMV9zYXZlLmpzb25gIGFmdGVyIG1ham9yIHBpY2t1cHMgYW5kIGJvc3MgZGVmZWF0cy4KCiMjIDcuIEN1c3RvbSBwdXJjaGFzZXMKCmBTdG9yZU1hbmFnZXJgIGlzIHNhbmRib3gtb25seS4gVG8gY29ubmVjdCBhIHJlYWwgc3RvcmU6CgoxLiBJbXBsZW1lbnQgYGluaXRpYWxpemVfYmlsbGluZygpYCB3aXRoIHlvdXIgU0RLLgoyLiBSZXBsYWNlIHRoZSBzaW11bGF0ZWQgY29uZmlybWF0aW9uIGJyYW5jaCBpbiBgcHVyY2hhc2UoKWAgd2l0aCBTREsgcHVyY2hhc2UvdmVyaWZ5L2ZpbmFsaXplIGNhbGxzLgozLiBDYWxsIGBncmFudF9wcm9kdWN0KHByb2R1Y3RfaWQpYCBvbmx5IGFmdGVyIHZlcmlmaWNhdGlvbi4KNC4gS2VlcCB0aGUgbm8tYWRzIHJ1bGU6IG5ldmVyIGFkZCBhZCBTREsgaW5pdGlhbGl6YXRpb24sIGFkIHJld2FyZCBjYWxsYmFja3Mgb3IgaW50ZXJzdGl0aWFsIHBsYWNlbWVudHMuCgojIyA4LiBQZXJmb3JtYW5jZSBzbW9rZSB0ZXN0CgotIExvdyBwcmVzZXQgb24gYW4gb2xkZXIgQW5kcm9pZCAxMiBkZXZpY2UgYW5kIGFuIGlPUyAxNS44LjggZGV2aWNlOiB0YXJnZXQgc3RhYmxlIGZyYW1lIHRpbWUsIG1pbmltYWwgc2hhZG93cywgc2hvcnRlciBkcmF3IGRpc3RhbmNlLgotIE1lZGl1bSBwcmVzZXQgb24gbWlkLXRpZXIgZGV2aWNlcy4KLSBIaWdoIHByZXNldCBvbiBmbGFnc2hpcCBkZXZpY2VzIHdpdGggUEJSIGltcG9ydHMgYW5kIGJha2VkIEFPLgotIFdhdGNoIGZvciBhdWRpbyB2b2ljZSBjbGlwcGluZyBkdXJpbmcgc2hvdGd1biBmaXJlLCBtdWx0aXBsZSBBYmVycmFudCBncm93bHMgYW5kIGJvc3MgcGhhc2UgdHJhbnNpdGlvbnM7IGFkanVzdCBgbWF4X3ZvaWNlc2AvYGNvb2xkb3duYCBpbiBgQXVkaW9EYXRhYmFzZWAgaWYgbmVlZGVkLgotIEFmdGVyIHN3aXRjaGluZyBwcmVzZXRzIHJlcGVhdGVkbHksIGNvbmZpcm0gYE1hdGVyaWFsUHJlc2V0QmFuay5yZXBvcnQoKWAgc2hvd3MgdGhlIGV4cGVjdGVkIHRpZXIgYW5kIG5vIG1hdGVyaWFsIGxlYWsuCg==
+# Manual Godot editor steps
+
+Alpha 1.0 is playable without these steps: procedural geometry and synthesized audio are always available as fallbacks. These steps are required to replace placeholders with final art/audio, regenerate the wired 500 MB+ asset banks, and produce signed mobile builds.
+
+## 1. Open the project
+
+1. Install Godot 4.3+ with export templates.
+2. Open `Project_Eclipse/project.godot`.
+3. Confirm **Project → Project Settings → Rendering → Renderer → Rendering Method** is `Mobile`.
+4. Confirm the autoload order matches `project.godot`:
+
+   `EventBus`, `GameState`, `AssetManifest`, `AssetPackLoader`, `MaterialPresetBank`, `AudioDatabase`, `AudioManager`, `GraphicsSettingsManager`, `StoreManager`, `SaveManager`, `InputRouter`, `ZoneRouter`.
+
+5. Run `res://scenes/main.tscn`.
+
+## 2. Asset drop paths (exact)
+
+Every path below is actively referenced by `scripts/autoload/asset_manifest.gd` or generated by `tools/generate_asset_banks.py`. Keep the filenames when replacing placeholders; if you change an extension or filename, update the matching constant in `AssetManifest` or `AudioDatabase`.
+
+### Textures
+
+| Tier | Exact paths | Runtime use |
+| --- | --- | --- |
+| Low | `assets/textures/low/<surface>_albedo.svg` | Diffuse-only material tier. |
+| Medium | `assets/textures/medium/<surface>_albedo.svg`, `<surface>_normal.svg` | Albedo + normal tier. |
+| High | `assets/textures/high/<surface>_albedo.svg`, `<surface>_normal.svg`, `<surface>_ao.svg` | Full PBR + baked AO tier. |
+
+`<surface>` is one of `concrete`, `wet_asphalt`, `metal_grate`, `wood_floor`, `dirt_rubble`, `water_puddle`. The generated placeholders are SVG files so Godot imports them as textures without external tooling. Replace them in place with final artwork, or switch the `AssetManifest` preload paths to `.png`/`.jpg`/`.ktx2` if your DCC pipeline prefers those formats.
+
+Baked AO/lightmaps may also be authored into `assets/materials/`; assign them in High-tier materials if you replace the bank. `GraphicsSettingsManager` swaps texture/material tiers through `MaterialPresetBank`, while keeping shadow, glow/fog and draw-distance settings in lockstep.
+
+### 3D model/scene slots
+
+One wired environment scene exists per zone:
+
+- `assets/models/environment/subway_probe.tscn` → `Subway_SafeHouse`
+- `assets/models/environment/ashfall_probe.tscn` → `Ashfall_Outskirts`
+- `assets/models/environment/district_probe.tscn` → `District_1_Ruins`
+- `assets/models/environment/arena_probe.tscn` → `Lab_Checkpoint_Arena`
+
+Replace each `.tscn` with a final `.glb`/`.gltf` scene and update `AssetManifest.ZONE_SCENE_SLOTS` accordingly. Recommended import settings:
+
+- Use `.glb` where possible; `.gltf` + bin/textures is also fine.
+- Enable compressed textures with ETC2/ASTC for mobile.
+- Generate collision only for simple props; keep simplified static bodies for buildings and characters.
+- Preserve `WorldBuilder` collision nodes named `Shape` and replace only the child node named `Mesh`. This keeps surface footsteps and collision metadata intact.
+- Add `weakpoint` metadata to boss/head meshes and `chitin` or `flesh` metadata to damaged bodies so combat audio/hit feedback stays correct.
+- For enterable buildings, keep doorway gaps or export doorway collision separately.
+
+Additional final-art folders remain available: `assets/models/characters/`, `assets/models/enemies/`, `assets/models/weapons/`, `assets/animations/`, `assets/fonts/`, `assets/localizations/`.
+
+### Audio
+
+Drop `.ogg` (preferred for mobile) or `.wav` files into the matching family folder under `assets/audio/`:
+
+`ambience/`, `bosses/`, `combat/`, `footsteps/`, `interactions/`, `monsters/`, `movement/`, `music/`, `status/`, `ui/`, `voice/`.
+
+The exact cue-ID filename convention is:
+
+```
+assets/audio/<family>/<cue_id>.ogg      # variation 01
+assets/audio/<family>/<cue_id>_02.ogg   # variations 02..06
+assets/audio/<family>/<cue_id>_03.ogg
+assets/audio/<family>/<cue_id>_04.ogg
+assets/audio/<family>/<cue_id>_05.ogg
+assets/audio/<family>/<cue_id>_06.ogg
+```
+
+The same six slots exist with `.wav`. `AudioDatabase.VARIATIONS_PER_CUE = 6`; `AudioManager` picks a random variation for one-shots and keeps loops deterministic. Ambience/music loops should be authored as seamless loops. Missing files always fall back to synthesized audio through `AudioDatabase` synth specs. Voice lines route through `assets/audio/voice/` and the `Voice` bus. No ad audio or reward-callback audio exists by design.
+
+`docs/AUDIO_CUE_MAP.md` lists the stable cue IDs. Footsteps emitted by `AudioDatabase` use the `movement` family even though a legacy `footsteps/` folder remains for hand-authored drops; keep both folders if you supply both conventions.
+
+### Generated asset banks
+
+`assets/packs/pack_config.json` declares eight generated banks:
+
+- `assets/packs/textures_low.bank` — 80 MiB
+- `assets/packs/textures_medium.bank` — 120 MiB
+- `assets/packs/textures_high.bank` — 180 MiB
+- `assets/packs/audio_subway.bank` — 45 MiB
+- `assets/packs/audio_outskirts.bank` — 45 MiB
+- `assets/packs/audio_district.bank` — 45 MiB
+- `assets/packs/audio_arena.bank` — 45 MiB
+- `assets/packs/voice_and_ui.bank` — 30 MiB
+
+Total: **618,659,840 bytes (~590 MiB)** before base game data, so both mobile exports exceed 500 MB. The `.bank` files use the documented `PEAB1` container and are intentionally not committed.
+
+Generate them locally with:
+
+```bash
+python3 tools/generate_asset_banks.py
+python3 tools/generate_asset_banks.py --verify
+```
+
+On Windows, use `python` instead of `python3`. If your local Python environment cannot write into the project folder, `tools/generate_local_assets.ps1` regenerates the small SVG/WAV source assets only; the CI workflow always generates the large banks.
+
+`AssetPackLoader` reads `assets/packs/pack_config.json` and can be overridden at runtime by writing `user://eclipse_asset_packs.json` with the same schema. It inspects only headers/sizes during play; full bank payloads are never loaded into memory. Every map validates its zone audio bank metadata during `MapBase.setup_map()`.
+
+## 3. Texture/material preset behavior
+
+| Preset | Texture target | Normal maps | Roughness/AO | Runtime FX |
+| --- | --- | --- | --- | --- |
+| Low | 256×256 | Off | Diffuse only | No glow/fog, minimal shadows, ~55 m draw distance. |
+| Medium | 512×512 | Key surfaces | Roughness on key props | Light glow/fog, selective shadows, ~90 m draw distance. |
+| High | 1024–2048 | All major surfaces | Albedo + normal + roughness + baked AO | Directional shadows, subtle bloom/fog, ~150 m draw distance. |
+
+`MaterialPresetBank` reacts to `EventBus.settings_changed` and `EventBus.zone_loaded`, swapping `material_override` on every mesh carrying `surface_type` metadata. `GraphicsSettingsManager` owns scaling, MSAA, shadows, glow/fog and camera distance; `AssetManifest.current_tier()` keeps both systems on the same Low/Medium/High tier.
+
+## 4. Android 12+ export
+
+1. Install Android SDK Platform 31+, build tools, JDK 17 and the Godot Android export templates.
+2. Generate asset banks (section 2) unless GitHub Actions already did it.
+3. In **Project → Export**, select **Android - Alpha 1.0**.
+4. Confirm the preset has `include_filter="assets/*,assets/**/*"` so banks are forced into the export; `export_filter="all_resources"` is still used for code and scenes.
+5. Confirm `min_sdk="31"`, `target_sdk="35"` and `arm64-v8a` is the only enabled ABI.
+6. Create/sign a debug keystore for device testing and a release keystore for distribution. Set them in the preset; `package/signed=false` is intentional until you add your keystore. CI uses a generated test keystore and patches this automatically.
+7. Export to `builds/android/`.
+8. Install with `adb install -r builds/android/project_eclipse_alpha1.apk`.
+9. Verify the APK is larger than 524,288,000 bytes.
+10. Keep `permissions/internet=false` for the sandbox build. Enable it only when a real custom-purchase SDK requires network access.
+
+## 5. iOS 15.8.8 through iOS 26 export
+
+iOS export requires macOS, Xcode, command-line tools and Godot iOS export templates.
+
+1. Generate asset banks (section 2) unless GitHub Actions already did it.
+2. Open **Project → Export → iOS - Alpha 1.0**.
+3. Confirm the same `include_filter="assets/*,assets/**/*"` so banks are exported.
+4. Set your Apple developer team, bundle ID and signing identity/provisioning profile.
+5. Confirm `application/min_ios_version="15.8.8"`. If Xcode rejects the patch-level value, use `15.8` in the preset and add `MinimumOSVersion=15.8.8` through `application/additional_plist_content`.
+6. For an unsigned Sideloadly IPA, export the Xcode project only, build with `CODE_SIGNING_ALLOWED=NO`, and zip `Payload/` into `ProjectEclipseAlpha1.ipa`. CI performs these steps automatically.
+7. Export to `builds/ios/`.
+8. Test on at least one iOS 15.8.8 device and one current iOS device. The target range extends through iOS 26.
+9. Verify the IPA is larger than 524,288,000 bytes.
+10. Use instrumentation to verify texture memory stays predictable during repeated zone transitions; banks are file-backed and are not fully loaded into RAM.
+
+## 6. Validate zone cleanup
+
+For each transition — SafeHouse → Outskirts → District → Arena → District — check:
+
+- Only one `MapRoot` child exists under `/root`.
+- The previous map root is freed.
+- No duplicate `AudioStreamPlayer3D` voices continue after transition.
+- Each map has a `WiredAssetSlot_<zone_id>` node and one valid `audio_pack_ready` metadata flag.
+- `SaveManager` writes `user://eclipse_alpha1_save.json` after major pickups and boss defeats.
+
+## 7. Custom purchases
+
+`StoreManager` is sandbox-only. To connect a real store:
+
+1. Implement `initialize_billing()` with your SDK.
+2. Replace the simulated confirmation branch in `purchase()` with SDK purchase/verify/finalize calls.
+3. Call `grant_product(product_id)` only after verification.
+4. Keep the no-ads rule: never add ad SDK initialization, ad reward callbacks or interstitial placements.
+
+## 8. Performance smoke test
+
+- Low preset on an older Android 12 device and an iOS 15.8.8 device: target stable frame time, minimal shadows, shorter draw distance.
+- Medium preset on mid-tier devices.
+- High preset on flagship devices with PBR imports and baked AO.
+- Watch for audio voice clipping during shotgun fire, multiple Aberrant growls and boss phase transitions; adjust `max_voices`/`cooldown` in `AudioDatabase` if needed.
+- After switching presets repeatedly, confirm `MaterialPresetBank.report()` shows the expected tier and no material leak.

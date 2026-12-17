@@ -1,1 +1,12 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9MiBmb3JtYXQ9M10KCltzdWJfcmVzb3VyY2UgdHlwZT0iQ3lsaW5kZXJNZXNoIiBpZD0iQ3lsaW5kZXJNZXNoX2FyZW5hIl0KdG9wX3JhZGl1cyA9IDAuMzUKYm90dG9tX3JhZGl1cyA9IDAuNDUKaGVpZ2h0ID0gMS4xCnJhZGlhbF9zZWdtZW50cyA9IDEyCgpbbm9kZSBuYW1lPSJBcmVuYVdpcmVkUHJvcCIgdHlwZT0iTm9kZTNEIl0KCltub2RlIG5hbWU9Ik1lc2giIHR5cGU9Ik1lc2hJbnN0YW5jZTNEIiBwYXJlbnQ9Ii4iXQptZXNoID0gU3ViUmVzb3VyY2UoIkN5bGluZGVyTWVzaF9hcmVuYSIpCg==
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_arena"]
+top_radius = 0.35
+bottom_radius = 0.45
+height = 1.1
+radial_segments = 12
+
+[node name="ArenaWiredProp" type="Node3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_arena")

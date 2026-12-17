@@ -1,1 +1,75 @@
-Y2xhc3NfbmFtZSBNYXBCYXNlCmV4dGVuZHMgTm9kZTNECgojIyBTaGFyZWQgc2V0dXAgZm9yIHRoZSBmb3VyIGRpc2NyZXRlIHpvbmVzLgojIyBNYXBzIHN0YXkgc21hbGw6IGdlb21ldHJ5IGlzIHByb2NlZHVyYWwgYW5kIGFjdG9ycyBhcmUgaW5zdGFuY2VkIGJ5IHNjcmlwdC4KCmNvbnN0IFBMQVlFUl9TQ1JJUFQgOj0gcHJlbG9hZCgicmVzOi8vc2NyaXB0cy9lbnRpdGllcy9wbGF5ZXIuZ2QiKQoKdmFyIHBsYXllcjogTm9kZTNECnZhciBtYXBfem9uZV9pZDogU3RyaW5nID0gIiIKdmFyIGxhc3RfcGlja2VkX2l0ZW06IFN0cmluZyA9ICIiCgpmdW5jIHNldHVwX21hcCgKCXpvbmVfaWQ6IFN0cmluZywKCXNwYXduX3Bvc2l0aW9uOiBWZWN0b3IzLAoJc3Bhd25feWF3X2RlZ3JlZXM6IGZsb2F0LAoJbXVzaWNfY3VlOiBTdHJpbmcKKSAtPiB2b2lkOgoJbWFwX3pvbmVfaWQgPSB6b25lX2lkCglXb3JsZEJ1aWxkZXIuY3JlYXRlX2Vudmlyb25tZW50KHNlbGYsIHpvbmVfaWQpCgoJIyBBY3RpdmVseSBjb25zdW1lIHRoZSBidWlsZCBtYW5pZmVzdCBpbiBldmVyeSB6b25lLiBUaGUgbW9kZWwgc2xvdCBpcyBhCgkjIHNtYWxsIG5vbi1jb2xsaWRpbmcgd2lyZWQgcHJvcDsgdGhlIG1hdGVyaWFsIGJhbmsgc3dhcHMgcHJvY2VkdXJhbAoJIyBwbGFjZWhvbGRlcnMgdG8gdGhlIGN1cnJlbnQgTG93L01lZGl1bS9IaWdoIHRleHR1cmUgdGllci4KCXZhciBtYW5pZmVzdDogTm9kZSA9IGdldF9ub2RlX29yX251bGwoIi9yb290L0Fzc2V0TWFuaWZlc3QiKQoJaWYgbWFuaWZlc3QgIT0gbnVsbCBhbmQgbWFuaWZlc3QuaGFzX21ldGhvZCgiaW5zdGFudGlhdGVfem9uZV9hc3NldHMiKToKCQltYW5pZmVzdC5jYWxsKCJpbnN0YW50aWF0ZV96b25lX2Fzc2V0cyIsIHpvbmVfaWQsIHNlbGYpCgl2YXIgYmFuazogTm9kZSA9IGdldF9ub2RlX29yX251bGwoIi9yb290L01hdGVyaWFsUHJlc2V0QmFuayIpCglpZiBiYW5rICE9IG51bGwgYW5kIGJhbmsuaGFzX21ldGhvZCgiYXBwbHlfdG9fc2NlbmUiKToKCQliYW5rLmNhbGwoImFwcGx5X3RvX3NjZW5lIiwgc2VsZiwgem9uZV9pZCkKCgkjIFZhbGlkYXRlICh3aXRob3V0IGxvYWRpbmcpIHRoZSB6b25lJ3MgYXVkaW8gYmFuay4gVGhlIGJhbmsgcGF5bG9hZCBzdGF5cwoJIyBvbiBkaXNrOyBpbXBvcnRlZCBXQVYgc2xvdHMgYW5kIHN5bnRoIGZhbGxiYWNrcyBoYW5kbGUgYWN0dWFsIHBsYXliYWNrLgoJdmFyIHpvbmVfcGFjazogU3RyaW5nID0gQXVkaW9EYXRhYmFzZS5nZXRfYXVkaW9fcGFja19mb3Jfem9uZSh6b25lX2lkKQoJaWYgem9uZV9wYWNrICE9ICIiOgoJCXZhciBsb2FkZXI6IE5vZGUgPSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9Bc3NldFBhY2tMb2FkZXIiKQoJCXZhciBwYWNrX3JlYWR5OiBib29sID0gbG9hZGVyICE9IG51bGwgYW5kIGxvYWRlci5oYXNfbWV0aG9kKCJpc19wYWNrX2F2YWlsYWJsZSIpIGFuZCBib29sKGxvYWRlci5jYWxsKCJpc19wYWNrX2F2YWlsYWJsZSIsIHpvbmVfcGFjaykpCgkJc2V0X21ldGEoImF1ZGlvX3BhY2tfcGF0aCIsIHpvbmVfcGFjaykKCQlzZXRfbWV0YSgiYXVkaW9fcGFja19yZWFkeSIsIHBhY2tfcmVhZHkpCgoJcGxheWVyID0gUExBWUVSX1NDUklQVC5uZXcoKSBhcyBOb2RlM0QKCXBsYXllci5uYW1lID0gIlBsYXllciIKCWFkZF9jaGlsZChwbGF5ZXIpCglpZiBwbGF5ZXIuaGFzX21ldGhvZCgic2V0dXAiKToKCQlwbGF5ZXIuY2FsbCgic2V0dXAiLCBzcGF3bl9wb3NpdGlvbiwgc3Bhd25feWF3X2RlZ3JlZXMpCgoJQXVkaW9NYW5hZ2VyLnBsYXlfYW1iaWVuY2Uoem9uZV9pZCkKCUF1ZGlvTWFuYWdlci5wbGF5X211c2ljKG11c2ljX2N1ZSkKCglpZiBub3QgRXZlbnRCdXMuaXRlbV9waWNrZWRfdXAuaXNfY29ubmVjdGVkKF9vbl9pdGVtX3BpY2tlZF91cCk6CgkJRXZlbnRCdXMuaXRlbV9waWNrZWRfdXAuY29ubmVjdChfb25faXRlbV9waWNrZWRfdXApCgpmdW5jIG5vdGlmeSh0ZXh0OiBTdHJpbmcpIC0+IHZvaWQ6CglFdmVudEJ1cy5ub3RpZmljYXRpb24uZW1pdCh0ZXh0KQoKZnVuYyBzZXRfZmxhZyhmbGFnOiBTdHJpbmcsIHZhbHVlOiBib29sID0gdHJ1ZSkgLT4gdm9pZDoKCUdhbWVTdGF0ZS5zZXRfZmxhZyhmbGFnLCB2YWx1ZSkKCUV2ZW50QnVzLnNhdmVfcmVxdWVzdGVkLmVtaXQoKQoKZnVuYyBfb25faXRlbV9waWNrZWRfdXAoaXRlbV9pZDogU3RyaW5nLCBfYW1vdW50OiBpbnQpIC0+IHZvaWQ6CglsYXN0X3BpY2tlZF9pdGVtID0gaXRlbV9pZAoKZnVuYyBpbnN0YW5jZV9hdChzY3JpcHQ6IFNjcmlwdCwgbm9kZV9uYW1lOiBTdHJpbmcsIHBvc2l0aW9uOiBWZWN0b3IzLCBwYXJlbnQ6IE5vZGUgPSBudWxsKSAtPiBOb2RlOgoJdmFyIG5vZGU6IE5vZGUgPSBzY3JpcHQubmV3KCkKCW5vZGUubmFtZSA9IG5vZGVfbmFtZQoJdmFyIHRhcmdldDogTm9kZSA9IHBhcmVudCBpZiBwYXJlbnQgIT0gbnVsbCBlbHNlIHNlbGYKCXRhcmdldC5hZGRfY2hpbGQobm9kZSkKCWlmIG5vZGUgaXMgTm9kZTNEOgoJCShub2RlIGFzIE5vZGUzRCkuZ2xvYmFsX3Bvc2l0aW9uID0gcG9zaXRpb24KCXJldHVybiBub2RlCgpmdW5jIGNsZWFudXBfY2hpbGRyZW5faW5fZ3JvdXAoZ3JvdXA6IFN0cmluZykgLT4gdm9pZDoKCWZvciBjaGlsZCBpbiBnZXRfY2hpbGRyZW4oKToKCQlpZiBjaGlsZC5pc19pbl9ncm91cChncm91cCk6CgkJCWNoaWxkLnF1ZXVlX2ZyZWUoKQo=
+class_name MapBase
+extends Node3D
+
+## Shared setup for the four discrete zones.
+## Maps stay small: geometry is procedural and actors are instanced by script.
+
+const PLAYER_SCRIPT := preload("res://scripts/entities/player.gd")
+
+var player: Node3D
+var map_zone_id: String = ""
+var last_picked_item: String = ""
+
+func setup_map(
+	zone_id: String,
+	spawn_position: Vector3,
+	spawn_yaw_degrees: float,
+	music_cue: String
+) -> void:
+	map_zone_id = zone_id
+	WorldBuilder.create_environment(self, zone_id)
+
+	# Actively consume the build manifest in every zone. The model slot is a
+	# small non-colliding wired prop; the material bank swaps procedural
+	# placeholders to the current Low/Medium/High texture tier.
+	var manifest: Node = get_node_or_null("/root/AssetManifest")
+	if manifest != null and manifest.has_method("instantiate_zone_assets"):
+		manifest.call("instantiate_zone_assets", zone_id, self)
+	var bank: Node = get_node_or_null("/root/MaterialPresetBank")
+	if bank != null and bank.has_method("apply_to_scene"):
+		bank.call("apply_to_scene", self, zone_id)
+
+	# Validate (without loading) the zone's audio bank. The bank payload stays
+	# on disk; imported WAV slots and synth fallbacks handle actual playback.
+	var zone_pack: String = AudioDatabase.get_audio_pack_for_zone(zone_id)
+	if zone_pack != "":
+		var loader: Node = get_node_or_null("/root/AssetPackLoader")
+		var pack_ready: bool = loader != null and loader.has_method("is_pack_available") and bool(loader.call("is_pack_available", zone_pack))
+		set_meta("audio_pack_path", zone_pack)
+		set_meta("audio_pack_ready", pack_ready)
+
+	player = PLAYER_SCRIPT.new() as Node3D
+	player.name = "Player"
+	add_child(player)
+	if player.has_method("setup"):
+		player.call("setup", spawn_position, spawn_yaw_degrees)
+
+	AudioManager.play_ambience(zone_id)
+	AudioManager.play_music(music_cue)
+
+	if not EventBus.item_picked_up.is_connected(_on_item_picked_up):
+		EventBus.item_picked_up.connect(_on_item_picked_up)
+
+func notify(text: String) -> void:
+	EventBus.notification.emit(text)
+
+func set_flag(flag: String, value: bool = true) -> void:
+	GameState.set_flag(flag, value)
+	EventBus.save_requested.emit()
+
+func _on_item_picked_up(item_id: String, _amount: int) -> void:
+	last_picked_item = item_id
+
+func instance_at(script: Script, node_name: String, position: Vector3, parent: Node = null) -> Node:
+	var node: Node = script.new()
+	node.name = node_name
+	var target: Node = parent if parent != null else self
+	target.add_child(node)
+	if node is Node3D:
+		(node as Node3D).global_position = position
+	return node
+
+func cleanup_children_in_group(group: String) -> void:
+	for child in get_children():
+		if child.is_in_group(group):
+			child.queue_free()

@@ -1,1 +1,97 @@
-ZXh0ZW5kcyBTY2VuZVRyZWUKCiMjIEhlYWRsZXNzIHZhbGlkYXRpb24gZm9yIHRoZSB3aXJlZCBhc3NldCBsYXllci4KIyMgUnVuOiBnb2RvdCAtLWhlYWRsZXNzIC0tcGF0aCAuIC0tc2NyaXB0IHJlczovL3Rvb2xzL3Ntb2tlX2Fzc2V0X3dpcmluZy5nZAoKY29uc3QgWk9ORVM6IEFycmF5W1N0cmluZ10gPSBbCgkiU3Vid2F5X1NhZmVIb3VzZSIsCgkiQXNoZmFsbF9PdXRza2lydHMiLAoJIkRpc3RyaWN0XzFfUnVpbnMiLAoJIkxhYl9DaGVja3BvaW50X0FyZW5hIiwKXQoKdmFyIF9lcnJvcnM6IEFycmF5W1N0cmluZ10gPSBbXQoKCmZ1bmMgX2luaXRpYWxpemUoKSAtPiB2b2lkOgoJY2FsbF9kZWZlcnJlZCgiX3J1biIpCgoKZnVuYyBfcnVuKCkgLT4gdm9pZDoKCXZhciBtYW5pZmVzdDogTm9kZSA9IHJvb3QuZ2V0X25vZGVfb3JfbnVsbCgiQXNzZXRNYW5pZmVzdCIpCgl2YXIgbG9hZGVyOiBOb2RlID0gcm9vdC5nZXRfbm9kZV9vcl9udWxsKCJBc3NldFBhY2tMb2FkZXIiKQoJdmFyIGJhbms6IE5vZGUgPSByb290LmdldF9ub2RlX29yX251bGwoIk1hdGVyaWFsUHJlc2V0QmFuayIpCglpZiBtYW5pZmVzdCA9PSBudWxsIG9yIGxvYWRlciA9PSBudWxsIG9yIGJhbmsgPT0gbnVsbDoKCQlfZXJyb3JzLmFwcGVuZCgibWlzc2luZyBhc3NldCBhdXRvbG9hZCIpCgkJX2ZpbmlzaCgpCgkJcmV0dXJuCgoJdmFyIGF1ZGlvX2RiOiBOb2RlID0gcm9vdC5nZXRfbm9kZV9vcl9udWxsKCJBdWRpb0RhdGFiYXNlIikKCWlmIGF1ZGlvX2RiID09IG51bGw6CgkJX2Vycm9ycy5hcHBlbmQoIm1pc3NpbmcgQXVkaW9EYXRhYmFzZSBhdXRvbG9hZCIpCgllbHNlOgoJCXZhciBjdWVzOiBBcnJheSA9IGF1ZGlvX2RiLmNhbGwoImdldF9hbGxfY3VlcyIpCgkJcHJpbnQoImF1ZGlvIGN1ZXM6ICIsIGN1ZXMuc2l6ZSgpKQoJCWlmIGN1ZXMuc2l6ZSgpIDwgMTMwOgoJCQlfZXJyb3JzLmFwcGVuZCgiZXhwZWN0ZWQgMTMwKyBhdWRpbyBjdWVzLCBnb3QgJWQiICUgY3Vlcy5zaXplKCkpCgoJdmFyIG1hbmlmZXN0X3JlcG9ydDogRGljdGlvbmFyeSA9IG1hbmlmZXN0LmNhbGwoInJlcG9ydCIpCglwcmludCgibWFuaWZlc3Q6ICIsIG1hbmlmZXN0X3JlcG9ydCkKCXZhciBsb2FkZXJfcmVwb3J0OiBEaWN0aW9uYXJ5ID0gbG9hZGVyLmNhbGwoInJlcG9ydCIpCglwcmludCgicGFja3M6ICIsIGxvYWRlcl9yZXBvcnQuZ2V0KCJjb3VudCIpLCAiIGNvbmZpZ3VyZWQ7IHRvdGFsIGJ5dGVzICIsIGxvYWRlcl9yZXBvcnQuZ2V0KCJ0b3RhbF9ieXRlcyIpKQoJaWYgaW50KGxvYWRlcl9yZXBvcnQuZ2V0KCJjb3VudCIsIDApKSAhPSA4OgoJCV9lcnJvcnMuYXBwZW5kKCJleHBlY3RlZCA4IGNvbmZpZ3VyZWQgcGFja3MiKQoKCXZhciBncmFwaGljczogTm9kZSA9IHJvb3QuZ2V0X25vZGVfb3JfbnVsbCgiR3JhcGhpY3NTZXR0aW5nc01hbmFnZXIiKQoJaWYgZ3JhcGhpY3MgPT0gbnVsbDoKCQlfZXJyb3JzLmFwcGVuZCgibWlzc2luZyBHcmFwaGljc1NldHRpbmdzTWFuYWdlciBhdXRvbG9hZCIpCgllbHNlOgoJCWZvciBwcmVzZXRfaW5kZXggaW4gWzAsIDIsIDFdOgoJCQlncmFwaGljcy5jYWxsKCJhcHBseV9wcmVzZXQiLCBwcmVzZXRfaW5kZXgpCgkJCXZhciBleHBlY3RlZF90aWVyOiBTdHJpbmcgPSBtYW5pZmVzdC5jYWxsKCJ0aWVyX25hbWUiLCBwcmVzZXRfaW5kZXgpCgkJCXZhciBhY3R1YWxfdGllcjogU3RyaW5nID0gbWFuaWZlc3QuY2FsbCgiY3VycmVudF90aWVyIikKCQkJdmFyIG1hdGVyaWFsX3RpZXI6IFN0cmluZyA9IFN0cmluZyhiYW5rLmNhbGwoInJlcG9ydCIpLmdldCgidGllciIsICIiKSkKCQkJcHJpbnQoInByZXNldCAiLCBwcmVzZXRfaW5kZXgsICI6ICIsIGFjdHVhbF90aWVyLCAiIC8gIiwgbWF0ZXJpYWxfdGllcikKCQkJaWYgYWN0dWFsX3RpZXIgIT0gZXhwZWN0ZWRfdGllciBvciBtYXRlcmlhbF90aWVyICE9IGV4cGVjdGVkX3RpZXI6CgkJCQlfZXJyb3JzLmFwcGVuZCgidGllciBtaXNtYXRjaCBmb3IgcHJlc2V0ICVkIiAlIHByZXNldF9pbmRleCkKCgl2YXIgcm91dGVyOiBOb2RlID0gcm9vdC5nZXRfbm9kZV9vcl9udWxsKCJab25lUm91dGVyIikKCWlmIHJvdXRlciA9PSBudWxsOgoJCV9lcnJvcnMuYXBwZW5kKCJtaXNzaW5nIFpvbmVSb3V0ZXIgYXV0b2xvYWQiKQoJCV9maW5pc2goKQoJCXJldHVybgoKCWZvciB6b25lIGluIFpPTkVTOgoJCXJvdXRlci5jYWxsKCJnb3RvX3pvbmUiLCB6b25lKQoJCWF3YWl0IF93YWl0X2ZyYW1lcyg0KQoJCXZhciB6b25lX25vZGU6IE5vZGUgPSByb3V0ZXIuZ2V0KCJjdXJyZW50X3pvbmVfbm9kZSIpIGFzIE5vZGUKCQlpZiB6b25lX25vZGUgPT0gbnVsbDoKCQkJX2Vycm9ycy5hcHBlbmQoInpvbmUgZGlkIG5vdCBsb2FkOiAlcyIgJSB6b25lKQoJCQljb250aW51ZQoJCXZhciB3aXJlZDogTm9kZSA9IHpvbmVfbm9kZS5nZXRfbm9kZV9vcl9udWxsKCJXaXJlZEFzc2V0U2xvdF8lcyIgJSB6b25lKQoJCWlmIHdpcmVkID09IG51bGw6CgkJCV9lcnJvcnMuYXBwZW5kKCJtaXNzaW5nIHdpcmVkIGFzc2V0IHNsb3Q6ICVzIiAlIHpvbmUpCgkJdmFyIHBhY2tfcGF0aDogVmFyaWFudCA9IHpvbmVfbm9kZS5nZXRfbWV0YSgiYXVkaW9fcGFja19wYXRoIiwgIiIpCgkJaWYgU3RyaW5nKHBhY2tfcGF0aCkgPT0gIiI6CgkJCV9lcnJvcnMuYXBwZW5kKCJtaXNzaW5nIHpvbmUgYXVkaW8gcGFjazogJXMiICUgem9uZSkKCQl2YXIgbWF0ZXJpYWxfcmVwb3J0OiBEaWN0aW9uYXJ5ID0gYmFuay5jYWxsKCJyZXBvcnQiKQoJCXByaW50KCJ6b25lICVzOiB0aWVyPSVzIHNsb3RzPSVkIiAlIFt6b25lLCBtYXRlcmlhbF9yZXBvcnQuZ2V0KCJ0aWVyIiwgIj8iKSwgbWF0ZXJpYWxfcmVwb3J0LmdldCgic2xvdHNfaW5fc2NlbmUiLCAwKV0pCgkJaWYgaW50KG1hdGVyaWFsX3JlcG9ydC5nZXQoInNsb3RzX2luX3NjZW5lIiwgMCkpIDw9IDA6CgkJCV9lcnJvcnMuYXBwZW5kKCJubyB3aXJlZCBtYXRlcmlhbCBzbG90cyBpbiAlcyIgJSB6b25lKQoKCV9maW5pc2goKQoKCmZ1bmMgX3dhaXRfZnJhbWVzKGNvdW50OiBpbnQpIC0+IHZvaWQ6Cglmb3IgX2luZGV4IGluIHJhbmdlKGNvdW50KToKCQlhd2FpdCBwcm9jZXNzX2ZyYW1lCgoKZnVuYyBfZmluaXNoKCkgLT4gdm9pZDoKCWlmIF9lcnJvcnMuaXNfZW1wdHkoKToKCQlwcmludCgiU01PS0UgT0siKQoJCXF1aXQoMCkKCWVsc2U6CgkJZm9yIG1lc3NhZ2UgaW4gX2Vycm9yczoKCQkJcHVzaF9lcnJvcihtZXNzYWdlKQoJCXF1aXQoMSkK
+extends SceneTree
+
+## Headless validation for the wired asset layer.
+## Run: godot --headless --path . --script res://tools/smoke_asset_wiring.gd
+
+const ZONES: Array[String] = [
+	"Subway_SafeHouse",
+	"Ashfall_Outskirts",
+	"District_1_Ruins",
+	"Lab_Checkpoint_Arena",
+]
+
+var _errors: Array[String] = []
+
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+
+func _run() -> void:
+	var manifest: Node = root.get_node_or_null("AssetManifest")
+	var loader: Node = root.get_node_or_null("AssetPackLoader")
+	var bank: Node = root.get_node_or_null("MaterialPresetBank")
+	if manifest == null or loader == null or bank == null:
+		_errors.append("missing asset autoload")
+		_finish()
+		return
+
+	var audio_db: Node = root.get_node_or_null("AudioDatabase")
+	if audio_db == null:
+		_errors.append("missing AudioDatabase autoload")
+	else:
+		var cues: Array = audio_db.call("get_all_cues")
+		print("audio cues: ", cues.size())
+		if cues.size() < 130:
+			_errors.append("expected 130+ audio cues, got %d" % cues.size())
+
+	var manifest_report: Dictionary = manifest.call("report")
+	print("manifest: ", manifest_report)
+	var loader_report: Dictionary = loader.call("report")
+	print("packs: ", loader_report.get("count"), " configured; total bytes ", loader_report.get("total_bytes"))
+	if int(loader_report.get("count", 0)) != 8:
+		_errors.append("expected 8 configured packs")
+
+	var graphics: Node = root.get_node_or_null("GraphicsSettingsManager")
+	if graphics == null:
+		_errors.append("missing GraphicsSettingsManager autoload")
+	else:
+		for preset_index in [0, 2, 1]:
+			graphics.call("apply_preset", preset_index)
+			var expected_tier: String = manifest.call("tier_name", preset_index)
+			var actual_tier: String = manifest.call("current_tier")
+			var material_tier: String = String(bank.call("report").get("tier", ""))
+			print("preset ", preset_index, ": ", actual_tier, " / ", material_tier)
+			if actual_tier != expected_tier or material_tier != expected_tier:
+				_errors.append("tier mismatch for preset %d" % preset_index)
+
+	var router: Node = root.get_node_or_null("ZoneRouter")
+	if router == null:
+		_errors.append("missing ZoneRouter autoload")
+		_finish()
+		return
+
+	for zone in ZONES:
+		router.call("goto_zone", zone)
+		await _wait_frames(4)
+		var zone_node: Node = router.get("current_zone_node") as Node
+		if zone_node == null:
+			_errors.append("zone did not load: %s" % zone)
+			continue
+		var wired: Node = zone_node.get_node_or_null("WiredAssetSlot_%s" % zone)
+		if wired == null:
+			_errors.append("missing wired asset slot: %s" % zone)
+		var pack_path: Variant = zone_node.get_meta("audio_pack_path", "")
+		if String(pack_path) == "":
+			_errors.append("missing zone audio pack: %s" % zone)
+		var material_report: Dictionary = bank.call("report")
+		print("zone %s: tier=%s slots=%d" % [zone, material_report.get("tier", "?"), material_report.get("slots_in_scene", 0)])
+		if int(material_report.get("slots_in_scene", 0)) <= 0:
+			_errors.append("no wired material slots in %s" % zone)
+
+	_finish()
+
+
+func _wait_frames(count: int) -> void:
+	for _index in range(count):
+		await process_frame
+
+
+func _finish() -> void:
+	if _errors.is_empty():
+		print("SMOKE OK")
+		quit(0)
+	else:
+		for message in _errors:
+			push_error(message)
+		quit(1)
