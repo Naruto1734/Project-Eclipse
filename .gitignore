@@ -1,13 +1,1 @@
-# Godot 4 generated import cache and local editor state
-.godot/
-*.import
-
-# Exported binaries are attached to GitHub Releases, not committed
-builds/
-
-# OS / editor noise
-Thumbs.db
-.DS_Store
-*.tmp
-*.log
-*.bak
+IyBHb2RvdCA0IGdlbmVyYXRlZCBpbXBvcnQgY2FjaGUgYW5kIGxvY2FsIGVkaXRvciBzdGF0ZQouZ29kb3QvCiouaW1wb3J0CiFhc3NldHMvKiovKi5pbXBvcnQKCiMgRXhwb3J0ZWQgYmluYXJpZXMgYXJlIGF0dGFjaGVkIHRvIEdpdEh1YiBSZWxlYXNlcywgbm90IGNvbW1pdHRlZApidWlsZHMvCgojIExhcmdlIGFzc2V0IGJhbmtzIGFyZSBnZW5lcmF0ZWQgaW4gQ0kgYnkgdG9vbHMvZ2VuZXJhdGVfYXNzZXRfYmFua3MucHkKYXNzZXRzL3BhY2tzLyouYmFuawoKIyBPUyAvIGVkaXRvciBub2lzZQpUaHVtYnMuZGIKLkRTX1N0b3JlCioudG1wCioubG9nCiouYmFrCg==
