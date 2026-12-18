@@ -127,12 +127,13 @@ iOS export requires macOS, Xcode, command-line tools and Godot iOS export templa
 2. Open **Project → Export → iOS - Alpha 1.0**.
 3. Confirm the same `include_filter="assets/*,assets/**/*"` so banks are exported.
 4. Set your Apple developer team, bundle ID and signing identity/provisioning profile.
-5. Confirm `application/min_ios_version="15.0"`. This sets `MinimumOSVersion=15.0` with no maximum version, so every iOS 15.x device and all later iOS releases are supported.
-6. For an unsigned Sideloadly IPA, export the Xcode project only, build with `CODE_SIGNING_ALLOWED=NO`, and zip `Payload/` into `ProjectEclipseAlpha1.ipa`. CI performs these steps automatically.
-7. Export to `builds/ios/`.
-8. Test on at least one iOS 15.0 device and one device on the latest iOS release. The deployment target has no upper bound.
-9. Verify the IPA is larger than 524,288,000 bytes.
-10. Use instrumentation to verify texture memory stays predictable during repeated zone transitions; banks are file-backed and are not fully loaded into RAM.
+5. **Set `rendering/renderer/rendering_method="gl_compatibility"` and `rendering/renderer/rendering_method.mobile="gl_compatibility"` before the iOS export.** Godot 4.3's Mobile/Metal renderer requires Apple A12 or newer; an iPhone 7 (A10) crashes at launch with the Mobile renderer. The Compatibility renderer (OpenGL ES 3) supports A7+ devices. CI applies this patch automatically for the iOS job; Android keeps the Mobile renderer.
+6. Confirm `application/min_ios_version="15.0"`. This sets `MinimumOSVersion=15.0` with no maximum version, so every iOS 15.x device and all later iOS releases are supported.
+7. For an unsigned Sideloadly IPA, export the Xcode project only, build with `CODE_SIGNING_ALLOWED=NO`, and zip `Payload/` into `ProjectEclipseAlpha1.ipa`. CI performs these steps automatically.
+8. Export to `builds/ios/`.
+9. Test on an iPhone 7 / iOS 15.8.8 device (Compatibility renderer path) and on a device running the latest iOS. The deployment target has no upper bound.
+10. Verify the IPA is larger than 524,288,000 bytes.
+11. Use instrumentation to verify texture memory stays predictable during repeated zone transitions; banks are file-backed and are not fully loaded into RAM.
 
 ## 6. Validate zone cleanup
 

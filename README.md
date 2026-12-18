@@ -7,7 +7,7 @@ Godot 4.x mobile-first 3D action-survival RPG scaffold. Alpha 1.0 runs with proc
 - Four discrete maps: `Subway_SafeHouse`, `Ashfall_Outskirts`, `District_1_Ruins`, `Lab_Checkpoint_Arena`.
 - Touch HUD plus PC keyboard/mouse through one named InputMap action set.
 - Health, stats, inventory, weapons, Aberrant AI, pet commands and modular boss phases.
-- Low/Medium/High material/texture and post-FX presets for the Godot Mobile renderer.
+- Low/Medium/High material/texture and post-FX presets; Mobile renderer on Android, Compatibility renderer on iOS for pre-A12 devices such as iPhone 7.
 - Manifest-wired textures, zone model slots, six-way audio variations and generated 500 MB+ asset banks.
 - JSON save/load, skills, player/pet gear, weapon upgrades and an ad-free Custom Store with simulated purchase hooks.
 - Full `AudioManager`/`AudioDatabase` bus architecture with procedural fallbacks for every documented cue.

@@ -23,7 +23,7 @@ Both assets pass the CI 500 MB gate (> 524,288,000 bytes). The APK came from bui
 ### Build notes
 
 - `project_eclipse_alpha1.apk` — Android 12+ (API 31+), arm64-v8a, **signed with an auto-generated CI test key** so it is installable and playable via `adb install -r` or an APK installer. It is not for Play Store distribution; re-sign with your own keystore for release.
-- `ProjectEclipseAlpha1.ipa` — **unsigned iOS export**, ready to sign and sideload with Sideloadly. It cannot be installed directly from the App Store; Sideloadly will apply your Apple ID signing before installation.
+- `ProjectEclipseAlpha1.ipa` — **unsigned iOS export**, ready to sign and sideload with Sideloadly. It cannot be installed directly from the App Store; Sideloadly will apply your Apple ID signing before installation. The iOS job patches the project to the **Compatibility renderer** because Godot 4.3's Mobile/Metal renderer requires Apple A12+; this is what allows iPhone 7 (A10) / iOS 15.8.8 to launch. Android keeps the Mobile renderer.
 
 ### Known limitations
 

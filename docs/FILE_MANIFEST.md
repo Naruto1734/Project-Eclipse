@@ -10,7 +10,7 @@ Every file in `Project_Eclipse/` and what it does. Alpha runs with zero external
 | `CLAUDE.md` | Build rules and canon: story, four-map flow, input/audio/graphics contracts, monetization rule, definition of done. |
 | `README.md` | Overview, run instructions, map flow, input summary and links to the other docs. |
 | `.gitignore` | Excludes Godot's generated `.godot/` cache, `.import` files, exported `builds/` and OS noise so only source is committed. |
-| `export_presets.cfg` | Android 12+ (min SDK 31, arm64 only, no internet/ad permissions) and iOS 15+ through current iOS (arm64) export presets. |
+| `export_presets.cfg` | Android 12+ (min SDK 31, arm64 only, no internet/ad permissions) and iOS 15+ through current iOS (arm64) export presets; CI switches iOS to the Compatibility renderer so pre-A12 devices such as iPhone 7 can launch. |
 | `icon.svg` | Procedural app icon used by `project.godot`. |
 | `builds/.gdignore` | Keeps exported APK/IPA output out of Godot's resource import. |
 
