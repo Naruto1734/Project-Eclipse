@@ -6,7 +6,7 @@ Alpha 1.0 is playable without these steps: procedural geometry and synthesized a
 
 1. Install Godot 4.3+ with export templates.
 2. Open `Project_Eclipse/project.godot`.
-3. Confirm **Project → Project Settings → Rendering → Renderer → Rendering Method** is `Mobile`.
+3. The source default is `Mobile`. Keep it for Android, PC and the A12+ iOS build; CI patches a separate `gl_compatibility` iOS 15 build (see section 5).
 4. Confirm the autoload order matches `project.godot`:
 
    `EventBus`, `GameState`, `AssetManifest`, `AssetPackLoader`, `MaterialPresetBank`, `AudioDatabase`, `AudioManager`, `GraphicsSettingsManager`, `StoreManager`, `SaveManager`, `InputRouter`, `ZoneRouter`.
@@ -126,13 +126,13 @@ iOS export requires macOS, Xcode, command-line tools and Godot iOS export templa
 1. Generate asset banks (section 2) unless GitHub Actions already did it.
 2. Open **Project → Export → iOS - Alpha 1.0**.
 3. Confirm the same `include_filter="assets/*,assets/**/*"` so banks are exported.
-4. Set your Apple developer team, bundle ID and signing identity/provisioning profile.
-5. **Set `rendering/renderer/rendering_method="gl_compatibility"` and `rendering/renderer/rendering_method.mobile="gl_compatibility"` before the iOS export.** Godot 4.3's Mobile/Metal renderer requires Apple A12 or newer; an iPhone 7 (A10) crashes at launch with the Mobile renderer. The Compatibility renderer (OpenGL ES 3) supports A7+ devices. CI applies this patch automatically for the iOS job; Android keeps the Mobile renderer.
+4. Set your Apple developer team, bundle ID and signing identity/provisioning profile. CI exports two unsigned variants with distinct bundle IDs so both can be installed side by side: `com.eclipse.ashfall.breach.ios15` (**Alpha 1.0 for iOS 15**) and `com.eclipse.ashfall.breach.a12plus` (**A12+ Mobile**).
+5. **Build two renderer variants.** For the iOS 15 build, set `rendering/renderer/rendering_method="gl_compatibility"` and `rendering/renderer/rendering_method.mobile="gl_compatibility"`. Godot 4.3's Mobile/Metal renderer requires Apple A12 or newer; an iPhone 7 (A10) crashes at launch with the Mobile renderer, while the Compatibility renderer (OpenGL ES 3) supports A7+ devices. For the A12+ build, keep both settings at `mobile`. CI applies both patches automatically; Android always keeps the Mobile renderer.
 6. Confirm `application/min_ios_version="15.0"`. This sets `MinimumOSVersion=15.0` with no maximum version, so every iOS 15.x device and all later iOS releases are supported.
-7. For an unsigned Sideloadly IPA, export the Xcode project only, build with `CODE_SIGNING_ALLOWED=NO`, and zip `Payload/` into `ProjectEclipseAlpha1.ipa`. CI performs these steps automatically.
+7. For unsigned Sideloadly IPAs, export the Xcode project only, build with `CODE_SIGNING_ALLOWED=NO`, and zip `Payload/` into `ProjectEclipseAlpha1_iOS15.ipa` and `ProjectEclipseAlpha1_A12Plus.ipa`. CI performs these steps automatically.
 8. Export to `builds/ios/`.
-9. Test on an iPhone 7 / iOS 15.8.8 device (Compatibility renderer path) and on a device running the latest iOS. The deployment target has no upper bound.
-10. Verify the IPA is larger than 524,288,000 bytes.
+9. Test the iOS 15 IPA on an iPhone 7 / iOS 15.8.8 device and the A12+ IPA on an iPhone XS/XR or newer. Also test at least one device on the latest iOS. The deployment target has no upper bound.
+10. Verify each IPA is larger than 524,288,000 bytes.
 11. Use instrumentation to verify texture memory stays predictable during repeated zone transitions; banks are file-backed and are not fully loaded into RAM.
 
 ## 6. Validate zone cleanup

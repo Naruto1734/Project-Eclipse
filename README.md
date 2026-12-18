@@ -12,6 +12,15 @@ Godot 4.x mobile-first 3D action-survival RPG scaffold. Alpha 1.0 runs with proc
 - JSON save/load, skills, player/pet gear, weapon upgrades and an ad-free Custom Store with simulated purchase hooks.
 - Full `AudioManager`/`AudioDatabase` bus architecture with procedural fallbacks for every documented cue.
 
+## Mobile release variants
+
+The `alpha-1.0` release publishes two unsigned iOS IPAs with different bundle identifiers, so both can be installed side by side:
+
+- `ProjectEclipseAlpha1_iOS15.ipa` — **Alpha 1.0 for iOS 15**; Compatibility renderer for iPhone 7 / iOS 15.8.8 and other pre-A12 devices.
+- `ProjectEclipseAlpha1_A12Plus.ipa` — **A12+ Mobile**; Mobile/Metal renderer for iPhone XS/XR and newer.
+
+Both declare iOS 15.0 as the minimum version with no upper bound. Android keeps the Mobile renderer.
+
 ## Run
 
 1. Install Godot 4.3 or newer.

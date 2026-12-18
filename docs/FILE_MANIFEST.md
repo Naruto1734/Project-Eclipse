@@ -6,11 +6,11 @@ Every file in `Project_Eclipse/` and what it does. Alpha runs with zero external
 
 | File | Purpose |
 | --- | --- |
-| `project.godot` | Godot project config: Mobile renderer, autoload order, all named InputMap actions (PC + touch + gamepad), 1280×720 canvas, Android/iOS-friendly defaults. |
+| `project.godot` | Godot project config: source default Mobile renderer (CI patches the iOS 15 IPA to Compatibility), autoload order, all named InputMap actions (PC + touch + gamepad), 1280×720 canvas, Android/iOS-friendly defaults. |
 | `CLAUDE.md` | Build rules and canon: story, four-map flow, input/audio/graphics contracts, monetization rule, definition of done. |
 | `README.md` | Overview, run instructions, map flow, input summary and links to the other docs. |
 | `.gitignore` | Excludes Godot's generated `.godot/` cache, `.import` files, exported `builds/` and OS noise so only source is committed. |
-| `export_presets.cfg` | Android 12+ (min SDK 31, arm64 only, no internet/ad permissions) and iOS 15+ through current iOS (arm64) export presets; CI switches iOS to the Compatibility renderer so pre-A12 devices such as iPhone 7 can launch. |
+| `export_presets.cfg` | Android 12+ (min SDK 31, arm64 only, no internet/ad permissions) and iOS 15+ through current iOS (arm64) export presets; CI emits two iOS IPAs with distinct bundle IDs: Compatibility renderer for iOS 15 / pre-A12 devices and Mobile renderer for A12+ devices. |
 | `icon.svg` | Procedural app icon used by `project.godot`. |
 | `builds/.gdignore` | Keeps exported APK/IPA output out of Godot's resource import. |
 
@@ -29,7 +29,7 @@ Every file in `Project_Eclipse/` and what it does. Alpha runs with zero external
 
 | File | Purpose |
 | --- | --- |
-| `workflows/build-alpha.yml` | GitHub Actions workflow: installs Godot 4.3 + export templates, exports the Android APK on Linux and the unsigned iOS IPA on macOS, then publishes both to the `alpha-1.0` GitHub Release. |
+| `workflows/build-alpha.yml` | GitHub Actions workflow: installs Godot 4.3 + export templates, exports the Android APK on Linux and two unsigned iOS IPAs on macOS (iOS 15 Compatibility + A12+ Mobile), then publishes all three to the `alpha-1.0` GitHub Release. |
 
 ## `scenes/`
 

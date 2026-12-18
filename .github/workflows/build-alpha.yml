@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       only_ios:
-        description: "Build and publish only the unsigned IPA"
+        description: "Build and publish only the unsigned iOS IPAs"
         required: false
         default: "false"
         type: choice
@@ -217,9 +217,32 @@ jobs:
           if-no-files-found: error
 
   ios:
-    name: Export unsigned iOS IPA
+    name: Export unsigned iOS IPA (${{ matrix.label }})
     if: ${{ inputs.only_android != 'true' }}
     runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: "Alpha 1.0 for iOS 15"
+            slug: ios15
+            renderer: gl_compatibility
+            app_name: "Alpha 1.0 for iOS 15"
+            bundle_id: "com.eclipse.ashfall.breach.ios15"
+            ipa_name: ProjectEclipseAlpha1_iOS15.ipa
+            artifact: ios-ipa-ios15
+          - label: "A12+ Mobile"
+            slug: a12plus
+            renderer: mobile
+            app_name: "Alpha 1.0 A12+"
+            bundle_id: "com.eclipse.ashfall.breach.a12plus"
+            ipa_name: ProjectEclipseAlpha1_A12Plus.ipa
+            artifact: ios-ipa-a12plus
+    env:
+      IOS_RENDERER: ${{ matrix.renderer }}
+      APP_NAME: ${{ matrix.app_name }}
+      BUNDLE_ID: ${{ matrix.bundle_id }}
+      IPA_NAME: ${{ matrix.ipa_name }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -247,44 +270,63 @@ jobs:
           cp -r /tmp/godot_templates/templates/. "$IOS_TEMPLATES/"
           "$GODOT" --version
 
-      - name: Prepare iOS compatibility renderer and unsigned export preset
+      - name: Prepare iOS renderer and unsigned export preset
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
+          import os
+          import re
           from pathlib import Path
+
+          renderer = os.environ["IOS_RENDERER"]
+          app_name = os.environ["APP_NAME"]
+          bundle_id = os.environ["BUNDLE_ID"]
+
           preset = Path('export_presets.cfg')
           text = preset.read_text()
-          marker = '\n[preset.1]\n'
-          if marker not in text:
+          if '\n[preset.1]\n' not in text:
               raise SystemExit('iOS preset marker not found')
-          # Godot 4.3 requires a non-empty team id for iOS export validation.
-          text = text.replace('application/app_store_team_id=""', 'application/app_store_team_id="ABCDE12345"', 1)
-          # Export Xcode project only; we package an unsigned IPA ourselves for Sideloadly.
-          text = text.replace('application/export_project_only=false', 'application/export_project_only=true', 1)
+          replacements = (
+              ('application/app_store_team_id=""', 'application/app_store_team_id="ABCDE12345"'),
+              ('application/export_project_only=false', 'application/export_project_only=true'),
+              (
+                  'application/bundle_identifier="com.eclipse.ashfall.breach"',
+                  'application/bundle_identifier="%s"' % bundle_id,
+              ),
+          )
+          for old, new in replacements:
+              if old not in text:
+                  raise SystemExit('preset setting not found: ' + old)
+              text = text.replace(old, new, 1)
           preset.write_text(text)
 
-          # Godot 4.3 Mobile/Metal requires Apple A12+. iPhone 7 (A10) and other
-          # pre-A12 devices need the Compatibility renderer (OpenGL ES 3).
+          # Godot 4.3 Mobile/Metal requires Apple A12+. The iOS 15 variant uses
+          # the Compatibility renderer (OpenGL ES 3) for iPhone 7 (A10) and
+          # older devices; the A12+ variant keeps the Mobile/Metal renderer.
           project = Path('project.godot')
           godot = project.read_text()
-          for old, new in (
-              ('renderer/rendering_method="mobile"', 'renderer/rendering_method="gl_compatibility"'),
-              ('renderer/rendering_method.mobile="mobile"', 'renderer/rendering_method.mobile="gl_compatibility"'),
-          ):
-              if old not in godot:
-                  raise SystemExit('renderer setting not found: ' + old)
-              godot = godot.replace(old, new, 1)
+          for key in ('renderer/rendering_method', 'renderer/rendering_method.mobile'):
+              pattern = r'(?m)^' + re.escape(key) + r'="[^"]*"'
+              if not re.search(pattern, godot):
+                  raise SystemExit('renderer setting not found: ' + key)
+              godot = re.sub(pattern, key + '="' + renderer + '"', godot, count=1)
+          old_name = 'config/name="Project Eclipse - The Ashfall Breach"'
+          if old_name not in godot:
+              raise SystemExit('project name setting not found')
+          godot = godot.replace(old_name, 'config/name="%s"' % app_name, 1)
           project.write_text(godot)
+          print('iOS variant:', app_name, bundle_id, renderer)
           PY
-          grep -q 'renderer/rendering_method="gl_compatibility"' project.godot
+          grep -q "renderer/rendering_method=\"$IOS_RENDERER\"" project.godot
+          grep -q "renderer/rendering_method.mobile=\"$IOS_RENDERER\"" project.godot
 
       - name: Export iOS Xcode project
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p builds/ios
-          "$GODOT" --headless --path . --export-release "iOS - Alpha 1.0" "$(pwd)/builds/ios/ProjectEclipseAlpha1.ipa"
+          "$GODOT" --headless --path . --export-release "iOS - Alpha 1.0" "$(pwd)/builds/ios/$IPA_NAME"
           ls -la builds/ios/
 
       - name: Build unsigned IPA
@@ -325,14 +367,14 @@ jobs:
           rm -rf "$PROJ_DIR/Payload"
           mkdir -p "$PROJ_DIR/Payload"
           cp -R "$APP_PATH" "$PROJ_DIR/Payload/"
-          (cd "$PROJ_DIR" && zip -qry ProjectEclipseAlpha1.ipa Payload)
-          ls -lh "$PROJ_DIR/ProjectEclipseAlpha1.ipa"
+          (cd "$PROJ_DIR" && zip -qry "$IPA_NAME" Payload)
+          ls -lh "$PROJ_DIR/$IPA_NAME"
 
       - name: Verify IPA asset size
         shell: bash
         run: |
           set -euo pipefail
-          IPA="builds/ios/ProjectEclipseAlpha1.ipa"
+          IPA="builds/ios/$IPA_NAME"
           SIZE=$(stat -f%z "$IPA")
           echo "IPA size: $SIZE bytes"
           test "$SIZE" -gt 524288000
@@ -341,7 +383,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          IPA="builds/ios/ProjectEclipseAlpha1.ipa"
+          IPA="builds/ios/$IPA_NAME"
           rm -rf /tmp/eclipse_ipa_plist
           mkdir -p /tmp/eclipse_ipa_plist
           unzip -q -o "$IPA" 'Payload/*.app/Info.plist' -d /tmp/eclipse_ipa_plist
@@ -357,36 +399,44 @@ jobs:
       - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
-          name: ios-ipa
-          path: builds/ios/ProjectEclipseAlpha1.ipa
+          name: ${{ matrix.artifact }}
+          path: builds/ios/${{ matrix.ipa_name }}
           if-no-files-found: error
 
   release-ios:
-    name: Publish IPA-first release
+    name: Publish iOS IPAs to release
     needs: [ios]
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Download IPA artifact
+      - name: Download iOS IPA artifacts
         uses: actions/download-artifact@v4
         with:
-          name: ios-ipa
+          pattern: ios-ipa-*
           path: dist
+          merge-multiple: true
 
-      - name: Publish IPA-only release first
+      - name: Publish iOS IPAs to release
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           ls -lh dist
+          IOS15="dist/ProjectEclipseAlpha1_iOS15.ipa"
+          A12PLUS="dist/ProjectEclipseAlpha1_A12Plus.ipa"
+          test -f "$IOS15"
+          test -f "$A12PLUS"
+          TITLE="Alpha 1.0 for iOS 15 + A12+"
           if gh release view alpha-1.0 >/dev/null 2>&1; then
-            gh release upload alpha-1.0 dist/ProjectEclipseAlpha1.ipa --clobber
+            gh release upload alpha-1.0 "$IOS15" "$A12PLUS" --clobber
+            gh release edit alpha-1.0 --title "$TITLE" --notes-file docs/RELEASE_NOTES_ALPHA1.md
+            gh release delete-asset alpha-1.0 ProjectEclipseAlpha1.ipa --yes || true
           else
-            gh release create alpha-1.0 dist/ProjectEclipseAlpha1.ipa \
-              --title "Alpha 1.0" \
+            gh release create alpha-1.0 "$IOS15" "$A12PLUS" \
+              --title "$TITLE" \
               --notes-file docs/RELEASE_NOTES_ALPHA1.md
           fi
 
@@ -416,6 +466,6 @@ jobs:
             gh release upload alpha-1.0 dist/project_eclipse_alpha1.apk --clobber
           else
             gh release create alpha-1.0 dist/project_eclipse_alpha1.apk \
-              --title "Alpha 1.0" \
+              --title "Alpha 1.0 for iOS 15 + A12+" \
               --notes-file docs/RELEASE_NOTES_ALPHA1.md
           fi
