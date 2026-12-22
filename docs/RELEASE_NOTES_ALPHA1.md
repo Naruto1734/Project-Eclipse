@@ -21,11 +21,11 @@ First playable alpha of the Godot 4 3D action-survival RPG. Android keeps the Mo
 
 | Asset | Size | Verification |
 | --- | --- | --- |
-| `project_eclipse_alpha1.apk` | 693,544,207 bytes (661.4 MiB) | APK v2/v3 signing block present; `classes.dex` and `AndroidManifest.xml` present; all 8 `.bank` files under `assets/assets/packs/`. |
-| `ProjectEclipseAlpha1_iOS15.ipa` | 641,751,717 bytes (612.0 MiB) | **Alpha 1.0 for iOS 15**; Compatibility renderer (OpenGL ES 3); bundle `com.eclipse.ashfall.breach.ios15`; `MinimumOSVersion` 15.0; unsigned; valid `Payload/ProjectEclipseAlpha1_iOS15.app`; all 8 banks inside the PCK. |
-| `ProjectEclipseAlpha1_A12Plus.ipa` | 641,751,720 bytes (612.0 MiB) | **A12+ Mobile**; Mobile/Metal renderer; bundle `com.eclipse.ashfall.breach.a12plus`; `MinimumOSVersion` 15.0; unsigned; valid `Payload/ProjectEclipseAlpha1_A12Plus.app`; all 8 banks inside the PCK. |
+| `project_eclipse_alpha1.apk` | 693,546,920 bytes (661.4 MiB) | APK v2/v3 signing block present; `classes.dex` and `AndroidManifest.xml` present; all 8 `.bank` files under `assets/assets/packs/`. |
+| `ProjectEclipseAlpha1_iOS15.ipa` | 641,753,723 bytes (612.0 MiB) | **Alpha 1.0 for iOS 15**; Compatibility renderer (OpenGL ES 3); bundle `com.eclipse.ashfall.breach.ios15`; `MinimumOSVersion` 15.0; unsigned; valid `Payload/ProjectEclipseAlpha1_iOS15.app`; all 8 banks inside the PCK. |
+| `ProjectEclipseAlpha1_A12Plus.ipa` | 641,753,796 bytes (612.0 MiB) | **A12+ Mobile**; Mobile/Metal renderer; bundle `com.eclipse.ashfall.breach.a12plus`; `MinimumOSVersion` 15.0; unsigned; valid `Payload/ProjectEclipseAlpha1_A12Plus.app`; all 8 banks inside the PCK. |
 
-All three assets pass the CI 500 MB gate (> 524,288,000 bytes). Latest iOS variants were verified from build run `50243662327`; this release is refreshed by the latest workflow run that publishes APK + both iOS IPAs.
+All three assets pass the CI 500 MB gate (> 524,288,000 bytes) and were published by build run `51087541566` with the BGMI/GTA-style controls update.
 
 ### Build notes
 
