@@ -45,11 +45,12 @@ The source checkout runs without the large banks; CI generates them before mobil
 | --- | --- | --- |
 | Move | `WASD` | Left virtual stick |
 | Sprint | `Shift` | Push stick past outer ring |
-| Dodge | `Space` | Dodge button |
-| Aim | Right mouse | Aim stick |
-| Fire | Left mouse | Fire button |
+| Jump | `Space` | Jump button |
+| Dodge | `Alt` / `V` | Dodge button |
+| Look / aim | Hold RMB + mouse | Drag right-side look pad |
+| Fire | LMB | Fire button |
 | Reload | `R` | Reload button |
-| Weapon slots | `1`–`5` | Cycle button |
+| Weapon slots | `1`–`5` / wheel | Weapon cycle button |
 | Interact | `E` | Context button |
 | Medkit / drink | `Q` / `F` | Quick-tap icons |
 | Tame / command | `T` / `G` | Tame / Command buttons |

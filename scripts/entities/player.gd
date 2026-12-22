@@ -392,10 +392,18 @@ func _router_bool(property_name: String) -> bool:
 
 
 func _update_aim_and_camera(delta: float) -> void:
-	var aim_stick := InputRouter.get_aim_vector()
-	if aim_stick.length_squared() > 0.01:
-		_camera_yaw -= aim_stick.x * delta * 2.6
-		_camera_pitch = clampf(_camera_pitch - aim_stick.y * delta * 1.9, -0.95, 0.55)
+	# Right-stick / touch-drag look (BGMI/GTA-style): horizontal = yaw, vertical = pitch.
+	var look := InputRouter.get_aim_vector()
+	if look.length_squared() > 0.01:
+		_camera_yaw -= look.x * delta * 2.8
+		_camera_pitch = clampf(_camera_pitch - look.y * delta * 2.1, -0.95, 0.55)
+	# Discrete look delta from touch-drag area (pixels-per-frame scaled by router).
+	var look_delta: Vector2 = Vector2.ZERO
+	if InputRouter != null and "look_delta" in InputRouter:
+		look_delta = InputRouter.look_delta
+	if look_delta.length_squared() > 0.001:
+		_camera_yaw -= look_delta.x * 0.0045
+		_camera_pitch = clampf(_camera_pitch - look_delta.y * 0.0040, -0.95, 0.55)
 	_update_camera(delta)
 
 
@@ -437,6 +445,8 @@ func _update_camera(_delta: float) -> void:
 
 
 func _set_aiming(value: bool) -> void:
+	# BGMI/GTA-style: hold RMB/aim to enter ADS and capture mouse for look.
+	# On touch, aiming is a state only (no mouse capture).
 	if value == _aiming_active:
 		return
 	_aiming_active = value

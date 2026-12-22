@@ -2,6 +2,7 @@ class_name HUD
 extends CanvasLayer
 
 const VIRTUAL_JOYSTICK_SCRIPT: GDScript = preload("res://scripts/ui/virtual_joystick.gd")
+const TOUCH_LOOK_PAD_SCRIPT: GDScript = preload("res://scripts/ui/touch_look_pad.gd")
 const GAME_MENU_SCRIPT: GDScript = preload("res://scripts/ui/game_menu.gd")
 
 var _root: Control
@@ -22,7 +23,7 @@ var _boss_name_label: Label
 var _boss_bar: ProgressBar
 var _touch_layer: Control
 var _move_stick: VirtualJoystick
-var _aim_stick: VirtualJoystick
+var _look_pad: Control
 var _touch_toggle_button: Button
 var _menu_button: Button
 var _pause_button: Button
@@ -411,19 +412,22 @@ func _build_touch_controls() -> void:
 	_move_stick.vector_changed.connect(_on_move_stick_changed)
 	_move_stick.pressed_changed.connect(_on_move_stick_pressed_changed)
 
-	_aim_stick = VIRTUAL_JOYSTICK_SCRIPT.new() as VirtualJoystick
-	_aim_stick.name = "AimStick"
-	_aim_stick.anchor_left = 1.0
-	_aim_stick.anchor_top = 1.0
-	_aim_stick.anchor_right = 1.0
-	_aim_stick.anchor_bottom = 1.0
-	_aim_stick.offset_left = -240.0
-	_aim_stick.offset_top = -260.0
-	_aim_stick.offset_right = -60.0
-	_aim_stick.offset_bottom = -80.0
-	_touch_layer.add_child(_aim_stick)
-	_aim_stick.vector_changed.connect(_on_aim_stick_changed)
-	_aim_stick.pressed_changed.connect(_on_aim_stick_pressed_changed)
+	# BGMI/GTA-style look pad: drag on right side to look (keeps top HUD buttons clear).
+	_look_pad = TOUCH_LOOK_PAD_SCRIPT.new() as Control
+	_look_pad.name = "LookPad"
+	_look_pad.anchor_left = 0.35
+	_look_pad.anchor_top = 0.0
+	_look_pad.anchor_right = 1.0
+	_look_pad.anchor_bottom = 0.78
+	_look_pad.offset_left = 0.0
+	_look_pad.offset_top = 150.0
+	_look_pad.offset_right = 0.0
+	_look_pad.offset_bottom = 0.0
+	_touch_layer.add_child(_look_pad)
+	if _look_pad.has_signal("look_delta"):
+		_look_pad.connect("look_delta", Callable(self, "_on_look_pad_delta"))
+	if _look_pad.has_signal("pressed_changed"):
+		_look_pad.connect("pressed_changed", Callable(self, "_on_look_pad_pressed_changed"))
 
 	var action_panel := VBoxContainer.new()
 	action_panel.name = "TouchActions"
@@ -443,25 +447,33 @@ func _build_touch_controls() -> void:
 	row1.add_theme_constant_override("separation", 8)
 	row1.alignment = BoxContainer.ALIGNMENT_END
 	action_panel.add_child(row1)
+	_make_touch_button(row1, "JUMP", "jump", false)
 	_make_touch_button(row1, "DODGE", "dodge", true)
 	_make_touch_button(row1, "RELOAD", "reload", false)
-	_make_touch_button(row1, "INTERACT", "interact", false)
 
 	var row2 := HBoxContainer.new()
 	row2.add_theme_constant_override("separation", 8)
 	row2.alignment = BoxContainer.ALIGNMENT_END
 	action_panel.add_child(row2)
 	_make_touch_button(row2, "FIRE", "fire", true)
-	_make_touch_button(row2, "MEDKIT", "medkit", false)
-	_make_touch_button(row2, "DRINK", "drink", false)
+	_make_touch_button(row2, "AIM", "aim", true)
+	_make_touch_button(row2, "INTERACT", "interact", false)
 
 	var row3 := HBoxContainer.new()
 	row3.add_theme_constant_override("separation", 8)
 	row3.alignment = BoxContainer.ALIGNMENT_END
 	action_panel.add_child(row3)
-	_make_touch_button(row3, "TAME", "tame", false)
-	_make_touch_button(row3, "COMMAND", "command", false)
+	_make_touch_button(row3, "MEDKIT", "medkit", false)
+	_make_touch_button(row3, "DRINK", "drink", false)
 	_make_touch_button(row3, "WEAPON", "weapon_cycle", false)
+
+	var row4 := HBoxContainer.new()
+	row4.add_theme_constant_override("separation", 8)
+	row4.alignment = BoxContainer.ALIGNMENT_END
+	action_panel.add_child(row4)
+	_make_touch_button(row4, "TAME", "tame", false)
+	_make_touch_button(row4, "COMMAND", "command", false)
+	_make_touch_button(row4, "CROUCH", "crouch", true)
 
 	_touch_toggle_button = Button.new()
 	_touch_toggle_button.name = "TouchToggle"
@@ -502,6 +514,8 @@ func _on_virtual_button_down(action_name: String, hold: bool) -> void:
 		router.call("press_action", action_name)
 		if action_name == "fire":
 			router.call("set_firing", true)
+		if action_name == "aim":
+			router.call("set_aiming", true)
 	else:
 		router.call("tap_action", action_name)
 
@@ -514,6 +528,8 @@ func _on_virtual_button_up(action_name: String, hold: bool) -> void:
 	router.call("release_action", action_name)
 	if action_name == "fire":
 		router.call("set_firing", false)
+	if action_name == "aim":
+		router.call("set_aiming", false)
 
 func _on_move_stick_changed(value: Vector2) -> void:
 	var router: Node = _input_router()
@@ -529,23 +545,16 @@ func _on_move_stick_pressed_changed(is_pressed: bool) -> void:
 			router.call("set_move_stick", Vector2.ZERO)
 			router.call("set_sprint_override", false)
 
-func _on_aim_stick_changed(value: Vector2) -> void:
+func _on_look_pad_delta(delta: Vector2) -> void:
 	var router: Node = _input_router()
 	if router == null:
 		return
-	router.call("set_aim_stick", value)
-	if value.length() > 0.05:
-		router.call("set_aiming", true)
+	if router.has_method("add_look_delta"):
+		router.call("add_look_delta", delta)
 
-func _on_aim_stick_pressed_changed(is_pressed: bool) -> void:
-	var router: Node = _input_router()
-	if router == null:
-		return
-	if is_pressed:
-		router.call("set_aiming", true)
-	else:
-		router.call("set_aim_stick", Vector2.ZERO)
-		router.call("set_aiming", false)
+func _on_look_pad_pressed_changed(_is_pressed: bool) -> void:
+	# Look pad does not force aim mode; AIM button / RMB / LT do.
+	pass
 
 func _on_touch_toggle_pressed() -> void:
 	_touch_enabled = not _touch_enabled
@@ -561,8 +570,8 @@ func _update_touch_visibility() -> void:
 		_touch_layer.visible = visible_touch
 	if _move_stick != null:
 		_move_stick.set_visible_by_mobile(visible_touch)
-	if _aim_stick != null:
-		_aim_stick.set_visible_by_mobile(visible_touch)
+	if _look_pad != null and _look_pad.has_method("set_visible_by_mobile"):
+		_look_pad.call("set_visible_by_mobile", visible_touch)
 	if _touch_toggle_button != null:
 		_touch_toggle_button.text = "TOUCH: ON" if visible_touch else "TOUCH: OFF"
 	if visible_touch:
@@ -869,11 +878,8 @@ func close_menu() -> void:
 		_menu_instance.queue_free()
 	_menu_instance = null
 	get_tree().paused = false
-	if _touch_enabled:
-		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	else:
-		# Gameplay may want captured mouse; HUD uses a safe default.
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	# BGMI/GTA-style: free cursor by default; player captures on RMB/aim.
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func toggle_menu(tab_index: int = 0) -> void:
 	if _menu_instance != null and is_instance_valid(_menu_instance) and _menu_instance.visible:

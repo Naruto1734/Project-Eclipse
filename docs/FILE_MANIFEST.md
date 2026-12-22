@@ -127,8 +127,9 @@ Scenes are intentionally tiny; maps build geometry and actors at runtime so impo
 
 | File | Purpose |
 | --- | --- |
-| `hud.gd` | CanvasLayer HUD: health/stamina, ammo/weapon, zone name, prompt, notifications, crosshair, boss bar/form, quick slots/cooldowns, touch controls and menu/fade handling. |
+| `hud.gd` | CanvasLayer HUD: health/stamina, ammo/weapon, zone name, prompt, notifications, crosshair, boss bar/form, quick slots/cooldowns, BGMI/GTA-style touch controls and menu/fade handling. |
 | `virtual_joystick.gd` | Reusable touch stick Control: pointer/touch/mouse drag, clamped vector, press state and visibility helper. |
+| `touch_look_pad.gd` | Right-side touch look pad: drag to emit camera look delta for third-person aiming (BGMI/GTA-style camera control). |
 | `game_menu.gd` | Tabs for Skill Points, Player Gear, Pet Gear, Custom Store and Settings (graphics, volumes, touch, save/load/delete). |
 | `title_screen.gd` | Procedural rift-themed title with New Game, Continue (save-aware), Settings and Quit; starts title music. |
 

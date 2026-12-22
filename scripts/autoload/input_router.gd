@@ -30,12 +30,14 @@ const ACTIONS: Array[String] = [
 var move_vector: Vector2 = Vector2.ZERO
 var aim_vector: Vector2 = Vector2.ZERO
 var aim_screen_position: Vector2 = Vector2.ZERO
+var look_delta: Vector2 = Vector2.ZERO
 var aiming: bool = false
 var firing: bool = false
 var touch_enabled: bool = false
 
 var _move_stick: Vector2 = Vector2.ZERO
 var _aim_stick: Vector2 = Vector2.ZERO
+var _look_delta_accum: Vector2 = Vector2.ZERO
 var sprint_override: bool = false
 var _pressed_actions: Dictionary = {}
 
@@ -47,6 +49,8 @@ func _process(_delta: float) -> void:
 	_ensure_actions()
 	move_vector = _compute_move_vector()
 	aim_vector = _compute_aim_vector()
+	look_delta = _look_delta_accum
+	_look_delta_accum = Vector2.ZERO
 
 func set_move_stick(value: Vector2) -> void:
 	_move_stick = _clamp_stick(value)
@@ -55,6 +59,9 @@ func set_move_stick(value: Vector2) -> void:
 func set_aim_stick(value: Vector2) -> void:
 	_aim_stick = _clamp_stick(value)
 	aim_vector = _compute_aim_vector()
+
+func add_look_delta(delta: Vector2) -> void:
+	_look_delta_accum += delta
 
 func set_aiming(value: bool) -> void:
 	aiming = value

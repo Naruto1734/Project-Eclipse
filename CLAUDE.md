@@ -26,10 +26,12 @@ All controls must be routed through named InputMap actions. Keyboard/mouse and t
 
 - Move: left virtual joystick / `WASD`.
 - Sprint: outer stick press / `Shift`.
-- Dodge roll with brief i-frames: Dodge button / `Space`.
-- Jump and crouch are optional extra actions used for movement audio cadence.
-- Aim: right virtual stick or touch aim / right mouse button.
-- Fire: Fire button / left mouse button.
+- Jump: Jump button / `Space`.
+- Dodge roll with brief i-frames: Dodge button / `Alt` or `V`.
+- Crouch: Crouch button / `Ctrl` or `C`.
+- Look/aim camera: drag right-side look pad on touch; hold right mouse / aim action to look-aim on PC.
+- Aim: Aim button / hold right mouse / LT.
+- Fire: Fire button / left mouse / RT.
 - Reload: `R`. Weapon swap: `1`–`5` or cycle button across Pistol, SMG, Shotgun, AR, Sniper, Neural Tamer.
 - Interact: context button / `E` for doors, lockers, chests, pickups and zone gates.
 - Consumables: quick-tap Medkit (`Q`) and Drink (`F`) icons with cooldowns and active effect timers.
